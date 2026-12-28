@@ -1,14 +1,15 @@
-# Heavy video files are hosted externally (e.g. Cloudflare R2) via media-config.js
-# so the GitHub repository & GitHub Pages stay fast and under GitHub's 100 MB / 1 GB limits.
+# Heavy video files are hosted via GitHub Releases (tag: videos-v1) through media-config.js
+# so GitHub Pages stays fast and under GitHub's 100 MB per-file / 1 GB site limits.
 *.mp4
 *.mov
 *.webm
 *.mkv
 *.avi
+github-release-assets/
 
 # Local utility / scratch scripts & OS junk
 *.ps1
 .DS_Store
 Thumbs.db
 *.log
-.r2-uploaded.txt
+.gh-release-uploaded.txt
