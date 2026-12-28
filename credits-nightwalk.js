@@ -492,7 +492,7 @@
   let RHYTHM_NOTES = buildRhythmNotes();
 
   // Real 2026 YoungJay memory photos floating as retro-framed polaroids in the parallax sky
-  const PHOTO_BASE = "Project%20JYJ%20Tiktok%202026%20Recap-20261130T191419Z-1-001/photos/";
+  const PHOTO_BASE = "photos-web/";
   const MEMORY_POLAROIDS = [
     { file: "Screenshot_20260101_215949_TikTok.jpg", label: "JAN '26", tStart: 15.5, yFrac: 0.28, rot: -0.07 },
     { file: "Screenshot_20260217_215614_TikTok.jpg", label: "FEB '26", tStart: 23.0, yFrac: 0.30, rot:  0.06 },
@@ -642,7 +642,7 @@
       start: 74.0, end: 79.0, align: "right", twoCol: true,
       heading: "LIVE FRIENDS & SPECIAL GUESTS",
       left:  ["Roen", "Yumi", "MinJun", "Ullim"],
-      right: ["Essoo & Chess", "Redbird", "Seungwoo-jjing"]
+      right: ["Essoo", "Chess", "Redbird", "Seungwoo-jjing"]
     },
     {
       start: 79.5, end: 84.4, align: "right",

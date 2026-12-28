@@ -953,6 +953,11 @@
     totgaRaf: null,
     totgaDur: 269.08,
     totgaCache: new Map(),
+    photoBank: new Map(),
+    photoPreloadStarted: false,
+    photoPreloadLoaded: 0,
+    photoPreloadTotal: 0,
+    photoPreloadDone: false,
     giftsMode: false,
     seqPartKey: "gifts",
     giftsIdx: 0,
@@ -1049,6 +1054,7 @@
     introMonths: document.getElementById("mvIntroMonths"),
     introHud: document.getElementById("mvIntroHud"),
     hudWarp: document.getElementById("mvHudWarp"),
+    hudCache: document.getElementById("mvHudCache"),
     dateRollWrap: document.getElementById("mvDateRollWrap"),
     dateGhost: document.getElementById("mvDateGhost"),
     dateDayTag: document.getElementById("mvDateDayTag"),
@@ -1391,23 +1397,139 @@
     });
   }
 
+  function updateIntroCacheBadge() {
+    if (!els.hudCache) return;
+    if (state.photoPreloadTotal <= 0) {
+      els.hudCache.textContent = "2026 MEMORY REEL";
+      return;
+    }
+    if (state.photoPreloadDone || state.photoPreloadLoaded >= state.photoPreloadTotal) {
+      els.hudCache.textContent = `✨ ALL ${state.photoPreloadTotal} PHOTOS READY`;
+    } else {
+      const pct = Math.min(99, Math.round((state.photoPreloadLoaded / state.photoPreloadTotal) * 100));
+      els.hudCache.textContent = `LOADING PHOTOS · ${state.photoPreloadLoaded}/${state.photoPreloadTotal} (${pct}%)`;
+    }
+  }
+
+  // High-speed concurrent photo & audio preloader — runs during the 365-day countdown (and warms gently on Hub)
+  // so every single Part I photo & audio track is cached in RAM before the rapid-fire beat montage begins!
+  function preloadAllRecapPhotos(concurrency = 12) {
+    // Also pre-warm Part I audio track so it starts with 0ms buffer lag
+    try {
+      if (totgaAudio && totgaAudio.readyState < 2) totgaAudio.load();
+    } catch {}
+    // Pre-warm all Part I pixel rider sprites
+    PART1_RIDERS.forEach((r) => {
+      if (!state.photoBank.has(r.src)) {
+        const im = new Image();
+        im.src = r.src;
+        state.photoBank.set(r.src, im);
+      }
+    });
+
+    if (state.photoPreloadStarted) {
+      // Boost concurrency if we started gently on Hub and now entered the countdown!
+      state._preloadConcurrency = Math.max(state._preloadConcurrency || 4, concurrency);
+      updateIntroCacheBadge();
+      return;
+    }
+    state.photoPreloadStarted = true;
+    state._preloadConcurrency = concurrency;
+
+    const seen = new Set();
+    const queue = [];
+    (data.months || []).forEach((m) => {
+      (m.items || []).forEach((it) => {
+        if (it.type === "photo" && it.src && !seen.has(it.src)) {
+          seen.add(it.src);
+          queue.push(it.src);
+        }
+      });
+    });
+    state.photoPreloadTotal = queue.length;
+    state.photoPreloadLoaded = 0;
+    state.photoPreloadDone = queue.length === 0;
+    updateIntroCacheBadge();
+    if (!queue.length) return;
+
+    let cursor = 0;
+    let activeWorkers = 0;
+    const launchWorkers = () => {
+      const target = state._preloadConcurrency || concurrency;
+      while (activeWorkers < target && cursor < queue.length) {
+        activeWorkers++;
+        (function runWorker() {
+          if (cursor >= queue.length) {
+            activeWorkers--;
+            if (activeWorkers === 0) {
+              state.photoPreloadDone = true;
+              updateIntroCacheBadge();
+            }
+            return;
+          }
+          const rawSrc = queue[cursor++];
+          const existing = state.photoBank.get(rawSrc);
+          if (existing && (existing._decoded || existing.complete)) {
+            state.photoPreloadLoaded++;
+            if (state.photoPreloadLoaded % 8 === 0 || state.photoPreloadLoaded >= state.photoPreloadTotal) {
+              updateIntroCacheBadge();
+            }
+            runWorker();
+            return;
+          }
+          const img = new Image();
+          img.className = "beat-cut";
+          img.decoding = "async";
+          img._decoded = false;
+          state.photoBank.set(rawSrc, img);
+          const finish = () => {
+            img._decoded = true;
+            state.photoPreloadLoaded++;
+            if (state.photoPreloadLoaded % 6 === 0 || state.photoPreloadLoaded >= state.photoPreloadTotal) {
+              updateIntroCacheBadge();
+            }
+            // Spawn extra workers immediately if countdown boosted concurrency
+            if (activeWorkers < (state._preloadConcurrency || concurrency) && cursor < queue.length) {
+              launchWorkers();
+            }
+            runWorker();
+          };
+          img.onload = () => {
+            if (img.decode) img.decode().then(finish, finish);
+            else finish();
+          };
+          img.onerror = finish;
+          img.src = encodeSrc(rawSrc);
+        })();
+      }
+    };
+    launchWorkers();
+  }
+
   function preloadTotgaAhead(fromIdx) {
     const keepStart = Math.max(0, fromIdx - 2);
-    const keepEnd = Math.min(state.totgaCues.length - 1, fromIdx + 50);
+    const keepEnd = Math.min(state.totgaCues.length - 1, fromIdx + 65);
     for (const [k] of state.totgaCache) {
       if (k < keepStart || k > keepEnd) state.totgaCache.delete(k);
     }
     for (let i = keepStart; i <= keepEnd; i++) {
       if (!state.totgaCache.has(i)) {
-        const img = new Image();
-        img.className = "beat-cut";
-        img.decoding = "sync";
-        img._decoded = false;
-        img.src = encodeSrc(state.totgaCues[i].photo.src);
-        if (img.decode) {
-          img.decode().then(() => { img._decoded = true; }).catch(() => {});
+        const rawSrc = state.totgaCues[i].photo.src;
+        const banked = state.photoBank.get(rawSrc);
+        if (banked && banked.src) {
+          state.totgaCache.set(i, banked);
+        } else {
+          const img = new Image();
+          img.className = "beat-cut";
+          img.decoding = "sync";
+          img._decoded = false;
+          img.src = encodeSrc(rawSrc);
+          if (img.decode) {
+            img.decode().then(() => { img._decoded = true; }).catch(() => {});
+          }
+          state.photoBank.set(rawSrc, img);
+          state.totgaCache.set(i, img);
         }
-        state.totgaCache.set(i, img);
       }
     }
   }
@@ -1468,15 +1590,16 @@
     state.totgaLastCueIdx = idx;
     preloadTotgaAhead(idx);
 
-    let img = state.totgaCache.get(idx);
+    let img = state.totgaCache.get(idx) || state.photoBank.get(cue.photo.src);
     if (!img) {
       img = new Image();
       img.className = "beat-cut";
       img.decoding = "sync";
       img._decoded = false;
       img.src = encodeSrc(cue.photo.src);
-      state.totgaCache.set(idx, img);
+      state.photoBank.set(cue.photo.src, img);
     }
+    state.totgaCache.set(idx, img);
     img.alt = cue.photo.date || "";
 
     if (img._decoded || (img.complete && img.naturalWidth > 0)) {
@@ -5758,6 +5881,8 @@
     els.creditsCard.hidden = true;
     els.mvBackHub.hidden = true;
     els.storyIntro.hidden = false;
+    // Immediately preload ALL 2026 photos + Part I audio at high concurrency during the 365-day countdown!
+    preloadAllRecapPhotos(12);
     state.introSpeedNorm = 0;
     state.introProgressTarget = 0;
     state.introProgressCur = 0;
@@ -6611,6 +6736,8 @@
 
   function startHeroCycle() {
     stopHeroCycle();
+    // Gently pre-warm all 2026 photos in the background while browsing the Netflix Hub!
+    preloadAllRecapPhotos(4);
     if (heroSlides.length <= 1) return;
     heroTimer = setInterval(() => {
       if (!els.nfHomeView.hidden && !els.nfScreen.hidden) {

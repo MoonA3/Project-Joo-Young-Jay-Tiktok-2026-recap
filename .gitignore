@@ -7,6 +7,12 @@
 *.avi
 github-release-assets/
 
+# Heavy raw 677 MB original screenshots stay untouched on disk locally;
+# web-optimized crisp copies in photos-web/ (84 MB, 8x faster) are served on GitHub Pages.
+Project JYJ Tiktok 2026 Recap-20261130T191419Z-1-001/photos/*.jpg
+Project JYJ Tiktok 2026 Recap-20261130T191419Z-1-001/photos/*.jpeg
+Project JYJ Tiktok 2026 Recap-20261130T191419Z-1-001/photos/*.png
+
 # Local utility / scratch scripts & OS junk
 *.ps1
 .DS_Store

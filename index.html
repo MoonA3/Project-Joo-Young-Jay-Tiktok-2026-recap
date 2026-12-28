@@ -6959,7 +6959,7 @@
     </button>
     <div class="start-hint">🎧 Sound On Recommended · Tap Start to Begin</div>
   </div>
-  <audio id="startBgm" src="start-bgm.mp3" loop preload="auto"></audio>
+  <audio id="startBgm" src="start-bgm.mp3" autoplay loop preload="auto"></audio>
 
   <!-- Netflix-Style Profile Picker & Show Hub -->
   <div class="nf-screen" id="nfScreen" hidden>
@@ -7061,7 +7061,7 @@
       </header>
 
       <section class="nf-home-hero">
-        <div class="nf-home-ambient" id="nfHomeAmbient" style="background-image: url('Project%20JYJ%20Tiktok%202026%20Recap-20261130T191419Z-1-001/photos/Screenshot_20261002_230846_TikTok.jpg');"></div>
+        <div class="nf-home-ambient" id="nfHomeAmbient" style="background-image: url('photos-web/Screenshot_20261002_230846_TikTok.jpg');"></div>
         <div class="nf-home-scrim"></div>
         <div class="nf-hero-content">
           <div class="nf-live-pill"><span class="nf-live-dot"></span><span>NOW STREAMING · 2026 SPECIAL</span></div>
@@ -7092,10 +7092,10 @@
         <div class="nf-hero-showcase">
           <div class="nf-showcase-stack">
             <div class="nf-showcase-back">
-              <img id="nfShowcaseBackImg" src="Project%20JYJ%20Tiktok%202026%20Recap-20261130T191419Z-1-001/photos/Screenshot_20260902_220954_TikTok.jpg" alt="" />
+              <img id="nfShowcaseBackImg" src="photos-web/Screenshot_20260902_220954_TikTok.jpg" alt="" />
             </div>
             <div class="nf-showcase-front">
-              <img id="nfShowcaseFrontImg" src="Project%20JYJ%20Tiktok%202026%20Recap-20261130T191419Z-1-001/photos/Screenshot_20261002_230846_TikTok.jpg" alt="" />
+              <img id="nfShowcaseFrontImg" src="photos-web/Screenshot_20261002_230846_TikTok.jpg" alt="" />
               <div class="nf-showcase-caption">
                 <span class="nf-showcase-pill" id="nfShowcasePill">FEATURED</span>
                 <span class="nf-showcase-date" id="nfShowcaseDate">2026 Archive</span>
@@ -7233,7 +7233,7 @@
       </header>
 
       <section class="nf-hero">
-        <div class="nf-hero-bg" style="background-image: url('Project%20JYJ%20Tiktok%202026%20Recap-20261130T191419Z-1-001/photos/Screenshot_20260902_220954_TikTok.jpg');"></div>
+        <div class="nf-hero-bg" style="background-image: url('photos-web/Screenshot_20260902_220954_TikTok.jpg');"></div>
         <div class="nf-hero-scrim"></div>
         <div class="nf-hero-content">
           <div class="nf-series-badge"><span class="nf-n" style="font-size:1.3rem;">N</span> ORIGINAL RECAP</div>
@@ -7278,7 +7278,7 @@
         <div class="mv-intro-hud" id="mvIntroHud" hidden>
           <span class="mv-hud-rec">REWIND · 365D</span>
           <span class="mv-hud-warp" id="mvHudWarp">⏪ ×1</span>
-          <span>2026 MEMORY REEL</span>
+          <span id="mvHudCache">2026 MEMORY REEL</span>
         </div>
         <div class="mv-date-roll-wrap" id="mvDateRollWrap" hidden>
           <div class="mv-date-ghost" id="mvDateGhost">DEC</div>
@@ -7454,8 +7454,11 @@
 
     function detachBgmUnlockListeners() {
       document.removeEventListener("pointerdown", onFirstGestureUnlock, true);
+      document.removeEventListener("click", onFirstGestureUnlock, true);
       document.removeEventListener("touchstart", onFirstGestureUnlock, true);
       document.removeEventListener("keydown", onFirstGestureUnlock, true);
+      window.removeEventListener("wheel", onFirstGestureUnlock, true);
+      window.removeEventListener("mousemove", onHoverAutoplayRetry, true);
     }
 
     function stopStartBgm() {
@@ -7472,8 +7475,10 @@
     }
     window.__stopStartBgm = stopStartBgm;
 
+    let bgmPlayingUnmuted = false;
     function tryPlayStartBgm(fromUserGesture = false) {
       if (startPressed || startBgmMuted || !startBgm) return;
+      if (bgmPlayingUnmuted && !startBgm.paused && !startBgm.muted) return;
       startBgm.muted = false;
       startBgm.volume = 0.42;
       const p = startBgm.play();
@@ -7487,18 +7492,40 @@
             } catch (_) {}
             return;
           }
+          bgmPlayingUnmuted = true;
           detachBgmUnlockListeners();
           updateStartBgmUI("playing");
         }).catch(() => {
-          if (!startPressed && !startBgmMuted) {
+          if (startPressed || startBgmMuted) return;
+          // Pre-buffer the stream muted so unmuting on first gesture is instant (0ms delay)
+          if (!fromUserGesture) {
+            try {
+              startBgm.muted = true;
+              const mp = startBgm.play();
+              if (mp && typeof mp.catch === "function") mp.catch(() => {});
+            } catch (_) {}
             updateStartBgmUI("prompt");
-            if (!fromUserGesture) attachBgmUnlockListeners();
+            attachBgmUnlockListeners();
           }
         });
       } else {
+        bgmPlayingUnmuted = true;
         detachBgmUnlockListeners();
         updateStartBgmUI("playing");
       }
+    }
+
+    let hoverRetryCount = 0;
+    function onHoverAutoplayRetry() {
+      if (startPressed || startBgmMuted || bgmPlayingUnmuted) {
+        window.removeEventListener("mousemove", onHoverAutoplayRetry, true);
+        return;
+      }
+      if (++hoverRetryCount > 3) {
+        window.removeEventListener("mousemove", onHoverAutoplayRetry, true);
+        return;
+      }
+      tryPlayStartBgm(false);
     }
 
     function onFirstGestureUnlock(e) {
@@ -7517,8 +7544,11 @@
     function attachBgmUnlockListeners() {
       if (startPressed) return;
       document.addEventListener("pointerdown", onFirstGestureUnlock, true);
+      document.addEventListener("click", onFirstGestureUnlock, true);
       document.addEventListener("touchstart", onFirstGestureUnlock, true);
       document.addEventListener("keydown", onFirstGestureUnlock, true);
+      window.addEventListener("wheel", onFirstGestureUnlock, { capture: true, passive: true });
+      window.addEventListener("mousemove", onHoverAutoplayRetry, { capture: true, passive: true });
     }
 
     if (startBgmBtn) {
@@ -7527,6 +7557,7 @@
         if (startPressed || !startBgm) return;
         if (!startBgm.paused && !startBgm.muted) {
           startBgmMuted = true;
+          bgmPlayingUnmuted = false;
           detachBgmUnlockListeners();
           startBgm.pause();
           updateStartBgmUI("muted");
@@ -7545,7 +7576,29 @@
           startBgm.muted = true;
           return;
         }
-        updateStartBgmUI("playing");
+        if (!startBgm.muted) {
+          bgmPlayingUnmuted = true;
+          detachBgmUnlockListeners();
+          updateStartBgmUI("playing");
+        }
+      });
+      // Retry unmuted autoplay as soon as audio buffers or page finishes loading / gains focus
+      ["loadedmetadata", "canplay"].forEach((ev) => {
+        startBgm.addEventListener(ev, () => {
+          if (!startPressed && !startBgmMuted && !bgmPlayingUnmuted) tryPlayStartBgm(false);
+        });
+      });
+      window.addEventListener("load", () => {
+        if (!startPressed && !startBgmMuted && !bgmPlayingUnmuted) tryPlayStartBgm(false);
+      }, { once: true });
+      window.addEventListener("pageshow", () => {
+        if (!startPressed && !startBgmMuted && !bgmPlayingUnmuted) tryPlayStartBgm(false);
+      });
+      window.addEventListener("focus", () => {
+        if (!startPressed && !startBgmMuted && !bgmPlayingUnmuted) tryPlayStartBgm(false);
+      });
+      document.addEventListener("visibilitychange", () => {
+        if (!document.hidden && !startPressed && !startBgmMuted && !bgmPlayingUnmuted) tryPlayStartBgm(false);
       });
       tryPlayStartBgm(false);
     }

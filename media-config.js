@@ -112,7 +112,15 @@ window.VIDEO_RELEASE_MAP = {
 };
 
 window.resolveMediaUrl = function resolveMediaUrl(rawPath) {
-  const [base, qs] = String(rawPath || "").split("?");
+  let [base, qs] = String(rawPath || "").split("?");
+  // Route heavy root screenshots (677 MB raw -> 84 MB crisp progressive JPEGs) through photos-web/ for 8x faster loading!
+  const rawPhotoPrefix = "Project JYJ Tiktok 2026 Recap-20261130T191419Z-1-001/photos/";
+  if (base.startsWith(rawPhotoPrefix)) {
+    const rest = base.slice(rawPhotoPrefix.length);
+    if (rest && !rest.includes("/") && /\.(jpg|jpeg|png)$/i.test(rest)) {
+      base = "photos-web/" + rest;
+    }
+  }
   const encoded = base.split("/").map((seg) => encodeURIComponent(seg)).join("/");
   const cleanRel = qs ? `${encoded}?${qs}` : encoded;
   const isVideo = /\.(mp4|mov|webm)$/i.test(base);
