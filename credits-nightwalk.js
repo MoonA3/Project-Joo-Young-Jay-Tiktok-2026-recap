@@ -908,7 +908,9 @@
   const COOKIE_GROOVE_T0 = 13.00;        // Exact Bar 1 downbeat of Mario Party 9 Result Screen groove
   const COOKIE_GROOVE_BEAT = 0.4829;     // Exact verified 124.25 BPM (32 beats = 15.45s loop period!)
   const COOKIE_BOARD_T = 22.66;          // Exact Bar 6 downbeat -> Interactive Mario Party Result Screen!
-  const COOKIE_DURATION = 42.66;         // Final leaderboard runs for exactly 20.0s (22.66 -> 42.66) then stops cleanly!
+  const COOKIE_FADE_START_T = 42.66;     // Final leaderboard runs for 20.0s (22.66 -> 42.66), then fades out to black!
+  const COOKIE_FADE_DUR = 2.40;          // Smooth 2.4s cinematic fade-out (picture + music) to black
+  const COOKIE_DURATION = COOKIE_FADE_START_T + COOKIE_FADE_DUR; // 45.06s total
   let cookieAudio = null;
   let cookiePaused = false;
   let cookieEnded = false;
@@ -5540,8 +5542,10 @@
       ov.classList.remove("is-open");
       const board = ov.querySelector("#nwCookieBoard");
       const skipBtn = ov.querySelector("#nwCookieSkipBtn");
+      const fadeEl = ov.querySelector("#nwCookieFadeout");
       if (board) { board.hidden = true; board.classList.remove("is-bars-live"); }
       if (skipBtn) skipBtn.hidden = true;
+      if (fadeEl) { fadeEl.style.opacity = "0"; fadeEl.style.pointerEvents = "none"; }
     }
     if (wasOpen && callbacks.onCookieModeChange) callbacks.onCookieModeChange(false);
   }
@@ -6401,6 +6405,16 @@
     callbacks.onTimeUpdate(getCookieBarTime(), COOKIE_DURATION, !cookiePaused && !cookieEnded);
   }
 
+  function syncCookieFadeout(t) {
+    const fadeEl = mountEl ? mountEl.querySelector("#nwCookieFadeout") : null;
+    if (!fadeEl) return;
+    const raw = (t - COOKIE_FADE_START_T) / COOKIE_FADE_DUR;
+    const p = Math.max(0, Math.min(1, raw));
+    const eased = p * p * (3 - 2 * p);
+    fadeEl.style.opacity = eased.toFixed(4);
+    fadeEl.style.pointerEvents = eased > 0.6 ? "auto" : "none";
+  }
+
   function startCookieLoop() {
     if (cookieAnimRaf) cancelAnimationFrame(cookieAnimRaf);
     let prevTs = performance.now();
@@ -6409,7 +6423,7 @@
       const dt = Math.min(0.05, Math.max(0.001, (now - prevTs) / 1000));
       prevTs = now;
 
-      // Sync cookieClock to Mario Party 9 audio and stop cleanly after 20s on the final leaderboard (42.66s)!
+      // Sync cookieClock to Mario Party 9 audio: 20s on the final leaderboard (22.66 -> 42.66), then 2.4s fade-out to black!
       if (!cookiePaused && !cookieEnded) {
         if (cookieAudio && !cookieAudio.paused && !cookieAudio.ended) {
           const targetT = cookieAudio.currentTime;
@@ -6420,10 +6434,10 @@
         } else {
           cookieClock += dt;
         }
-        // Smooth 1.0s audio fade-out over the final second before stopping at 42.66s
+        // Smooth 2.4s audio fade-out matching the visual fade-out to black
         if (cookieAudio) {
           const rem = COOKIE_DURATION - cookieClock;
-          cookieAudio.volume = rem < 1.0 ? Math.max(0, 0.90 * rem) : 0.90;
+          cookieAudio.volume = rem < COOKIE_FADE_DUR ? Math.max(0, 0.90 * (rem / COOKIE_FADE_DUR)) : 0.90;
         }
         if (cookieClock >= COOKIE_DURATION) {
           cookieClock = COOKIE_DURATION;
@@ -6435,6 +6449,8 @@
           notifyCookieTimeBar(true);
         }
       }
+
+      syncCookieFadeout(cookieClock);
 
       const dpr = Math.min(1.25, window.devicePixelRatio || 1);
       const cw = cookieCanvas.clientWidth || window.innerWidth;
@@ -6500,6 +6516,7 @@
     if (skipBtn) skipBtn.hidden = !!skipToBoard;
     ov.classList.add("is-open");
     if (skipToBoard) revealCookieBoard();
+    syncCookieFadeout(cookieClock);
     if (callbacks.onCookieModeChange) callbacks.onCookieModeChange(true);
     notifyCookieTimeBar(true);
     startCookieLoop();
@@ -6549,6 +6566,7 @@
       cookieCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
       drawCookieFrame(cookieCtx, cw, ch, cookieClock, 0.016);
     }
+    syncCookieFadeout(cookieClock);
     notifyCookieTimeBar(true);
   }
 
@@ -6730,6 +6748,7 @@
               </div>
             </div>
           </div>
+          <div class="nw-cookie-fadeout" id="nwCookieFadeout" aria-hidden="true"></div>
         </div>
       </div>
     `;
