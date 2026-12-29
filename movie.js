@@ -2611,6 +2611,25 @@
       primaryLang: "en",
       dur: 46.78,
       isLetter: true
+    },
+    {
+      file: "hoya-letter-ai.mp3",
+      date: "Dec 2026",
+      title: "Letter from Hoya (호야 형 · AI Voice)",
+      from: "Hoya · 7+ Years Subscriber & Close Hyung",
+      sender: "Hoya (호야)",
+      senderTag: "7년 구독자이자 친한 형 · Team Flamingo",
+      signOff: "언제나 너를 아끼는 구독자이자 친한 형이 — 호야 🐺",
+      stamp: "AIR MAIL · 7 YEARS",
+      seal: "🐺",
+      avatar: "hoya-avatar.png",
+      accent: "#cbd5e1",
+      accent2: "#38bdf8",
+      glowA: "rgba(203, 213, 225, 0.26)",
+      glowB: "rgba(56, 189, 248, 0.22)",
+      primaryLang: "ko",
+      dur: 64.88,
+      isLetter: true
     }
   ];
   const GIFTS_TOTAL_SEC = GIFTS_CLIPS.reduce((sum, g) => sum + g.dur, 0);

@@ -12898,5 +12898,73 @@ window.VIDEO_SUBTITLES = {
       "en": "Carlos",
       "ko": "카를로스 드림 🐉"
     }
+  ],
+  "hoya-letter-ai.mp3": [
+    {
+      "start": 0.45,
+      "end": 5.36,
+      "en": "To my cherished little brother Joo Young-jae. Youngjae, it's hyung!",
+      "ko": "아끼는 동생 주영재에게. 영재야, 형이야!"
+    },
+    {
+      "start": 5.74,
+      "end": 10.91,
+      "en": "It's already been over 7 years watching you work so hard as both a YouTuber and a TikToker.",
+      "ko": "유튜버에 틱톡커까지 하느라 바쁘게 뛰는 거 지켜본 지도 벌써 7년이 넘었네."
+    },
+    {
+      "start": 11.11,
+      "end": 15.75,
+      "en": "You know that as both a subscriber and a close hyung, I'm always watching you with so much pride, right?",
+      "ko": "구독자이자 친한 형으로서 맨날 대견하고 뿌듯하게 보고 있는 거 알지?"
+    },
+    {
+      "start": 16.16,
+      "end": 22.31,
+      "en": "I know how hard you've worked behind the scenes creating content and connecting with so many people.",
+      "ko": "콘텐츠 만들고 수많은 사람이랑 소통하느라 보이지 않는 곳에서 얼마나 애썼을지 잘 알아."
+    },
+    {
+      "start": 22.51,
+      "end": 27.62,
+      "en": "Yet seeing you always share such bright, warm energy through it all is truly admirable.",
+      "ko": "그러면서도 늘 밝고 따뜻한 에너지를 전해 주는 모습이 정말 멋지더라."
+    },
+    {
+      "start": 27.82,
+      "end": 33.90,
+      "en": "I really wanted to tell you how amazing it is that you've quietly kept going in your place for so long.",
+      "ko": "그 긴 시간 동안 자기 자리에서 묵묵히 해 온 거 진짜 대단하다고 꼭 말해 주고 싶었어."
+    },
+    {
+      "start": 34.34,
+      "end": 42.23,
+      "en": "You worked so hard this year too. Going forward, don't feel pressured—freely pursue everything you want to try.",
+      "ko": "올 한 해도 정말 고생 많았다. 앞으로도 네가 해 보고 싶은 것들 부담 갖지 말고 마음껏 펼쳐 봐."
+    },
+    {
+      "start": 42.45,
+      "end": 50.25,
+      "en": "It's completely okay if you feel tired or need a break sometimes, so take good care of yourself and keep going happily for a long time.",
+      "ko": "혹시 가끔 지치거나 쉬어 가고 싶은 날이 와도 괜찮으니까, 컨디션 잘 챙기면서 즐겁게 오래오래 활동해 줘."
+    },
+    {
+      "start": 50.45,
+      "end": 54.35,
+      "en": "Hyung will always stay by your side cheering you on, just like now!",
+      "ko": "형은 지금처럼 변함없이 네 편에서 쭉 응원할게!"
+    },
+    {
+      "start": 54.79,
+      "end": 60.66,
+      "en": "The weather's pretty cold, so take good care of your throat, don't catch a cold, and have a heartwarming end of the year!",
+      "ko": "날씨가 꽤 추운데 목 관리랑 감기 꼭 조심하고, 마음 따뜻한 연말 보내!"
+    },
+    {
+      "start": 61.10,
+      "end": 64.27,
+      "en": "From a subscriber and close hyung who always cares about you.",
+      "ko": "언제나 너를 아끼는 구독자이자 친한 형이."
+    }
   ]
 };
