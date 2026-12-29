@@ -957,9 +957,9 @@
     if (m < 1000) return `×${m.toFixed(1)}`;
     return `×${formatCompact(m, 0)}`;
   }
-  // Exact Rhythm Combo Multiplier: base 500 for PERFECT, +10% score boost every 25 combo!
+  // Exact Rhythm Combo Multiplier: base 500 for PERFECT, +10% score boost every 10 combo!
   function getRhythmTier(combo) {
-    return Math.floor(Math.max(0, combo) / 25);
+    return Math.floor(Math.max(0, combo) / 10);
   }
   function getRhythmMult(combo) {
     return Math.pow(1.10, getRhythmTier(combo));
@@ -2211,7 +2211,7 @@
 
   // =========================================================================
   // DEDICATED PLAY-ALONG RHYTHM GAME DECK
-  // (500 PERFECT · +10% EVERY 25 COMBO · >3 MISSES -> AUTO-PLAY · STUCK TOP GUIDE)
+  // (500 PERFECT · +10% EVERY 10 COMBO · >3 MISSES -> AUTO-PLAY · STUCK TOP GUIDE)
   // =========================================================================
   function activateRhythmAutoPlay(W, H) {
     if (rhythmAutoPlay) return;
@@ -2454,7 +2454,7 @@
     comboPopAge = 0;
     rhythmTapPulse = isAuto ? 0.85 : 1.0;
 
-    // 500 for PERFECT (250 GREAT, 100 GOOD), +10% score boost every 25 combo!
+    // 500 for PERFECT (250 GREAT, 100 GOOD), +10% score boost every 10 combo!
     const mult = getRhythmMult(rhythmCombo);
     const isPerfect = isAuto || absErr <= 0.115;
     const isGreat = !isPerfect && absErr <= 0.21;
@@ -2636,8 +2636,8 @@
     c.fillStyle = rhythmAutoPlay ? "#86efac" : "#fef08a";
     c.font = `900 ${w >= 480 ? 11.0 : 10.0}px 'Plus Jakarta Sans', monospace`;
     const guideText = rhythmAutoPlay
-      ? "🤖 AUTO-PLAY ON (>3 MISSES)  ·  +10% EVERY 25 COMBO  ·  ENJOY!"
-      : "🎮 TAP & HOLD PAD / Z / X / ENTER  ·  +10% / 25 COMBO  ·  >3 MISS = AUTO";
+      ? "🤖 AUTO-PLAY ON (>3 MISSES)  ·  +10% EVERY 10 COMBO  ·  ENJOY!"
+      : "🎮 TAP & HOLD PAD / Z / X / ENTER  ·  +10% / 10 COMBO  ·  >3 MISS = AUTO";
     c.fillText(guideText, x + w * 0.5, guideY + guideH * 0.5);
     c.restore();
 
@@ -2658,7 +2658,7 @@
     c.lineWidth = deckHover || rhythmTapPulse > 0.25 || rhythmMissFlash > 0.2 || rhythmAutoPlay ? 2.8 : 2.2;
     c.beginPath(); c.roundRect(x, y, w, h, 16); c.fill(); c.stroke();
 
-    // 2. Top Header Strip inside Rhythm Deck (PLAY-ALONG/AUTO + LIVE +10%/25 COMBO + HITS/MISSES)
+    // 2. Top Header Strip inside Rhythm Deck (PLAY-ALONG/AUTO + LIVE +10%/10 COMBO + HITS/MISSES)
     c.fillStyle = rhythmAutoPlay
       ? "rgba(34, 197, 94, 0.22)"
       : (rhythmMissFlash > 0.2
@@ -3905,13 +3905,12 @@
     const e = easeInOutCubic(cu);
     const inv = 1 - e;
     const dx = cafeDoorX - standX;
-    // Dynamic alternating flight choreography filling the open center sky!
-    const archLift = 115 + (i % 3) * 44;
-    const waveSign = (i % 2 === 0 ? -1 : 1);
-    const p1x = standX + dx * 0.30;
-    const p1y = Math.max(58, ly - archLift);
-    const p2x = standX + dx * 0.72;
-    const p2y = Math.max(76, Math.min(cafeDoorY - 26, (ly + cafeDoorY) * 0.40 + waveSign * 68 - 48));
+    // Sweeping Star-Road coaster flight through the Twin Sky Star-Gates into the Flamingo Café!
+    const laneNorm = (i / Math.max(1, SQUAD_DEFS.length - 1)) - 0.5;
+    const p1x = standX + dx * 0.34;
+    const p1y = Math.max(66, Math.min(cafeDoorY - 90, ly * 0.48 + (cafeDoorY - 220) * 0.52 - 72 + laneNorm * 64));
+    const p2x = standX + dx * 0.70;
+    const p2y = Math.max(92, Math.min(cafeDoorY - 38, cafeDoorY - 145 + (i % 2 === 0 ? -42 : 34)));
     let x = inv * inv * inv * standX
       + 3 * inv * inv * e * p1x
       + 3 * inv * e * e * p2x
@@ -3919,79 +3918,139 @@
     let y = inv * inv * inv * ly
       + 3 * inv * inv * e * p1y
       + 3 * inv * e * e * p2y
-      + e * e * e * (cafeDoorY + 4);
+      + e * e * e * (cafeDoorY + 2);
 
-    // Every 3rd rider performs a joyful mid-sky aerial loop-de-loop! Others ride a lively sinusoidal sky-wave!
-    if (i % 3 === 0) {
-      const loopStart = 0.34, loopEnd = 0.66;
+    // Every other rider performs a joyful mid-sky spiral corkscrew; others surf a silky rainbow star-wave!
+    if (i % 2 === 0) {
+      const loopStart = 0.28, loopEnd = 0.60;
       if (cu >= loopStart && cu <= loopEnd) {
         const lu = (cu - loopStart) / (loopEnd - loopStart);
         const ang = lu * Math.PI * 2;
         const env = Math.sin(lu * Math.PI);
-        const rad = 42 * env;
+        const rad = 46 * env;
         x += Math.sin(ang) * rad;
-        y -= (1 - Math.cos(ang)) * rad * 0.85;
+        y -= (1 - Math.cos(ang)) * rad * 0.88;
       }
     } else {
-      y += Math.sin(cu * Math.PI * 4 + i * 1.1) * 12 * Math.sin(cu * Math.PI);
+      y += Math.sin(cu * Math.PI * 5 + i * 0.9) * 16 * Math.sin(cu * Math.PI);
     }
     return { x, y };
   }
 
-  function drawFinaleBoostRing(c, x, y, rx, ry, t, flashAge, alpha) {
+  function drawHotAirBalloon(c, x, y, r, bodyCol, stripeCol, basketCol, t, phase, alpha) {
     if (alpha <= 0.01) return;
-    const pop = flashAge < 0.45 ? 1 + Math.sin((flashAge / 0.45) * Math.PI) * 0.24 : 1;
+    const bob = Math.sin(t * 1.45 + phase) * 8;
+    const sway = Math.sin(t * 0.95 + phase) * 0.055;
     c.save();
-    c.translate(x, y);
-    c.rotate(-0.18 + Math.sin(t * 2.2) * 0.06);
-    c.scale(pop, pop);
+    c.globalAlpha = alpha;
+    c.translate(x, y + bob);
+    c.rotate(sway);
 
-    // Outer radiant rainbow glow halo
-    const g = c.createRadialGradient(0, 0, rx * 0.45, 0, 0, ry * 1.48);
-    g.addColorStop(0, "rgba(254, 240, 138, 0)");
-    g.addColorStop(0.55, "rgba(244, 114, 182, 0.28)");
-    g.addColorStop(0.8, "rgba(103, 232, 249, 0.22)");
+    // Soft pastel glow behind balloon
+    const g = c.createRadialGradient(0, -r * 0.2, r * 0.1, 0, -r * 0.2, r * 1.55);
+    g.addColorStop(0, "rgba(255, 255, 255, 0.34)");
     g.addColorStop(1, "rgba(255, 255, 255, 0)");
-    c.globalAlpha = alpha * (flashAge < 0.45 ? 1.0 : 0.78);
     c.fillStyle = g;
+    c.beginPath(); c.arc(0, -r * 0.2, r * 1.55, 0, Math.PI * 2); c.fill();
+
+    // Ropes + woven basket
+    c.strokeStyle = "rgba(120, 53, 15, 0.72)";
+    c.lineWidth = 1.4;
     c.beginPath();
-    c.ellipse(0, 0, rx * 1.55, ry * 1.48, 0, 0, Math.PI * 2);
+    c.moveTo(-r * 0.24, r * 0.78); c.lineTo(-r * 0.18, r * 1.18);
+    c.moveTo(r * 0.24, r * 0.78); c.lineTo(r * 0.18, r * 1.18);
+    c.stroke();
+
+    c.fillStyle = basketCol;
+    c.strokeStyle = "#451a03";
+    c.lineWidth = 1.6;
+    c.beginPath(); c.roundRect(-r * 0.24, r * 1.15, r * 0.48, r * 0.34, 4); c.fill(); c.stroke();
+
+    // Balloon envelope
+    c.fillStyle = bodyCol;
+    c.strokeStyle = "rgba(255, 255, 255, 0.85)";
+    c.lineWidth = 2.0;
+    c.beginPath();
+    c.moveTo(0, -r * 1.05);
+    c.bezierCurveTo(r * 1.08, -r * 1.05, r * 0.96, r * 0.35, r * 0.28, r * 0.82);
+    c.lineTo(-r * 0.28, r * 0.82);
+    c.bezierCurveTo(-r * 0.96, r * 0.35, -r * 1.08, -r * 1.05, 0, -r * 1.05);
+    c.closePath();
     c.fill();
 
-    // Triple rotating arcade boost hoop rings (gold + pink + cyan)
-    c.globalAlpha = alpha * 0.92;
-    c.strokeStyle = "#fde047";
-    c.lineWidth = 4.5;
-    c.beginPath(); c.ellipse(0, 0, rx, ry, 0, 0, Math.PI * 2); c.stroke();
+    // Center curved festival stripe
+    c.fillStyle = stripeCol;
+    c.beginPath();
+    c.moveTo(0, -r * 1.03);
+    c.bezierCurveTo(r * 0.46, -r * 0.72, r * 0.40, r * 0.35, r * 0.12, r * 0.80);
+    c.lineTo(-r * 0.12, r * 0.80);
+    c.bezierCurveTo(-r * 0.40, r * 0.35, -r * 0.46, -r * 0.72, 0, -r * 1.03);
+    c.closePath();
+    c.fill();
 
-    c.strokeStyle = "#f472b6";
-    c.lineWidth = 2.4;
-    c.setLineDash([12, 8]);
-    c.lineDashOffset = -t * 48;
-    c.beginPath(); c.ellipse(0, 0, rx * 1.18, ry * 1.14, 0, 0, Math.PI * 2); c.stroke();
+    // Crisp rim outline + tiny specular highlight
+    c.stroke();
+    c.fillStyle = "rgba(255, 255, 255, 0.45)";
+    c.beginPath(); c.ellipse(-r * 0.36, -r * 0.42, r * 0.14, r * 0.30, -0.35, 0, Math.PI * 2); c.fill();
+    c.restore();
+  }
 
+  function drawFinaleStarGate(c, x, y, r, t, flashAge, alpha, phase = 0) {
+    if (alpha <= 0.01) return;
+    const pop = flashAge < 0.48 ? 1 + Math.sin((flashAge / 0.48) * Math.PI) * 0.30 : 1;
+    c.save();
+    c.translate(x, y);
+    c.scale(pop, pop);
+
+    // Radiant prismatic aura halo
+    const g = c.createRadialGradient(0, 0, r * 0.25, 0, 0, r * 1.65);
+    g.addColorStop(0, "rgba(254, 240, 138, 0.34)");
+    g.addColorStop(0.5, "rgba(244, 114, 182, 0.26)");
+    g.addColorStop(0.82, "rgba(56, 189, 248, 0.18)");
+    g.addColorStop(1, "rgba(255, 255, 255, 0)");
+    c.globalAlpha = alpha * (flashAge < 0.48 ? 1.0 : 0.82);
+    c.fillStyle = g;
+    c.beginPath(); c.arc(0, 0, r * 1.65, 0, Math.PI * 2); c.fill();
+
+    // Outer dashed orbital ring (rotating counter-clockwise)
+    c.save();
+    c.rotate(-t * 1.35 + phase);
+    c.globalAlpha = alpha * 0.78;
     c.strokeStyle = "#67e8f9";
-    c.lineWidth = 2.0;
-    c.lineDashOffset = t * 56;
-    c.beginPath(); c.ellipse(0, 0, rx * 0.82, ry * 0.84, 0, 0, Math.PI * 2); c.stroke();
+    c.lineWidth = 2.4;
+    c.setLineDash([10, 8]);
+    c.beginPath(); c.arc(0, 0, r * 1.18, 0, Math.PI * 2); c.stroke();
     c.setLineDash([]);
+    c.restore();
 
-    // 4 orbiting star jewels around the hoop rim
-    for (let k = 0; k < 4; k++) {
-      const a = t * 2.6 + (k * Math.PI) / 2;
-      const sx = Math.cos(a) * rx;
-      const sy = Math.sin(a) * ry;
-      drawStar4Sparkle(c, sx, sy, k % 2 === 0 ? 7.5 : 5.5, k % 2 === 0 ? "#ffffff" : "#fde047", t * 4 + k, alpha);
+    // Spinning 5-point crystalline Golden Star Portal!
+    c.save();
+    c.rotate(t * 1.05 + phase);
+    c.globalAlpha = alpha * 0.94;
+    drawStarPath(c, 0, 0, r * 1.02, r * 0.56, 5);
+    c.strokeStyle = "#fde047";
+    c.lineWidth = 4.0;
+    c.stroke();
+
+    drawStarPath(c, 0, 0, r * 0.78, r * 0.43, 5);
+    c.strokeStyle = "#f472b6";
+    c.lineWidth = 2.2;
+    c.stroke();
+    c.restore();
+
+    // 5 orbiting sparkle gems around the star tips
+    for (let k = 0; k < 5; k++) {
+      const a = t * 2.1 + phase + (k * Math.PI * 2) / 5;
+      drawStar4Sparkle(c, Math.cos(a) * r * 1.14, Math.sin(a) * r * 1.14, k % 2 === 0 ? 7.2 : 5.2, k % 2 === 0 ? "#ffffff" : "#fde047", t * 4 + k, alpha);
     }
 
-    // Impact shockwave burst whenever a rider zooms through!
-    if (flashAge < 0.45) {
-      const fp = flashAge / 0.45;
-      c.globalAlpha = alpha * (1 - fp) * 0.85;
+    // Starburst shockwave whenever a hero dashes through!
+    if (flashAge < 0.48) {
+      const fp = flashAge / 0.48;
+      c.globalAlpha = alpha * (1 - fp) * 0.90;
       c.strokeStyle = "#ffffff";
-      c.lineWidth = 4 * (1 - fp);
-      c.beginPath();
-      c.ellipse(0, 0, rx * (1 + fp * 0.95), ry * (1 + fp * 0.95), 0, 0, Math.PI * 2);
+      c.lineWidth = 4.5 * (1 - fp);
+      drawStarPath(c, 0, 0, r * (1.05 + fp * 1.25), r * (0.58 + fp * 0.70), 5);
       c.stroke();
     }
     c.restore();
@@ -3999,95 +4058,86 @@
 
   function drawFinaleFestivalSky(c, W, H, t, cafeLeftX, cafeGroundY, cafeScale, skyMagicFade, portalStrength) {
     if (skyMagicFade <= 0.01) return;
-    const midX = W * 0.60;
-    const topBannerY = Math.max(54, H * 0.09);
+    const midX = W * 0.61;
 
-    // 1. Dreamy Multi-Band Pastel Rainbow Sky-Stream bridging the center sky to the Flamingo Café!
+    // 1. Charming Pastel Festival Hot-Air Balloons drifting gracefully across the sunlit sky!
+    drawHotAirBalloon(c, W * 0.50, H * 0.24, 24 * cafeScale, "#f472b6", "#fde047", "#d97706", t, 0.4, skyMagicFade * 0.88);
+    drawHotAirBalloon(c, W * 0.72, H * 0.20, 18 * cafeScale, "#38bdf8", "#fef08a", "#b45309", t, 2.2, skyMagicFade * 0.78);
+    drawHotAirBalloon(c, W * 0.84, H * 0.30, 15 * cafeScale, "#c084fc", "#f9a8d4", "#92400e", t, 4.1, skyMagicFade * 0.70);
+
+    // 2. Shimmering Rainbow Star-Road Skyway with Animated Speed-Chevrons arcing straight to Flamingo Café!
     if (portalStrength > 0.01) {
-      const streamColors = [
-        "rgba(244, 114, 182, 0.22)",
-        "rgba(251, 191, 36, 0.22)",
-        "rgba(74, 222, 128, 0.20)",
-        "rgba(56, 189, 248, 0.22)",
-        "rgba(192, 132, 252, 0.20)"
+      const sx0 = W * 0.35, sy0 = H * 0.52;
+      const c1x = W * 0.52, c1y = H * 0.14;
+      const c2x = W * 0.70, c2y = H * 0.34;
+      const sx1 = cafeLeftX + 86 * cafeScale, sy1 = cafeGroundY - 22 * cafeScale;
+      const roadColors = [
+        "rgba(244, 114, 182, 0.30)",
+        "rgba(251, 191, 36, 0.30)",
+        "rgba(74, 222, 128, 0.26)",
+        "rgba(56, 189, 248, 0.30)",
+        "rgba(192, 132, 252, 0.28)"
       ];
       c.save();
-      c.globalAlpha = portalStrength * 0.95;
+      c.globalAlpha = portalStrength * 0.96;
       c.lineCap = "round";
-      streamColors.forEach((col, bi) => {
-        const off = (bi - 2) * 11;
+      roadColors.forEach((col, bi) => {
+        const off = (bi - 2) * 11.5;
         c.strokeStyle = col;
-        c.lineWidth = 9.5;
+        c.lineWidth = 10.5;
         c.beginPath();
-        c.moveTo(W * 0.36, H * 0.46 + off + Math.sin(t * 2.2 + bi) * 6);
+        c.moveTo(sx0, sy0 + off + Math.sin(t * 2.4 + bi) * 5);
         c.bezierCurveTo(
-          W * 0.50, H * 0.16 + off + Math.sin(t * 2.8 + bi) * 10,
-          W * 0.68, H * 0.28 + off + Math.cos(t * 2.4 + bi) * 10,
-          cafeLeftX + 86 * cafeScale, cafeGroundY - 22 * cafeScale + off * 0.45
+          c1x, c1y + off + Math.sin(t * 2.9 + bi) * 8,
+          c2x, c2y + off + Math.cos(t * 2.5 + bi) * 8,
+          sx1, sy1 + off * 0.38
         );
         c.stroke();
       });
+
+      // Flowing glowing golden speed-chevrons (» » ») racing along the Rainbow Star-Road!
+      const chevCount = 9;
+      for (let k = 0; k < chevCount; k++) {
+        const u = ((k / chevCount) + t * 0.42) % 1;
+        const inv = 1 - u;
+        const px = inv*inv*inv*sx0 + 3*inv*inv*u*c1x + 3*inv*u*u*c2x + u*u*u*sx1;
+        const py = inv*inv*inv*sy0 + 3*inv*inv*u*c1y + 3*inv*u*u*c2y + u*u*u*sy1;
+        const tx = 3*inv*inv*(c1x - sx0) + 6*inv*u*(c2x - c1x) + 3*u*u*(sx1 - c2x);
+        const ty = 3*inv*inv*(c1y - sy0) + 6*inv*u*(c2y - c1y) + 3*u*u*(sy1 - c2y);
+        const ang = Math.atan2(ty, tx);
+        const fade = Math.sin(u * Math.PI);
+        c.save();
+        c.translate(px, py);
+        c.rotate(ang);
+        c.globalAlpha = portalStrength * fade * 0.85;
+        c.strokeStyle = k % 2 === 0 ? "#fef08a" : "#ffffff";
+        c.lineWidth = 3.0;
+        c.beginPath();
+        c.moveTo(-7, -10); c.lineTo(5, 0); c.lineTo(-7, 10);
+        c.stroke();
+        c.restore();
+      }
       c.restore();
     }
 
-    // 2. Festive Swaying Triangle Pennant Bunting draped across the open upper-center sky!
-    const buntX0 = W * 0.40, buntY0 = topBannerY - 6;
-    const buntX1 = Math.min(W - 24, cafeLeftX + 139 * cafeScale);
-    const buntY1 = Math.max(topBannerY + 28, cafeGroundY - 228 * cafeScale);
-    const buntColors = ["#f472b6", "#fde047", "#38bdf8", "#4ade80", "#c084fc", "#fb923c"];
+    // 3. Drifting Pastel Soap Bubbles & Glowing Musical Notes rising across the sunlit sky!
     c.save();
-    c.globalAlpha = skyMagicFade * 0.92;
-    c.strokeStyle = "rgba(255, 255, 255, 0.82)";
-    c.lineWidth = 2.0;
-    c.beginPath();
-    c.moveTo(buntX0, buntY0);
-    c.quadraticCurveTo((buntX0 + buntX1) * 0.5, Math.max(buntY0, buntY1) + 42 + Math.sin(t * 2.2) * 5, buntX1, buntY1);
-    c.stroke();
-    const flagCount = 13;
-    for (let f = 1; f < flagCount; f++) {
-      const fu = f / flagCount;
-      const inv = 1 - fu;
-      const cyMid = Math.max(buntY0, buntY1) + 42 + Math.sin(t * 2.2) * 5;
-      const fx = inv * inv * buntX0 + 2 * inv * fu * ((buntX0 + buntX1) * 0.5) + fu * fu * buntX1;
-      const fy = inv * inv * buntY0 + 2 * inv * fu * cyMid + fu * fu * buntY1;
-      const sway = Math.sin(t * 4.2 + f * 0.7) * 0.14;
-      c.save();
-      c.translate(fx, fy);
-      c.rotate(sway);
-      c.fillStyle = buntColors[f % buntColors.length];
-      c.beginPath();
-      c.moveTo(-10, 0);
-      c.lineTo(10, 0);
-      c.lineTo(0, 21);
-      c.closePath();
-      c.fill();
-      c.strokeStyle = "rgba(255,255,255,0.65)";
-      c.lineWidth = 1.1;
-      c.stroke();
-      c.restore();
-    }
-    c.restore();
-
-    // 3. Drifting Pastel Heart Bubbles & Musical Notes rising from the sunny meadow!
-    c.save();
-    for (let k = 0; k < 10; k++) {
+    for (let k = 0; k < 12; k++) {
       const cycle = ((t * (0.14 + (k % 3) * 0.03) + k * 0.17) % 1);
-      const bx = W * (0.42 + (k * 0.045) + Math.sin(t * 1.9 + k * 1.3) * 0.024);
-      const by = H * (0.92 - cycle * 0.68);
-      const bAlpha = Math.sin(cycle * Math.PI) * skyMagicFade * 0.78;
+      const bx = W * (0.40 + (k * 0.046) + Math.sin(t * 1.9 + k * 1.3) * 0.024);
+      const by = H * (0.92 - cycle * 0.70);
+      const bAlpha = Math.sin(cycle * Math.PI) * skyMagicFade * 0.80;
       if (bAlpha <= 0.02) continue;
       c.globalAlpha = bAlpha;
       if (k % 2 === 0) {
-        // Floating glowing pastel soap-heart bubble
-        const r = 10 + (k % 3) * 4;
+        const r = 9 + (k % 3) * 4;
         c.fillStyle = k % 4 === 0 ? "rgba(244, 114, 182, 0.28)" : "rgba(103, 232, 249, 0.28)";
-        c.strokeStyle = "rgba(255, 255, 255, 0.75)";
+        c.strokeStyle = "rgba(255, 255, 255, 0.78)";
         c.lineWidth = 1.4;
         c.beginPath(); c.arc(bx, by, r, 0, Math.PI * 2); c.fill(); c.stroke();
-        c.fillStyle = "rgba(255,255,255,0.85)";
+        c.fillStyle = "rgba(255,255,255,0.88)";
         c.beginPath(); c.arc(bx - r * 0.32, by - r * 0.32, r * 0.22, 0, Math.PI * 2); c.fill();
       } else {
-        // Floating musical note
         c.fillStyle = k % 3 === 0 ? "#fde047" : "#f472b6";
         c.font = `900 ${16 + (k % 3) * 4}px 'Plus Jakarta Sans', sans-serif`;
         c.textAlign = "center"; c.textBaseline = "middle";
@@ -4096,26 +4146,32 @@
     }
     c.restore();
 
-    // 4. Center-Sky Celebratory "2026 TEAM FLAMINGO FINALE" Ribbon Emblem during Phase B->C!
+    // 4. Center-Sky Celebratory Star-Stage Finale Banner (with sparkling side stars!)
     const emblemAlpha = Math.min(1, Math.max(0, (t - PARADE_LAUNCH_T) / 1.0)) * skyMagicFade;
     if (emblemAlpha > 0.02) {
       const bobY = Math.sin(t * 3.0) * 4;
-      const ex = midX, ey = H * 0.145 + bobY;
+      const ex = midX, ey = H * 0.115 + bobY;
       c.save();
-      c.globalAlpha = emblemAlpha * 0.94;
-      c.fillStyle = "rgba(15, 23, 58, 0.76)";
+      c.globalAlpha = emblemAlpha * 0.96;
+      const bg = c.createLinearGradient(ex - 165, ey - 19, ex + 165, ey + 19);
+      bg.addColorStop(0, "rgba(30, 27, 75, 0.88)");
+      bg.addColorStop(0.5, "rgba(88, 28, 135, 0.86)");
+      bg.addColorStop(1, "rgba(30, 27, 75, 0.88)");
+      c.fillStyle = bg;
       c.strokeStyle = "#fde047";
-      c.lineWidth = 2.0;
-      c.beginPath(); c.roundRect(ex - 148, ey - 17, 296, 34, 17); c.fill(); c.stroke();
+      c.lineWidth = 2.4;
+      c.beginPath(); c.roundRect(ex - 168, ey - 19, 336, 38, 19); c.fill(); c.stroke();
+      drawStar4Sparkle(c, ex - 154, ey, 7.5, "#fde047", t * 2.4, emblemAlpha);
+      drawStar4Sparkle(c, ex + 154, ey, 7.5, "#f472b6", -t * 2.4, emblemAlpha);
       c.fillStyle = "#fef08a";
-      c.font = "900 13px 'Plus Jakarta Sans', sans-serif";
+      c.font = "900 13.5px 'Plus Jakarta Sans', sans-serif";
       c.textAlign = "center"; c.textBaseline = "middle";
       const arrived = cafeEnteredSet.size;
       const label = arrived >= sprites.length
         ? "👑 ALL 14 FLAMINGO RIDERS HOME! 🦩✨"
         : (arrived > 0
           ? `✨ FLAMINGO CAFÉ FINALE · ${arrived} / ${sprites.length} HOME 🦩`
-          : "✨ TEAM FLAMINGO · 2026 GRAND PARADE 🦩");
+          : "✨ TEAM FLAMINGO · 2026 STARLIGHT FINALE 🦩");
       c.fillText(label, ex, ey + 0.5);
       c.restore();
     }
@@ -4192,16 +4248,21 @@
       }
     });
 
-    // 0c. Floating Golden Arcade Star Boost Ring in the Center Sky (flashes each time a rider zooms past mid-flight!)
-    const boostRingX = W * 0.61;
-    const boostRingY = H * 0.39 + Math.sin(t * 2.5) * 8;
-    let boostFlashAge = 9;
+    // 0c. Twin Rotating Crystalline 5-Point Star-Gate Checkpoints along the Rainbow Star-Road!
+    const gate1X = W * 0.55;
+    const gate1Y = H * 0.34 + Math.sin(t * 2.4) * 7;
+    const gate2X = W * 0.70;
+    const gate2Y = H * 0.48 + Math.cos(t * 2.6) * 7;
+    let gate1Flash = 9, gate2Flash = 9;
     for (let bi = 0; bi < sprites.length; bi++) {
-      const tMid = PARADE_CAFE_START_T + bi * PARADE_CAFE_STEP + PARADE_CAFE_FLY_DUR * 0.48;
-      if (t >= tMid && t - tMid < boostFlashAge) boostFlashAge = t - tMid;
+      const tG1 = PARADE_CAFE_START_T + bi * PARADE_CAFE_STEP + PARADE_CAFE_FLY_DUR * 0.36;
+      const tG2 = PARADE_CAFE_START_T + bi * PARADE_CAFE_STEP + PARADE_CAFE_FLY_DUR * 0.68;
+      if (t >= tG1 && t - tG1 < gate1Flash) gate1Flash = t - tG1;
+      if (t >= tG2 && t - tG2 < gate2Flash) gate2Flash = t - tG2;
     }
     if (portalStrength > 0.02) {
-      drawFinaleBoostRing(c, boostRingX, boostRingY, 26 * cafeScale, 48 * cafeScale, t, boostFlashAge, portalStrength);
+      drawFinaleStarGate(c, gate1X, gate1Y, 34 * cafeScale, t, gate1Flash, portalStrength, 0);
+      drawFinaleStarGate(c, gate2X, gate2Y, 28 * cafeScale, t, gate2Flash, portalStrength, 1.4);
     }
 
     // 1. Flamingo Café Warm Golden Welcome Beam + Squash-Hop Bouncing Café + 14-Star Party Arch!
@@ -4714,6 +4775,9 @@
           spawnHeart(roofX + (i - 5) * 12, roofY, 0, sp.accent);
           spawnStepSparks(cafeDoorX, cafeDoorY - 12 * cafeScale, 14, sp.accent2);
           spawnScorePopup(roofX + ((i % 3) - 1) * 28, roofY - 18, `♥ ${sp.name}! +1000`, sp.accent, false);
+          if (i % 2 === 1) {
+            spawnFirework(roofX + ((i % 5) - 2) * 32 * cafeScale, roofY - 58 * cafeScale, false, [sp.accent, sp.accent2, "#fef08a"]);
+          }
         }
         if (i === 0 && !cafeConfettiFired) {
           cafeConfettiFired = true;
@@ -4721,6 +4785,9 @@
           spawnFirework(cafeLeftX + 26 * cafeScale, cafeGroundY - 210 * cafeScale, true, ["#f472b6", "#fde047", "#38bdf8"]);
           spawnFirework(cafeLeftX + 245 * cafeScale, cafeGroundY - 205 * cafeScale, true, ["#4ade80", "#facc15", "#e879f9"]);
           spawnScorePopup(cafeLeftX + 139 * cafeScale, cafeGroundY - 178 * cafeScale, "★ STAGE CLEAR! +5000 ★", "#fde047", true);
+        }
+        if (cafeEnteredSet.size === sprites.length && i === sprites.length - 1) {
+          spawnFirework(cafeLeftX + 139 * cafeScale, cafeGroundY - 220 * cafeScale, true, ["#fde047", "#f472b6", "#67e8f9"]);
         }
       }
 
@@ -5901,14 +5968,15 @@
         }
 
         // ALL 14 Flamingo Family pixel riders cheering & hopping along the bottom front-row audience rail!!
-        const crowdY = Math.min(H - 86, floorY + 28);
-        const crowdStep = (W * 0.88) / Math.max(1, SQUAD_DEFS.length - 1);
-        const cheerAmp = ct >= 7.55 ? 14 : 6;
+        const crowdSpriteH = Math.round(Math.max(58, Math.min(76, W * 0.048)));
+        const crowdY = Math.min(H - 94, floorY + 46);
+        const crowdStep = (W * 0.91) / Math.max(1, SQUAD_DEFS.length - 1);
+        const cheerAmp = ct >= 7.55 ? 16 : 7;
         const cheerFreq = ct >= 7.55 ? 10.5 : 6.2;
         for (let si = 0; si < SQUAD_DEFS.length; si++) {
-          const cx = W * 0.06 + si * crowdStep;
+          const cx = W * 0.045 + si * crowdStep;
           const hop = Math.abs(Math.sin(ct * cheerFreq + si * 0.65)) * cheerAmp;
-          drawSpriteByIdx(si, cx, crowdY - hop, 40, Math.sin(ct * 5 + si) * 0.06, si >= 7);
+          drawSpriteByIdx(si, cx, crowdY - hop, crowdSpriteH, Math.sin(ct * 5 + si) * 0.06, si >= 7);
         }
 
         // Brief bright celebratory gold flash right on the 7.55s Superstar hit!
