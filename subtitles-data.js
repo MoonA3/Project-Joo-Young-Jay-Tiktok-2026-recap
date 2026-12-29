@@ -14584,3 +14584,1785 @@ window.VIDEO_SUBTITLES = {
     }
   ]
 };
+
+// === 2-HOUR DIRECTOR'S CUT REMAPPED SUBTITLES (AUTO-GENERATED) ===
+if (window.VIDEO_SUBTITLES) {
+  Object.assign(window.VIDEO_SUBTITLES, {
+  "match-01-tele-4x.mp4": [
+    {
+      "start": 53.57,
+      "end": 56.87,
+      "ko": "감사합니다! 땡큐 에브리바디! 렛츠—",
+      "en": "Thank you everybody, thank you! Let's—"
+    },
+    {
+      "start": 59.22,
+      "end": 61.06,
+      "ko": "렛츠고 AJ!",
+      "en": "Let's go AJ!"
+    },
+    {
+      "start": 72.25,
+      "end": 76.9,
+      "ko": "호야 땡큐! 가자 가자! 와 글러브 개 잘 먹어, 무슨 일이야?!",
+      "en": "Thank you Hoya! Let's go! Bro this glove is hitting nonstop, what is going on?!"
+    },
+    {
+      "start": 79.4,
+      "end": 84.12,
+      "ko": "글러브 개 잘 먹어! 아하 글러브! 와우 어썸 구찌 글러브!",
+      "en": "It hits the glove again! Haha glove! Wow awesome Gucci Glove!"
+    },
+    {
+      "start": 84.12,
+      "end": 88.1,
+      "ko": "AJ 것도 글러브 터졌어! 어썸! 렛츠고 렛츠고!",
+      "en": "AJ, yours hit the glove too! Awesome! Let's go, let's go!"
+    },
+    {
+      "start": 89.29,
+      "end": 92.42,
+      "ko": "렛츠고 AJ! 렛츠고! 렛츠고!",
+      "en": "Let's go AJ! Let's go! Let's go!"
+    },
+    {
+      "start": 97.84,
+      "end": 98.94,
+      "ko": "50초!",
+      "en": "50 seconds!"
+    },
+    {
+      "start": 103.38,
+      "end": 108.28,
+      "ko": "이거 최고 점수 1·2·3위한테 선물 있대! 랭킹!",
+      "en": "Top 1, 2, 3 highest scores get prizes on this leaderboard!"
+    },
+    {
+      "start": 123.28,
+      "end": 125.95,
+      "ko": "50초 타이머... 오 땡!",
+      "en": "Timer... awesome!"
+    },
+    {
+      "start": 129.78,
+      "end": 133.9,
+      "ko": "레드버드 글러브! 아 잠깐만, 우리 글러브가 충분한가?",
+      "en": "Redbird glove! Wait a sec, do we have enough gloves?"
+    },
+    {
+      "start": 136.72,
+      "end": 139.92,
+      "ko": "알렉시아, 주주, 고마워요!",
+      "en": "Yep, Alexia! Juju, thank you!"
+    },
+    {
+      "start": 148.32,
+      "end": 150.32,
+      "ko": "30초 남았습니다!",
+      "en": "30 seconds!"
+    },
+    {
+      "start": 152.72,
+      "end": 155.92,
+      "ko": "AJ 가자! AJ 가자!!",
+      "en": "AJ, let's go! AJ, let's go!!"
+    },
+    {
+      "start": 163.52,
+      "end": 166.92,
+      "ko": "조시 고마워요! 조시 가자! 10초 남았어요!",
+      "en": "Josie, thank you! Josie, let's go! 10 seconds!"
+    },
+    {
+      "start": 167.13,
+      "end": 170.07,
+      "ko": "10초... 아닌가?",
+      "en": "10 seconds—no?"
+    },
+    {
+      "start": 170.48,
+      "end": 173.52,
+      "ko": "아 내 화면이 느리구나, 내 컴퓨터가 느린데?",
+      "en": "Oh my screen is lagging, is my PC lagging?"
+    }
+  ],
+  "match-02-ace-4x.mp4": [
+    {
+      "start": 54.45,
+      "end": 56.79,
+      "ko": "레츠고! 여러분 감사합니다! 세상에!",
+      "en": "Let's go! Thank you everyone! Oh my God!"
+    },
+    {
+      "start": 61.4,
+      "end": 63.1,
+      "ko": "글러브 적중했어!! 오 예아!",
+      "en": "I hit the glove!! Oh yeah!"
+    },
+    {
+      "start": 64.6,
+      "end": 68.87,
+      "ko": "오 레츠고!! 레츠고!!",
+      "en": "Oh let's go! Oh let's go!"
+    },
+    {
+      "start": 70.59,
+      "end": 72.65,
+      "ko": "레츠고! 할 수 있어, 할 수 있어!",
+      "en": "Let's go! We can do it, we can do it!"
+    },
+    {
+      "start": 74.49,
+      "end": 79.39,
+      "ko": "주주 땡큐! AJ 땡큐! 조시 땡큐! 완탄 땡큐!",
+      "en": "Juju thank you! AJ thank you! Josie thank you! Wonton thank you!"
+    },
+    {
+      "start": 81.17,
+      "end": 82.19,
+      "ko": "어머, 너무 예쁘다!",
+      "en": "Oh my, so pretty!"
+    },
+    {
+      "start": 86.7,
+      "end": 87.42,
+      "ko": "데릭 헬로!",
+      "en": "Hello Derek!"
+    },
+    {
+      "start": 88.5,
+      "end": 92.48,
+      "ko": "레츠고! 할 수 있어, 아마도 할 수 있어!",
+      "en": "Let's go! We can do it—maybe we can do it!"
+    },
+    {
+      "start": 94.42,
+      "end": 98.47,
+      "ko": "어? 뭐야, 무슨 일이야?!",
+      "en": "What, what's going on?!"
+    },
+    {
+      "start": 99.67,
+      "end": 100.27,
+      "ko": "뭐야?!",
+      "en": "What?!"
+    },
+    {
+      "start": 108.12,
+      "end": 110.92,
+      "ko": "오케이...",
+      "en": "Okay..."
+    },
+    {
+      "start": 111.92,
+      "end": 115.12,
+      "ko": "여러분...",
+      "en": "Guys..."
+    },
+    {
+      "start": 120.67,
+      "end": 124.27,
+      "ko": "기다려, 잠깐만, 잠깐만!!",
+      "en": "Wait, wait, wait, wait!!"
+    },
+    {
+      "start": 126.09,
+      "end": 127.52,
+      "ko": "AJ 땡큐!",
+      "en": "AJ thank you!"
+    },
+    {
+      "start": 128.52,
+      "end": 129.72,
+      "ko": "이매뉴얼 땡큐!",
+      "en": "Emmanuel thank you!"
+    },
+    {
+      "start": 139.02,
+      "end": 142.97,
+      "ko": "할 수 있어! 할 수 있어! 할 수 있어!",
+      "en": "We can do it! We can do it! We can do it!"
+    },
+    {
+      "start": 143.95,
+      "end": 148.87,
+      "ko": "오케이 10초 남았습니다! 끝까지 모르는 거예요 제발!!",
+      "en": "Okay ten seconds left guys! You never know guys, please!!"
+    },
+    {
+      "start": 148.97,
+      "end": 152.02,
+      "ko": "조시 가자!! 다들 가자!!",
+      "en": "Josie, let's go!! Let's go, guys!!"
+    },
+    {
+      "start": 152.12,
+      "end": 155.12,
+      "ko": "제발, 여러분 제발 제발 제발!!",
+      "en": "Okay guys, guys, please, please, please!!"
+    },
+    {
+      "start": 155.22,
+      "end": 158.52,
+      "ko": "나이스! 아니— 나이스! 나이스 원, 나이스 원!",
+      "en": "Nice! No— nice! Nice one, nice one!"
+    },
+    {
+      "start": 158.62,
+      "end": 161.62,
+      "ko": "다들 가자! 가자!!",
+      "en": "Guys, let's go! Let's go!!"
+    },
+    {
+      "start": 162.92,
+      "end": 165.97,
+      "ko": "오오오 형 최고! 형 최고!!",
+      "en": "Whoaaa, hyung is the best! Hyung is the best!!"
+    },
+    {
+      "start": 166.07,
+      "end": 169.32,
+      "ko": "카를로스 고마워! 완탄 고마워! 헤일리 고마워! TP 고마워!",
+      "en": "Carlos thank you! Wonton thank you! Haley thank you! TP thank you!"
+    },
+    {
+      "start": 169.42,
+      "end": 171.02,
+      "ko": "제발, 제발, 제발, 제발, 제발!!",
+      "en": "Did we— please, please, please, please, please!!"
+    }
+  ],
+  "match-03-po-4x.mp4": [
+    {
+      "start": 52,
+      "end": 54.47,
+      "ko": "노란색 라라(텔레토비) 모아야 돼요! 라라 뜨게 해보자!",
+      "en": "We need to get Laa-Laa the yellow one! Let's hope we get Laa-Laa!"
+    },
+    {
+      "start": 58.81,
+      "end": 63.75,
+      "ko": "AJ 땡큐! 텔레토비 대침공이네 ㅋㅋ",
+      "en": "Thank you AJ! Total Teletubbies invasion lol!"
+    },
+    {
+      "start": 73.34,
+      "end": 77.96,
+      "ko": "오 AJ 어썸! AJ 구찌 글러브 대박!!",
+      "en": "Oh AJ awesome! Gucci glove for AJ, awesome!!"
+    },
+    {
+      "start": 84.61,
+      "end": 87.31,
+      "ko": "여러분 1분 남았어요! 1분 남았습니다!",
+      "en": "Guys one minute left! One minute left!"
+    },
+    {
+      "start": 88.91,
+      "end": 93.62,
+      "ko": "라라 떴다!! 핑크 카우보이·AJ 너무 고마워요!",
+      "en": "We got Laa-Laa!! Thank you Pink Cowboy & AJ so much!"
+    },
+    {
+      "start": 95.78,
+      "end": 100.26,
+      "ko": "AJ 고마워요! 여러분 40초 남았습니다!",
+      "en": "Thank you AJ! Okay guys, 40 seconds left!"
+    },
+    {
+      "start": 106.07,
+      "end": 107.05,
+      "ko": "무슨 노래 틀까?",
+      "en": "What should I play?"
+    },
+    {
+      "start": 112.45,
+      "end": 114.93,
+      "ko": "아 이 노래 틀게요, 내가 듣고 싶어서!",
+      "en": "I'm gonna play this because I want to listen to it!"
+    },
+    {
+      "start": 116.64,
+      "end": 119.9,
+      "ko": "오케이 조시 땡큐! 감사해요!",
+      "en": "Okay Josie thank you! Thank you!"
+    },
+    {
+      "start": 121.95,
+      "end": 122.8,
+      "ko": "감사합니다!",
+      "en": "Thank you!"
+    },
+    {
+      "start": 137.44,
+      "end": 139.02,
+      "ko": "상대팀 부스터 다 떨어졌나 봐, 오케이!",
+      "en": "They're out of boosters! Okay okay okay!"
+    },
+    {
+      "start": 140.54,
+      "end": 143.02,
+      "ko": "우리가 이겼어!!",
+      "en": "We won!!"
+    },
+    {
+      "start": 195.68,
+      "end": 196.88,
+      "ko": "뮤커스 오케이!",
+      "en": "Meowkus told you, okay!"
+    },
+    {
+      "start": 201.71,
+      "end": 202.98,
+      "ko": "감사합니다! 예스!",
+      "en": "Thank you! Yes!"
+    },
+    {
+      "start": 238.57,
+      "end": 241.58,
+      "ko": "아 블루버드 업, 카스 업! 카스 땡큐!",
+      "en": "Ah Bluebird up, Cass up! Cass thank you!"
+    },
+    {
+      "start": 241.88,
+      "end": 244.13,
+      "ko": "와 뮤커스 미쳤다 고마워!",
+      "en": "Whoa Meowkus that was awesome, thank you!"
+    },
+    {
+      "start": 245.14,
+      "end": 247.13,
+      "ko": "블루버드 너무 고마워!",
+      "en": "Bluebird thank you!"
+    },
+    {
+      "start": 253.88,
+      "end": 257.48,
+      "ko": "AC 땡큐! 블루버드 땡큐!",
+      "en": "AC thank you! Bluebird thank you!"
+    },
+    {
+      "start": 259.38,
+      "end": 260.28,
+      "ko": "AC 최고!!",
+      "en": "AC is awesome!!"
+    },
+    {
+      "start": 266.48,
+      "end": 268.33,
+      "ko": "여러분 혹시 그거 봤어요?",
+      "en": "Guys does anybody see how..."
+    },
+    {
+      "start": 278.78,
+      "end": 283.83,
+      "ko": "AC가 저 선물 도배하는 속도 좀 보세요!!",
+      "en": "...AC is spamming that gift?!"
+    },
+    {
+      "start": 284.9,
+      "end": 286.08,
+      "ko": "응 조시, 나도 알아 ㅋㅋ",
+      "en": "Yeah Josie, I know lol!"
+    },
+    {
+      "start": 292.17,
+      "end": 295.38,
+      "ko": "조시 너무 귀여웠어! 진짜 귀여웠어 조시!",
+      "en": "Josie, that was so cute! That was so cute, Josie!"
+    },
+    {
+      "start": 297.21,
+      "end": 298.68,
+      "ko": "AJ 땡큐! 조시 땡큐!",
+      "en": "Thank you AJ! Thank you Josie!"
+    },
+    {
+      "start": 353.42,
+      "end": 353.95,
+      "ko": "좋아, 해보자!",
+      "en": "Sure!"
+    },
+    {
+      "start": 358.45,
+      "end": 364.63,
+      "ko": "한 번만 쓰자! 계속 쓰면 버그처럼 꼬일 수 있어서.",
+      "en": "Let's only use it once—spamming it kind of bugs out."
+    },
+    {
+      "start": 372.17,
+      "end": 375.05,
+      "ko": "너무 감사합니다! 인기 투표도 고마워요!",
+      "en": "Thank you so much! Thank you for the popular vote!"
+    },
+    {
+      "start": 383.97,
+      "end": 386.95,
+      "ko": "\"Gonna be, gonna be golden\" 흥얼거리다가...",
+      "en": "Humming \"Gonna be, gonna be golden\"..."
+    },
+    {
+      "start": 387.9,
+      "end": 390.35,
+      "ko": "나 머리 진짜 잘라야겠지?",
+      "en": "I really need to cut my hair, right?"
+    },
+    {
+      "start": 395.85,
+      "end": 396.7,
+      "ko": "상대팀 미스트 썼다!",
+      "en": "They sent a mist!"
+    },
+    {
+      "start": 397.81,
+      "end": 401.15,
+      "ko": "렉시아 내 거 지금 쓸게, 네 건 금요일에 쓰자!",
+      "en": "Lexia let me use mine and save yours for Friday!"
+    },
+    {
+      "start": 402.25,
+      "end": 406.25,
+      "ko": "쓰고 싶은 분 쓰셔도 돼요~ 30—",
+      "en": "Anyone who wants can drop too! 30—"
+    },
+    {
+      "start": 418.39,
+      "end": 420.95,
+      "ko": "30초 남았습니다! 2번 부스터!",
+      "en": "30 seconds left! Number two booster!"
+    },
+    {
+      "start": 423.95,
+      "end": 425.8,
+      "ko": "2번 부스터 블루버드!",
+      "en": "Number two booster is Bluebird!"
+    },
+    {
+      "start": 428.1,
+      "end": 430.35,
+      "ko": "글러브 터지면 이긴다!!",
+      "en": "This glove could win it!!"
+    },
+    {
+      "start": 433.75,
+      "end": 434.4,
+      "ko": "190K?!",
+      "en": "190K?!"
+    },
+    {
+      "start": 435.15,
+      "end": 436.45,
+      "ko": "와 20,000점 추가!",
+      "en": "Whoa, that's 20,000 points!"
+    },
+    {
+      "start": 457.25,
+      "end": 460.05,
+      "ko": "안 먹었어.",
+      "en": "I haven't eaten."
+    }
+  ],
+  "trim-g18-valkyrie.mp4": [
+    {
+      "start": 0,
+      "end": 3.2,
+      "ko": "아까 뭐 확인하다가 잠깐...",
+      "en": "I was checking something earlier, wait..."
+    },
+    {
+      "start": 3.95,
+      "end": 7.5,
+      "ko": "가보자!! 이거 간다고?! 발키리?!",
+      "en": "Let's go!! We're going for it?! Valkyrie?!"
+    },
+    {
+      "start": 7.75,
+      "end": 12.8,
+      "ko": "발키리!! 발키리!! 가보자!!",
+      "en": "VALKYRIE!! VALKYRIE!! Let's go!!"
+    },
+    {
+      "start": 13.5,
+      "end": 18.8,
+      "ko": "와 이거 간다!! 발키리!!",
+      "en": "Whoa it's happening!! VALKYRIE!!"
+    },
+    {
+      "start": 19.2,
+      "end": 23.6,
+      "ko": "와— 미쳤다, 미쳤다!!",
+      "en": "Whoa—INSANE, INSANE!!"
+    },
+    {
+      "start": 25.15,
+      "end": 30.4,
+      "ko": "발키리!! 잠깐 어떻게 한 거야?!",
+      "en": "Valkyrie!! Wait, how did you do that?!"
+    },
+    {
+      "start": 31.4,
+      "end": 35,
+      "ko": "원래 뭐 조건 달성해야 열리지 않아?",
+      "en": "Don't you have to unlock something first?"
+    },
+    {
+      "start": 37.6,
+      "end": 41.2,
+      "ko": "마이큐 발키리! (몰라 몰라~)",
+      "en": "MyQ Valkyrie!"
+    },
+    {
+      "start": 43.6,
+      "end": 46,
+      "ko": "파울라 헬로!",
+      "en": "Paula hello!"
+    },
+    {
+      "start": 47.2,
+      "end": 51.3,
+      "ko": "여러분 비 케어풀! 와 대박! 조시, 어떻게 한 거야?!",
+      "en": "Be careful! Whoa awesome! Josie, how?!"
+    },
+    {
+      "start": 51.7,
+      "end": 55.2,
+      "ko": "오 라일라! 비 케어풀, 비 케어풀!",
+      "en": "Oh Layla! Be careful, be careful!"
+    },
+    {
+      "start": 57.15,
+      "end": 60.4,
+      "ko": "임마누엘 안녕!! 오 마이 굿니스!!",
+      "en": "Hello Emmanuel!! Oh my goodness!!"
+    },
+    {
+      "start": 64.4,
+      "end": 67.4,
+      "ko": "조심해, 스나이퍼!",
+      "en": "Be careful, sniper!"
+    },
+    {
+      "start": 70.1,
+      "end": 74.8,
+      "ko": "임마누엘 안녕! 와 축하드려요 여러분, 감사합니다!",
+      "en": "Hello Emmanuel! Congrats everyone, thank you!"
+    },
+    {
+      "start": 76.2,
+      "end": 81.5,
+      "ko": "조시, 호세, 블루버드 고마워요! 감사합니다 여러분!",
+      "en": "Josie, José, Bluebird thank you! Thank you everyone!"
+    },
+    {
+      "start": 86.8,
+      "end": 93,
+      "ko": "최고야! 호세 레벨 업!! 호세 레벨 업!!",
+      "en": "Awesome! Awesome, Jose level up!! Jose level up!!"
+    },
+    {
+      "start": 96.45,
+      "end": 100.5,
+      "ko": "세상에, 호세는 내 영웅이야!",
+      "en": "My goodness, José's my hero!"
+    }
+  ],
+  "trim-g10-lv36.mp4": [
+    {
+      "start": 0,
+      "end": 0.6,
+      "ko": "과연 우리가... 설마 저쪽에서 스나이프 하겠어?",
+      "en": "Will we be able to... They're not gonna snipe, are they?"
+    },
+    {
+      "start": 0.6,
+      "end": 6,
+      "ko": "이매뉴얼 정말 고마워!! 완탄 고마워—어, 완탄?!",
+      "en": "Emmanuel, thank you so much!! Wonton thank you—Wonton?!"
+    },
+    {
+      "start": 7.6,
+      "end": 12.6,
+      "ko": "샤자르, 지나 정말 고마워!",
+      "en": "Shazar, Gina, thank you so much!"
+    },
+    {
+      "start": 12.8,
+      "end": 18,
+      "ko": "완탄 뭐야?! 고마워 완탄! / 한 3K 정도 필요해 / 이매뉴얼 고마워!",
+      "en": "Wonton, what the heck?! Thank you Wonton! Emmanuel, thank you!"
+    },
+    {
+      "start": 18.4,
+      "end": 23.8,
+      "ko": "조시 글러브 떴어?! 우리 코인에 글러브가 떴다고?! 로엔 50초 남았어!",
+      "en": "Josie got a glove?! Our coin got a glove?! Roen, you have 50 seconds left!"
+    },
+    {
+      "start": 24,
+      "end": 30.6,
+      "ko": "50초 남았어! 헤일리~ 나 저거 띄워줘야 돼! 으아아—",
+      "en": "50 seconds left! Haley, I need that cheer here!"
+    },
+    {
+      "start": 31,
+      "end": 35.2,
+      "ko": "사운드 어디 갔어? 사운드 좀 줘요!",
+      "en": "Where's the sound?! Give me the sound!"
+    },
+    {
+      "start": 35.2,
+      "end": 40.6,
+      "ko": "40초... 이제 30초 남았어! 아 인터넷 왜 이래!",
+      "en": "40—now 30 seconds left! Ugh, this internet is annoying me!"
+    },
+    {
+      "start": 41.1,
+      "end": 46.5,
+      "ko": "하나만 더 필요해! 여러분 30초 남았어요, 30초!",
+      "en": "We still need one! Guys, 30 seconds left!"
+    },
+    {
+      "start": 46.6,
+      "end": 50.98,
+      "ko": "2~3천 점쯤? 우리 안전할 거예요, 코인 아껴요!",
+      "en": "Around 2 or 3K—I think we're safe, save your coins guys!"
+    },
+    {
+      "start": 51,
+      "end": 56.8,
+      "ko": "마지막 20초! 안 돼—!",
+      "en": "Last 20 seconds! Nooo!"
+    },
+    {
+      "start": 58.4,
+      "end": 62.8,
+      "ko": "여러분 10초 남았습니다! 10초! 오 마이 갓...",
+      "en": "Guys, 10 seconds left! 10 seconds! Oh my gosh..."
+    },
+    {
+      "start": 67.8,
+      "end": 73,
+      "ko": "헤일리 고마워, 헤일리 고마워!",
+      "en": "Haley thank you, Haley thank you!"
+    },
+    {
+      "start": 73.2,
+      "end": 79.2,
+      "ko": "완탄!! 고마워 완탄!! 빠밤빰—! 고마워 완탄!",
+      "en": "Wonton!! Thank you Wonton!! Thank you Wonton!"
+    },
+    {
+      "start": 81,
+      "end": 82.6,
+      "ko": "자정 됐다! 12시 됐어.",
+      "en": "It's midnight! Midnight."
+    },
+    {
+      "start": 82.8,
+      "end": 89,
+      "ko": "12시 됐다! / 안 돼!! 12시 넘어서도 들어가?!",
+      "en": "It's midnight! / Nooo!! This counts after 12?!"
+    },
+    {
+      "start": 89.4,
+      "end": 96.2,
+      "ko": "나 A1 3등이었는데 안 돼!! / 너 떨어졌어? 떨어졌어?",
+      "en": "I'm in A1 3rd place, nooo!! / Did you lose it? Did you lose it?"
+    },
+    {
+      "start": 97.6,
+      "end": 101.8,
+      "ko": "무슨 일이야? 무슨 일이야 로엔?!",
+      "en": "What happened? What happened, Roen?!"
+    },
+    {
+      "start": 102.5,
+      "end": 104.9,
+      "ko": "으아아—!!",
+      "en": "AAAAH—!!"
+    },
+    {
+      "start": 105,
+      "end": 108.5,
+      "ko": "우리 조각 얻었어!! 조각 얻었다 여러분!!",
+      "en": "We got a frag!! We got a frag, guys!!"
+    },
+    {
+      "start": 109.9,
+      "end": 115.1,
+      "ko": "헤일리, 조시, 완탄, AJ 고마워!!",
+      "en": "Haley, Josie, Wonton, AJ—thank you!!"
+    },
+    {
+      "start": 115.2,
+      "end": 120.9,
+      "ko": "카를로스, 포레스트, 호야 고마워!!",
+      "en": "Carlos, Forest, Hoya—thank you!!"
+    },
+    {
+      "start": 120.95,
+      "end": 126.8,
+      "ko": "문선 고마워! 다들 진짜 최고야!!",
+      "en": "Moon Sun thank you! Awesome, guys, awesome!!"
+    },
+    {
+      "start": 127.3,
+      "end": 131.6,
+      "ko": "우리 조각 얻었어! 도와줘서 너무 고마워요!",
+      "en": "We got a frag, guys! Thank you so much for all your help!"
+    },
+    {
+      "start": 133.8,
+      "end": 139.8,
+      "ko": "너 슬퍼? / 나 조각 잃었어 / B리그로 내려와, 거기가 네 자리야!",
+      "en": "Are you sad? / I lost my frag / Come down to B League, that's where you belong!"
+    },
+    {
+      "start": 141.4,
+      "end": 148,
+      "ko": "알아 뮤커스~ 여러분, 우리 팀 레벨 올리려고 노력해 주셔서 너무 행복해요!",
+      "en": "I know, Meowkus~ I'm just so happy you guys are leveling up my team!"
+    },
+    {
+      "start": 148.3,
+      "end": 150.8,
+      "ko": "저한테 진짜 큰 의미거든요.",
+      "en": "Because that means a lot, you know."
+    },
+    {
+      "start": 151.45,
+      "end": 157.8,
+      "ko": "세상에, 팀 레벨 높은 분들이 더 많아졌으면 좋겠어요!",
+      "en": "Oh my goodness, I want more people with high team levels!"
+    },
+    {
+      "start": 159.4,
+      "end": 162.8,
+      "ko": "(방금 웃겼어) 저기요 완탄, 넌 이거 좋아하는 거 다 알아~",
+      "en": "(That was funny) Excuse me Wonton, I know you like it~"
+    },
+    {
+      "start": 163.8,
+      "end": 167.7,
+      "ko": "진짜 호야님 타이밍 개미쳤다!!",
+      "en": "Seriously, Hoya-nim's timing is so crazy!!"
+    },
+    {
+      "start": 167.9,
+      "end": 172.4,
+      "ko": "호야님 아니었으면 나 조각 못 지켰어!",
+      "en": "Without Hoya-nim I couldn't have saved my frag!"
+    },
+    {
+      "start": 172.9,
+      "end": 174.6,
+      "ko": "포레스트 조용히 해!",
+      "en": "Forest, shut up!"
+    }
+  ],
+  "trim-g09-interstellar.mp4": [
+    {
+      "start": 0.5,
+      "end": 5.8,
+      "ko": "여러분 진짜 1분 남았는데 아무도 초대를 안 받네요... 에라 모르겠다!",
+      "en": "Okay guys, I literally have 1 minute and nobody's accepting... whatever!"
+    },
+    {
+      "start": 7.8,
+      "end": 10.2,
+      "ko": "와아아—!!",
+      "en": "WHOAAA—!!"
+    },
+    {
+      "start": 12.8,
+      "end": 14.2,
+      "ko": "잠깐, 뭐야?!",
+      "en": "Wait, what?!"
+    },
+    {
+      "start": 15.4,
+      "end": 17,
+      "ko": "완탄!!",
+      "en": "WONTON!!"
+    },
+    {
+      "start": 21,
+      "end": 25.2,
+      "ko": "완탄, 도대체 무슨 일이야?!",
+      "en": "Wonton, wait—what happened?!"
+    },
+    {
+      "start": 25.3,
+      "end": 29.4,
+      "ko": "무슨 일이 있었는지 얘기 좀 해줄래?",
+      "en": "I wanna know what happened to you, can you tell me?"
+    },
+    {
+      "start": 30.5,
+      "end": 34,
+      "ko": "어... 잠깐 완탄, 우리 얘기 좀 해야겠어.",
+      "en": "What... Wait Wonton, we need to talk."
+    },
+    {
+      "start": 34.2,
+      "end": 38,
+      "ko": "완탄, 우리 얘기 좀 해. 나 진짜 말문이 막혔어.",
+      "en": "Wonton, we need to talk. Like, I'm literally speechless."
+    },
+    {
+      "start": 38.4,
+      "end": 43.2,
+      "ko": "난 진짜 완탄한테 이런 선물을 받을 거라고는 상상도 못 했어.",
+      "en": "I never... I never expected that I would get something like that from Wonton."
+    },
+    {
+      "start": 43.5,
+      "end": 47.4,
+      "ko": "완탄한테 이런 걸 받을 줄은 상상도 못 했어, 뭐야 이게?!",
+      "en": "I never expected to get something like that from Wonton—what the heck!"
+    },
+    {
+      "start": 47.45,
+      "end": 50.78,
+      "ko": "지금 무슨 일이야? 완탄 너 학생이잖아!",
+      "en": "What's happening, Wonton? You're a student!"
+    },
+    {
+      "start": 50.8,
+      "end": 54.2,
+      "ko": "무슨 일이야... 세상에!",
+      "en": "What's going on? What's going on... What the heck!"
+    },
+    {
+      "start": 55.6,
+      "end": 61,
+      "ko": "레드버드님 보낼 필요가 왜 없어, 오늘 조각을 지키기 위해서 보내야지.",
+      "en": "Redbird-nim, why wouldn't you send? You gotta send today to save the fragment."
+    },
+    {
+      "start": 62.4,
+      "end": 67.8,
+      "ko": "허?! 저거 뭐야 근데? 레드버드 미쳤지!!",
+      "en": "Huh?! What is that though? Redbird, you're crazy!!"
+    },
+    {
+      "start": 68.8,
+      "end": 74.2,
+      "ko": "잠깐 질문 있는데... 완탄 진짜 알바 구한 거야?!",
+      "en": "Wait, I have a question—wait, Wonton actually got a part-time job?!"
+    },
+    {
+      "start": 79.6,
+      "end": 80.8,
+      "ko": "뮤커스, 조용히 해!",
+      "en": "Muckus, shut up!"
+    },
+    {
+      "start": 82.8,
+      "end": 88.4,
+      "ko": "진짜 미쳤다... 정말 엄청났어! 와...",
+      "en": "That was crazy! That was indeed awesome! Whoa..."
+    },
+    {
+      "start": 90,
+      "end": 91.6,
+      "ko": "진짜 미쳤다...",
+      "en": "Seriously crazy..."
+    },
+    {
+      "start": 95.5,
+      "end": 99.2,
+      "ko": "뮤커스: '영제이 이제 완탄 못 혼내겠네~'",
+      "en": "Muckus: 'YoungJay, you can't scold Wonton anymore~'"
+    },
+    {
+      "start": 99.5,
+      "end": 105,
+      "ko": "알아, 안 혼낼 거야—근데 아저씨, 저 좀 혼내주세요! 혼내줘요!",
+      "en": "I know, I'm not gonna scold you—but scold me, sir! Scold me!"
+    },
+    {
+      "start": 108,
+      "end": 113.2,
+      "ko": "으아악! 이것도 또 뭐야?! 나 갤러리야? 레드버드 왓—",
+      "en": "Aaaah! What is this too?! Is this my gallery?! Redbird wha—"
+    },
+    {
+      "start": 117.4,
+      "end": 119,
+      "ko": "뭐야?!",
+      "en": "What?!"
+    },
+    {
+      "start": 119.5,
+      "end": 124.2,
+      "ko": "나 사실 오늘 조각 못 지키면 토요일 날 방송 안 켜려고 했거든.",
+      "en": "Honestly, if I couldn't protect the frag today, I wasn't gonna stream Saturday."
+    },
+    {
+      "start": 124.3,
+      "end": 127,
+      "ko": "토요일 날 방송 켤 거야!",
+      "en": "I'm streaming this Saturday!"
+    }
+  ],
+  "trim-g14-flylove.mp4": [
+    {
+      "start": 0,
+      "end": 1.98,
+      "ko": "그래서 경고를 받았대! 어, 누가 글러브 던졌어?",
+      "en": "That's why he got a warning! Who dropped the glove?"
+    },
+    {
+      "start": 2,
+      "end": 8,
+      "ko": "누가 글러브 떨궜어? 누구 글러브야, 왜 글러브를 물에 던져!",
+      "en": "Who dropped the glove? Whose glove is that—why'd you throw it in the water!"
+    },
+    {
+      "start": 8.6,
+      "end": 12.4,
+      "ko": "로엔 조용히 해! 우와아아!!",
+      "en": "Shut up, Roen! WHOAAA!!"
+    },
+    {
+      "start": 20,
+      "end": 25.8,
+      "ko": "조시 고마워어!! 뮤커스 고마워!! 로엔 너무 약해!",
+      "en": "Josie thank youuu!! Meowkus thank you!! Roen's so weak!"
+    },
+    {
+      "start": 28.8,
+      "end": 35,
+      "ko": "로엔 너무 약해~ (4만 5천 점 축하해~) 아 네네~",
+      "en": "Roen's so weak~ (Happy to see your 45k points!) Yeah right~"
+    },
+    {
+      "start": 36.6,
+      "end": 41.9,
+      "ko": "뮤커스 고마워, 조시 사랑해!! 뮤커스 고마워!",
+      "en": "Meowkus thank you, Josie I love you!! Meowkus thank you!"
+    },
+    {
+      "start": 42.6,
+      "end": 46.3,
+      "ko": "조시 잠깐 쉬어도 돼, 괜찮아! 다들 최고야!",
+      "en": "Josie, take a break, it's okay! Awesome, guys!"
+    }
+  ],
+  "trim-g08-queen.mp4": [
+    {
+      "start": 0,
+      "end": 1.2,
+      "ko": "다시 자랄 방법이 전혀 없는 거예요.",
+      "en": "there's no way your hair will grow back."
+    },
+    {
+      "start": 2,
+      "end": 4.3,
+      "ko": "...뭔가를 새로 만들 순 없잖아— 헉!!",
+      "en": "...you can't make something from— GASP!!"
+    },
+    {
+      "start": 12,
+      "end": 13.4,
+      "ko": "진짜 너무 예뻤어.",
+      "en": "That was so pretty."
+    },
+    {
+      "start": 17.3,
+      "end": 21.6,
+      "ko": "That was so pretty!! 이게 뭐야? 봤어?!",
+      "en": "That was so pretty!! What is this? Did you see?!"
+    },
+    {
+      "start": 22.6,
+      "end": 24,
+      "ko": "헉!!",
+      "en": "GASP!!"
+    },
+    {
+      "start": 25.6,
+      "end": 31.8,
+      "ko": "잠깐만—그럼 나 진짜 내 조각 지킬 수 있는 거야?!",
+      "en": "Wait—does that mean I can actually protect my frag?!"
+    },
+    {
+      "start": 33.1,
+      "end": 37.4,
+      "ko": "어, 나 조각 지킬 수 있어! 못 참지!",
+      "en": "Oh, I can protect my frag! No way!"
+    },
+    {
+      "start": 37.45,
+      "end": 41.1,
+      "ko": "오케이만! 오케이만!",
+      "en": "Just an OK! Just an OK!"
+    },
+    {
+      "start": 41.5,
+      "end": 47,
+      "ko": "조시 고마워!! 오 마이 굿니스!! 오 마이 굿니스~",
+      "en": "Josie thank you!! Oh my goodness!! Oh my goodness~"
+    }
+  ],
+  "trim-g12-munch.mp4": [
+    {
+      "start": 0,
+      "end": 0.8,
+      "ko": "진짜 맛있는 거 아니면! 어 배고프다!",
+      "en": "Unless it's really good! Oh, I'm hungry!"
+    },
+    {
+      "start": 1.45,
+      "end": 4.8,
+      "ko": "완탄!! 완탄!! 완탄!!",
+      "en": "Wonton!! Wonton!! Wonton!!"
+    },
+    {
+      "start": 5.15,
+      "end": 9.6,
+      "ko": "조시 고마워!! 너무 고마워 조시!!",
+      "en": "Josie, thank you so much!!"
+    },
+    {
+      "start": 9.65,
+      "end": 14.6,
+      "ko": "완탄 고마워!! 나이스 스나이프! 나이스 스나이프!",
+      "en": "Wonton, thank you!! Nice snipe! Nice snipe!"
+    },
+    {
+      "start": 15.25,
+      "end": 17.6,
+      "ko": "어허~ 어허~",
+      "en": "Uh-huh~ Uh-huh~"
+    },
+    {
+      "start": 19.1,
+      "end": 22.3,
+      "ko": "우~ 레드버드 갓 해머! 완탄 레벨 업!!",
+      "en": "Ooh, Redbird God Hammer! Wonton level up!!"
+    },
+    {
+      "start": 35.4,
+      "end": 39,
+      "ko": "최고야 완탄! 레벨 24!!",
+      "en": "Awesome Wonton! Level 24!!"
+    },
+    {
+      "start": 39.5,
+      "end": 41.8,
+      "ko": "거의 절반 왔어, 거의 절반!",
+      "en": "Almost halfway, almost halfway!"
+    }
+  ],
+  "trim-g16-hallasan.mp4": [
+    {
+      "start": 0,
+      "end": 2.6,
+      "ko": "제발! 승우형 고마워!!",
+      "en": "Please! Seungwoo-hyung thank you!!"
+    },
+    {
+      "start": 3.2,
+      "end": 5.6,
+      "ko": "와 갤러리 채워줘서 고마워!",
+      "en": "Whoa, thank you for filling my gallery!"
+    },
+    {
+      "start": 6.2,
+      "end": 12.4,
+      "ko": "NO MERCY!! 아 씨 뭐 나왔나 봐!! WARRIOR!!",
+      "en": "NO MERCY!! Ah something huge dropped!! WARRIOR!!"
+    },
+    {
+      "start": 19,
+      "end": 25,
+      "ko": "우씨!! 잠깐—!!",
+      "en": "Oh shoot!! Hold on—!!"
+    },
+    {
+      "start": 31.5,
+      "end": 33.3,
+      "ko": "뭐야 이거?!",
+      "en": "What the heck?!"
+    },
+    {
+      "start": 34.9,
+      "end": 36.8,
+      "ko": "조시 What the heck?!",
+      "en": "Josie, what the heck?!"
+    },
+    {
+      "start": 39.9,
+      "end": 43.7,
+      "ko": "고마워 조시! 와, 내 첫 선물이었다고!",
+      "en": "Thank you, Josie! Oh, that was my first gift!"
+    },
+    {
+      "start": 44.15,
+      "end": 47.3,
+      "ko": "시끄러워, 시끄러워!!",
+      "en": "Shut up, shut up!!"
+    },
+    {
+      "start": 50,
+      "end": 55.6,
+      "ko": "앉아! 앉아!! 앉아 비치!! (비명!!)",
+      "en": "Sit! Sit!! Sit!! (Screaming!!)"
+    },
+    {
+      "start": 57.8,
+      "end": 62.5,
+      "ko": "조시!! 랜디!! 지나!!",
+      "en": "Josie!! Randy!! Gina!!"
+    },
+    {
+      "start": 63.75,
+      "end": 66.8,
+      "ko": "우리 그 선물 받았어!! We got that gift!!",
+      "en": "We got it!! We got that gift!!"
+    },
+    {
+      "start": 68,
+      "end": 72.6,
+      "ko": "글러브 3개!! 조용히 해 어쩔— 가이즈 어쩔!",
+      "en": "Three gloves!! Shut up, whatever! Guys, whatever!"
+    },
+    {
+      "start": 75.2,
+      "end": 79.8,
+      "ko": "진짜 엄청난 선물이었어! 호세!! 호세!!",
+      "en": "That was awesome gift! JOSE!! JOSE!!"
+    }
+  ],
+  "trim-e09-lostmeaning.mp4": [
+    {
+      "start": 0,
+      "end": 0.7,
+      "ko": "하지만 난 잘 몰라.",
+      "en": "But I don't really know."
+    },
+    {
+      "start": 1.85,
+      "end": 2.6,
+      "ko": "어?!",
+      "en": "Huh?!"
+    },
+    {
+      "start": 4.05,
+      "end": 7.9,
+      "ko": "뭐야, 못 봤어!! 오— 완탄!!",
+      "en": "What, I didn't see!! Oh— WONTON!!"
+    },
+    {
+      "start": 15.2,
+      "end": 17.5,
+      "ko": "원툰...",
+      "en": "Wonton..."
+    },
+    {
+      "start": 20.8,
+      "end": 22.6,
+      "ko": "어떻게 이럴 수가 있어?",
+      "en": "How could this happen?"
+    },
+    {
+      "start": 31.8,
+      "end": 36,
+      "ko": "What? 진짜 어떻게 이럴 수가 있어?",
+      "en": "What? How could this seriously happen?"
+    },
+    {
+      "start": 46,
+      "end": 51.4,
+      "ko": "난... 지금 삶의 의미를 잃었어.",
+      "en": "I've... lost the meaning of life right now."
+    },
+    {
+      "start": 51.6,
+      "end": 54.6,
+      "ko": "에이, 또 그런다.",
+      "en": "Hey, there you go again."
+    },
+    {
+      "start": 55.8,
+      "end": 57,
+      "ko": "아니야.",
+      "en": "No."
+    },
+    {
+      "start": 61.15,
+      "end": 61.8,
+      "ko": "못 자는데...",
+      "en": "Can't sleep though..."
+    },
+    {
+      "start": 61.85,
+      "end": 66.6,
+      "ko": "살 의미가 없어, 맞아. 연승 없이는 살고 싶지가 않아.",
+      "en": "No meaning in living, exactly. Without a win streak, I don't wanna live."
+    },
+    {
+      "start": 69.65,
+      "end": 70,
+      "ko": "퇴근까지 앞으로 4시간...",
+      "en": "4 hours left until I'm off work..."
+    },
+    {
+      "start": 70,
+      "end": 72.35,
+      "ko": "나도 못 자요. / 괜찮아. / 아니, 안 괜찮아!",
+      "en": "I can't either. / It's fine. / No, it's not fine!"
+    },
+    {
+      "start": 72.4,
+      "end": 77.15,
+      "ko": "내 팀원한테 배신당했어!!",
+      "en": "I got betrayed by my team member!!"
+    },
+    {
+      "start": 77.2,
+      "end": 80.65,
+      "ko": "그게 얼마나 상처인지 알아?!",
+      "en": "Do you know how heartbroken that is?!"
+    },
+    {
+      "start": 80.7,
+      "end": 83.1,
+      "ko": "완탄, 사랑해! / 조용히 해!",
+      "en": "Wonton, I love you! / Shut up!"
+    },
+    {
+      "start": 89.8,
+      "end": 94.4,
+      "ko": "여기에 노리 있나? 우리 디스코드에서 누가 좀 차단해야 해서.",
+      "en": "Do we have Nori here? 'Cause we need to block someone from our Discord."
+    }
+  ],
+  "trim-e04-6winstreak.mp4": [
+    {
+      "start": 0,
+      "end": 0.4,
+      "ko": "ㅋㅋㅋ",
+      "en": "Haha!"
+    },
+    {
+      "start": 1.5,
+      "end": 3.2,
+      "ko": "내가 설마... 저 유견승을!",
+      "en": "No way I'm gonna let him keep that win streak—!"
+    },
+    {
+      "start": 6.7,
+      "end": 8.4,
+      "ko": "원—!",
+      "en": "Won—!"
+    },
+    {
+      "start": 10.1,
+      "end": 11.3,
+      "ko": "님... ㅋㅋㅋ",
+      "en": "...Moon! Hahaha"
+    },
+    {
+      "start": 11.7,
+      "end": 13.5,
+      "ko": "이거 드시러 오신 거구나!",
+      "en": "You came here to snipe this, didn't you!"
+    },
+    {
+      "start": 13.7,
+      "end": 17,
+      "ko": "채팅이 궁금한 게 아니라 유견승을 드시러 오셨어!",
+      "en": "You weren't curious about chat—you came to break the streak!"
+    },
+    {
+      "start": 17.3,
+      "end": 20.6,
+      "ko": "아 이거 오늘 잡들이 1시간 예약인가? 내 큰일 났다!",
+      "en": "Ah, am I booked for 1 hour of teasing today? I'm in trouble!"
+    },
+    {
+      "start": 23.9,
+      "end": 26.8,
+      "ko": "감사합니다!!",
+      "en": "Thank you!!"
+    },
+    {
+      "start": 26.9,
+      "end": 29,
+      "ko": "로즈랑 고트 감사— / 완탄, 컴백!",
+      "en": "Thanks for the Rose & G.O.A.T.— / Wonton, come back!"
+    },
+    {
+      "start": 31,
+      "end": 32.35,
+      "ko": "이블~ / 완탄!",
+      "en": "Evil~ / Wonton!"
+    },
+    {
+      "start": 32.38,
+      "end": 35.35,
+      "ko": "진짜 완전 이블이야! 완전 데빌...",
+      "en": "Truly pure evil! Total devil..."
+    },
+    {
+      "start": 35.4,
+      "end": 36.25,
+      "ko": "너 외출 금지야! (You are grounded)",
+      "en": "You are grounded!"
+    },
+    {
+      "start": 36.3,
+      "end": 38.3,
+      "ko": "아 데빌 아니고 이블이라고~",
+      "en": "Oh not devil, 'evil'~"
+    },
+    {
+      "start": 38.35,
+      "end": 40.1,
+      "ko": "개웃기네ㅋㅋ",
+      "en": "That's hilarious lol."
+    },
+    {
+      "start": 43.3,
+      "end": 44.8,
+      "ko": "완전 사악했어, 완탄.",
+      "en": "That was— that was evil, Wonton."
+    },
+    {
+      "start": 45.5,
+      "end": 48.5,
+      "ko": "그래서 마지막 배틀인지 물어본 거야?",
+      "en": "Is that why you asked me whether that was the last battle?"
+    },
+    {
+      "start": 52,
+      "end": 52.85,
+      "ko": "Fold(접다)?",
+      "en": "Fold?"
+    }
+  ],
+  "trim-f03-matchonthis.mp4": [
+    {
+      "start": 0.2,
+      "end": 3,
+      "ko": "드디어 메인 이벤트! 라운드 2: 체인(CHAIN)!",
+      "en": "Time for the MAIN EVENT! Round 2: CHAIN!"
+    },
+    {
+      "start": 3.2,
+      "end": 8.2,
+      "ko": "처음 주제를 주면, 그다음부터는 여러분이 투표해서 다음 단어를 이어갑니다!",
+      "en": "I'll start you off again, then you'll vote on which word to chain next!"
+    },
+    {
+      "start": 8.4,
+      "end": 13.6,
+      "ko": "총 세 번 단어를 고를 기회가 있어요. 어디까지 이어갈 수 있는지 볼까요!",
+      "en": "You'll get three chances to choose your chain. See how far you can take it!"
+    },
+    {
+      "start": 20,
+      "end": 25.2,
+      "ko": "주제 1/4: '한 번도 가본 적 없고, 앞으로도 절대 안 갈 것 같은 곳.'",
+      "en": "Prompt 1/4: 'That one place you've never been to, and probably won't ever go to.'"
+    },
+    {
+      "start": 29.8,
+      "end": 31.8,
+      "ko": "으음...",
+      "en": "Oof..."
+    },
+    {
+      "start": 32.6,
+      "end": 35.2,
+      "ko": "아주 순조로운 출발이군요!",
+      "en": "An auspicious start!"
+    },
+    {
+      "start": 36.2,
+      "end": 40.8,
+      "ko": "감옥(Jail)! / 지옥(Hell)!! 매치 성공!",
+      "en": "Jail! / Hell!! Ma-ma-ma-MATCH!"
+    },
+    {
+      "start": 41,
+      "end": 44.8,
+      "ko": "한국! 북한(North Korea)! / 진짜 미쳤다!",
+      "en": "Korea! North Korea! / That's crazy!"
+    },
+    {
+      "start": 45.6,
+      "end": 49.5,
+      "ko": "우주! / 중국 / 감옥 / 스페인!",
+      "en": "Space! / China / Prison / Spain!"
+    },
+    {
+      "start": 53.2,
+      "end": 57.8,
+      "ko": "자, 매칭 안 된 단어들 보이죠? 다음 주제로 투표하세요!",
+      "en": "Now see all those unmatched words? Vote for our next prompt!"
+    },
+    {
+      "start": 58,
+      "end": 62.8,
+      "ko": "'영제이 방(YJ's room)'?! '영제이 집'?! '영제이 침실'?! ㅋㅋㅋ",
+      "en": "'YJ's room'?! 'YJ's house'?! 'YJ's bedroom'?! Haha!"
+    },
+    {
+      "start": 78.2,
+      "end": 83.8,
+      "ko": "누가 자꾸 이상한 단어 고르는 거야?! 뭔가 테마가 느껴지는데... ㅋㅋㅋ",
+      "en": "Who keeps choosing weird stuff?! I'm sensing a theme here... haha!"
+    },
+    {
+      "start": 87.8,
+      "end": 91.5,
+      "ko": "진짜 너무 걱정되는데!! ㅋㅋㅋ",
+      "en": "I'm so concerned!! haha"
+    },
+    {
+      "start": 93.6,
+      "end": 98.2,
+      "ko": "우리한테 말할 거 있는 거 아니야?! / 그러니까 말이야!!",
+      "en": "Is there something we should know about?! / I know, right?!"
+    },
+    {
+      "start": 100.8,
+      "end": 105.5,
+      "ko": "다음 체인 단어 (2/4): '영제이 방(YJ's room)'!! / 오!!",
+      "en": "Next Chain Word (2/4): 'YJ'S ROOM'!! / Oh!!"
+    },
+    {
+      "start": 108.2,
+      "end": 113.5,
+      "ko": "3, 2, 1! / 아, 진짜 아슬아슬했다! 오케이...",
+      "en": "Three, two, one! / Ahh, that was a close one! Okay..."
+    },
+    {
+      "start": 115.8,
+      "end": 120.5,
+      "ko": "텐가(Tenga)!! / 더럽다(Dirty)! / 지저분해(Messy)!",
+      "en": "Tenga!! / Dirty, dirt! / Messy!"
+    },
+    {
+      "start": 121.5,
+      "end": 127.2,
+      "ko": "냄새나(Stinky)! / 끈적해(Sticky)! / 곰팡이(Mold)!!",
+      "en": "Stinky, stinks! / Sticky! / Moldy, mold!!"
+    },
+    {
+      "start": 128.4,
+      "end": 133.5,
+      "ko": "마요... 마요 이불(Mayo blanket)?! / 윤활제(Lube)!! / 세상에!! ㅋㅋㅋ",
+      "en": "Mayo... mayo blanket?! / Lube!! / Oh my gosh!! haha"
+    },
+    {
+      "start": 135.2,
+      "end": 141.5,
+      "ko": "유통기한 지난 음식(Expired food)!! / 작아(Small)! / '유통기한' 진짜 잘 썼다!!",
+      "en": "Expired food!! Expired! / Small! / 'Expired' — good one!!"
+    },
+    {
+      "start": 144,
+      "end": 147.5,
+      "ko": "다음 단어 투표하는 거 잊지 마세요!",
+      "en": "Don't forget to vote on our next thingy!"
+    },
+    {
+      "start": 152.8,
+      "end": 159.8,
+      "ko": "야, 누가 'used condoms' 썼어?! 진짜 미쳤다!! / 으악!!",
+      "en": "Bro, who wrote 'used condoms'?! That's wild!! / Ew!!"
+    },
+    {
+      "start": 164.2,
+      "end": 167.5,
+      "ko": "라이언 봐... / 너희 진짜 대단하다!",
+      "en": "Look at Ryan... / You guys are wild!"
+    },
+    {
+      "start": 172.8,
+      "end": 176.5,
+      "ko": "카를로스가 이길 것 같은데, 그냥 내 생각이야!",
+      "en": "Carlos is gonna win, I'm just saying!"
+    },
+    {
+      "start": 177.8,
+      "end": 184.5,
+      "ko": "다음 체인 단어 (3/4): '대물 남자들 방문(daemul guys visit)'!! / 준비, 시작!",
+      "en": "Next Chain Word (3/4): 'DAEMUL GUYS VISIT'!! / On your mark, get brilliant, WRITE!"
+    },
+    {
+      "start": 189.8,
+      "end": 194.2,
+      "ko": "누군가 분명 이걸 쓸 것 같아서 나도 그냥 이걸로 적을래, ㅋㅋㅋ!",
+      "en": "I'm just gonna say this because I thought someone else was gonna say this, haha!"
+    },
+    {
+      "start": 196,
+      "end": 202.5,
+      "ko": "3, 2, 1! / 이거 너무 어려워 — 뭘 적어야 할지 모르겠어!",
+      "en": "Three, two, one! / This is difficult — I didn't know which ones to type down!"
+    },
+    {
+      "start": 203.2,
+      "end": 208.6,
+      "ko": "근육질(Jacked)!! / 오! / 엄청 커(Huge)! / 매치 성공!",
+      "en": "Jacked!! / Ooh! / Huge! / Matched!"
+    },
+    {
+      "start": 209,
+      "end": 214.8,
+      "ko": "이반 시티, 이반(Ivan)! / 라이브 스트리밍, 라방!",
+      "en": "Ivan City, Ivan! / Live streaming, live stream!"
+    },
+    {
+      "start": 215.2,
+      "end": 222.5,
+      "ko": "바텀(Bottom)! / 드디어 매치됐어!! ㅋㅋㅋ / 섹시(Sexy)!!",
+      "en": "Bottom! / Finally!! haha / Sexy!!"
+    },
+    {
+      "start": 226,
+      "end": 230.5,
+      "ko": "거의 다 왔습니다! 이제 이 체인의 마지막 단어를 골라주세요!",
+      "en": "Nearly matched up! Launch yourself into the end of this chain!"
+    },
+    {
+      "start": 232,
+      "end": 238.5,
+      "ko": "잠깐 — 누가 '블루버드(Bluebird)' 넣었어?! ㅋㅋㅋ!! 네가 넣었어?!",
+      "en": "Wait — who put 'BLUEBIRD'?! Haha!! Did you put that?!"
+    },
+    {
+      "start": 240.2,
+      "end": 244.2,
+      "ko": "아니, 완탄이 '블루버드' 넣었대! / 진짜 웃기다!",
+      "en": "No, Wonton put 'Bluebird'! / That's funny!"
+    },
+    {
+      "start": 248.2,
+      "end": 257.2,
+      "ko": "잠깐, 그 단어가 왜 또 여기 있어?! / 마커스가 또 쓸 줄 알고 점수 따려고 넣었지! ㅋㅋㅋ",
+      "en": "Wait, why is THAT word on here again?! / I thought Marcus was gonna put it again so I wanted a point! haha"
+    },
+    {
+      "start": 265.5,
+      "end": 270.5,
+      "ko": "마지막 체인 단어 (4/4): '블루버드(Bluebird)'!! ㅋㅋㅋ!!",
+      "en": "Final Chain Word (4/4): 'BLUEBIRD'!! Haha!!"
+    },
+    {
+      "start": 272.8,
+      "end": 278.8,
+      "ko": "이제 블루버드 연관 단어를 써야 해! / 세상에 — 너무 쉽다!!",
+      "en": "Now we have to write words for Bluebird! / Oh my gosh — easy!!"
+    },
+    {
+      "start": 280,
+      "end": 286.5,
+      "ko": "3, 2, 1! / 아, 망했다!",
+      "en": "Three, two, one! / Dang it!"
+    },
+    {
+      "start": 287.4,
+      "end": 292.8,
+      "ko": "블루, 블루 앤 버드!! / 귀엽다(Cute)!! / 영제이 사랑함!",
+      "en": "Blue, Blue and Bird!! / Cute!! / Loves YJ!"
+    },
+    {
+      "start": 294.5,
+      "end": 298.8,
+      "ko": "레드 버드, 버드! / 변태(Byeontae)!!",
+      "en": "Red Bird, Bird! / Byeontae!!"
+    },
+    {
+      "start": 299,
+      "end": 302.8,
+      "ko": "대박! 난 그냥 '블루'랑 '버드'만 썼는데!! ㅋㅋㅋ / 환상적인 매치!",
+      "en": "Holy! I literally just put 'Blue' and 'Bird'!! Haha / Marvelous matching!"
+    },
+    {
+      "start": 303,
+      "end": 307.8,
+      "ko": "부자(RICH)!! / 부자라고?! ㅋㅋㅋ / 그건 말하면 안 되지!!",
+      "en": "RICH!! / RICH?! Haha / Can't say that!!"
+    },
+    {
+      "start": 310,
+      "end": 314,
+      "ko": "100% 팩트잖아!! / 대박!!",
+      "en": "100% accurate!! / Damn!!"
+    },
+    {
+      "start": 315.8,
+      "end": 319.2,
+      "ko": "오, '가디언(Guardian)' 진짜 잘 썼다! / 누가 'fat' 썼어?! ㅋㅋㅋ!!",
+      "en": "Ooh, 'Guardian' is a good one! / Who wrote 'fat'?! Haha!!"
+    },
+    {
+      "start": 322.5,
+      "end": 327.2,
+      "ko": "완탄이 썼어!! / 완탄!! ㅋㅋㅋㅋㅋ!!",
+      "en": "Wonton did!! / WONTON!! Hahaha!!"
+    },
+    {
+      "start": 329,
+      "end": 334.2,
+      "ko": "'파이널 라이트(Final Light)' — 완벽해! / '가디언'!",
+      "en": "'Final Light' — perfect! / 'Guardian'!"
+    },
+    {
+      "start": 342,
+      "end": 347.5,
+      "ko": "응, 나도 거기 있는 것 같아... 응, 진짜 잘 썼다!",
+      "en": "Yeah, I think I'm right there... Yeah, that's a good one!"
+    },
+    {
+      "start": 350,
+      "end": 354.5,
+      "ko": "방금 무슨 일을 벌인 거죠?! 체인 리캡!",
+      "en": "WHAT DID YOU JUST DO?! Chain Recap!"
+    },
+    {
+      "start": 373.5,
+      "end": 379.5,
+      "ko": "카를로스의 우정!! / 오, 카를로스!! ㅋㅋㅋ!",
+      "en": "A friendship of Carlos!! / Oh, Carlos!! Haha!"
+    }
+  ],
+  "trim-f15-levelup.mp4": [
+    {
+      "start": 0,
+      "end": 0.8,
+      "ko": "🎵 베이비 캔트 유 씨~ (흥얼흥얼)",
+      "en": "🎵 Baby can't you see~ (humming)"
+    },
+    {
+      "start": 1,
+      "end": 3.8,
+      "ko": "어! 여기 영제이 노래 'Level Up' 있다!!",
+      "en": "They have YoungJay's 'Level Up'!!"
+    },
+    {
+      "start": 5,
+      "end": 6.5,
+      "ko": "어! 내 셔츠에 적힌 숫자가 내 출생연도야, 나 완전 아기니까 ㅋㅋ",
+      "en": "Oh, it's on my shirt—that's my birth year 'cause I'm just like a baby!"
+    },
+    {
+      "start": 33,
+      "end": 36,
+      "ko": "내 몸을 위해 잠깐 쉬어야겠어... ㅋㅋㅋ",
+      "en": "Ice down for my body... haha"
+    },
+    {
+      "start": 65.5,
+      "end": 69.6,
+      "ko": "오 마이 갓!! 나 바닥에 못 누워!! — 오 마이 갓, 다들!!",
+      "en": "Oh my god, I'm not getting on the ground!! — Oh my god, y'all!!"
+    },
+    {
+      "start": 72.2,
+      "end": 75.5,
+      "ko": "이거 익스트림 아니야?! 이게 미디엄이라고?!",
+      "en": "Wait, isn't this extreme?! This is a MEDIUM?!"
+    },
+    {
+      "start": 96.5,
+      "end": 99,
+      "ko": "오케이... 숨 좀 고르자... 헉헉",
+      "en": "Alright, give me a breather..."
+    },
+    {
+      "start": 118.8,
+      "end": 121.5,
+      "ko": "또 시작이다!! (레벨 업!!)",
+      "en": "Here it goes again!! (Level up!!)"
+    },
+    {
+      "start": 209.8,
+      "end": 213,
+      "ko": "오 마이 갓!! 방금 거 진짜 너무 힘들었어!!",
+      "en": "Oh my god, that was SO difficult!!"
+    },
+    {
+      "start": 213.5,
+      "end": 217,
+      "ko": "완탄 너는 진짜 모든 곡에서 메가스타를 찍네!!",
+      "en": "You're Megastarring everything, Wonton!!"
+    },
+    {
+      "start": 230.5,
+      "end": 233.2,
+      "ko": "완~탄~!! (1등 축하!!)",
+      "en": "Wontoooon~!! (1st Place!)"
+    },
+    {
+      "start": 233.5,
+      "end": 236.6,
+      "ko": "아무도 완탄을 못 이길 것 같아!!",
+      "en": "I don't think anyone can beat Wonton!!"
+    },
+    {
+      "start": 236.8,
+      "end": 238,
+      "ko": "응, 나도 그렇게 생각해 ㅋㅋ",
+      "en": "Nah, I don't think so too haha."
+    }
+  ],
+  "trim-f18-boys.mp4": [
+    {
+      "start": 9.2,
+      "end": 11.2,
+      "ko": "내면의 드래그 퀸을 끌어올려!",
+      "en": "Channel your inner drag queen!"
+    },
+    {
+      "start": 13.2,
+      "end": 15.3,
+      "ko": "나 이거 진짜 못 출 것 같아 ㅋㅋ",
+      "en": "I'm gonna be so bad at this!"
+    },
+    {
+      "start": 166.2,
+      "end": 168.4,
+      "ko": "마지막 데스 드롭 미쳤다!!",
+      "en": "That death drop at the end!"
+    },
+    {
+      "start": 168.6,
+      "end": 170.6,
+      "ko": "조시!! 네가 이겼어!!",
+      "en": "Josie, you won!!"
+    },
+    {
+      "start": 170.8,
+      "end": 172.5,
+      "ko": "내가 이겼어?! 오 예에에!!",
+      "en": "Did I win?! Oh yay!!"
+    },
+    {
+      "start": 180.5,
+      "end": 184.8,
+      "ko": "조시, 넌 공식 플라밍고 패밀리 보깅 퀸이야!",
+      "en": "Josie, you are officially the Flamingo Family Voguing Queen!"
+    },
+    {
+      "start": 186.8,
+      "end": 191.5,
+      "ko": "영제이 옛날에 유튜브 VVIP 라이브에서 이 노래 췄었어!",
+      "en": "YoungJay did this song once on a VVIP live on YouTube!"
+    },
+    {
+      "start": 191.8,
+      "end": 195,
+      "ko": "음, 난 그거 결제할 돈이 없어서 못 봤지 ㅋㅋ",
+      "en": "Well, I'm too poor to afford that, so..."
+    }
+  ]
+});
+}

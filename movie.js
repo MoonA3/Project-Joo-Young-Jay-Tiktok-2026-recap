@@ -2272,24 +2272,20 @@
     { file: "special-500th-day.mp4", date: "Oct 31 – Nov 1, 2026", title: "500th Day Celebration", from: "500 Days Cake & Gratitude", dur: 227.0 }
   ];
   const GIFTS_CLIPS = [
-    { file: "2026_02_01_23_32_18.mp4", date: "Feb 1, 2026", title: "LOL Flamingo · Community Gift", from: "Flam Fam", dur: 39.0 },
     { file: "Screen_Recording_20260622_085700_TikTok.mp4", date: "Jun 22, 2026", title: "Guardian's Pledge", from: "Josie Amaretto", dur: 49.6 },
-    { file: "2026_07_06_20_30_15.mp4", date: "Jul 6, 2026", title: "Storm Blade x2 Clutch", from: "Hoya", dur: 23.0 },
     { file: "lv_0_20260809011137~2.mp4", srcOverride: "reframed-interstellar-tribute.mp4", date: "Aug 9, 2026", title: "Interstellar Tribute Edit", from: "Forest", dur: 29.1 },
     { file: "Screen_Recording_20260821_085222_TikTok.mp4", date: "Aug 21, 2026", title: "Strike a Pose", from: "Josie Amaretto", dur: 46.4 },
-    { file: "2026_09_02_21_29_01_001.mp4", date: "Sep 2, 2026", title: "Legendary Aegis", from: "Hoya", dur: 10.5 },
     { file: "2026_09_02_21_29_01_002.mp4", date: "Sep 2, 2026", title: "Arcane Card", from: "Hoya & Carlos", dur: 6.5 },
-    { file: "Screen_Recording_20260911_095650_TikTok.mp4", date: "Sep 11, 2026", title: "Queen Statue & Galaxy", from: "Josie Amaretto", dur: 96.5 },
-    { file: "Interstellar for YJ ajjushi.mp4", date: "Sep 12, 2026", title: "Interstellar & Lv. 34", from: "Wonton & Redbird", dur: 329.2 },
-    { file: "lv_36.mp4", date: "Oct 8, 2026", title: "Lv. 36 Midnight Win vs. Roen", from: "Wonton, Josie & Hoya", dur: 421.3 },
+    { file: "Screen_Recording_20260911_095650_TikTok.mp4", srcOverride: "trimmed-clips/trim-g08-queen.mp4", subKey: "trim-g08-queen.mp4", date: "Sep 11, 2026", title: "Queen Statue & Galaxy", from: "Josie Amaretto", dur: 50.0 },
+    { file: "Interstellar for YJ ajjushi.mp4", srcOverride: "trimmed-clips/trim-g09-interstellar.mp4", subKey: "trim-g09-interstellar.mp4", date: "Sep 12, 2026", title: "Interstellar & Lv. 34", from: "Wonton & Redbird", dur: 127.02 },
+    { file: "lv_36.mp4", srcOverride: "trimmed-clips/trim-g10-lv36.mp4", subKey: "trim-g10-lv36.mp4", date: "Oct 8, 2026", title: "Lv. 36 Midnight Win vs. Roen", from: "Wonton, Josie & Hoya", dur: 175.02 },
     { file: "22265-compressed.mp4", date: "Oct 10, 2026", title: "Galaxy Snipe vs. Roen", from: "Won Moon", dur: 74.0 },
-    { file: "2026_10_21_21_17_40.mp4", date: "Oct 21, 2026", title: "Munch Monster & Lv. 24", from: "Josie & Won Moon", dur: 82.7 },
+    { file: "2026_10_21_21_17_40.mp4", srcOverride: "trimmed-clips/trim-g12-munch.mp4", subKey: "trim-g12-munch.mp4", date: "Oct 21, 2026", title: "Munch Monster & Lv. 24", from: "Josie & Won Moon", dur: 43.0 },
     { file: "23367-compressed.mp4", date: "Oct 29, 2026", title: "Easy Peasy Clutch Win", from: "Won Moon", dur: 37.7 },
-    { file: "Screen_Recording_20261031_125018_TikTok.mp4", date: "Oct 31, 2026", title: "Fly Love (19,999)", from: "Josie & Meowkus", dur: 155.2 },
-    { file: "2026_10_31_21_59_20.mp4", date: "Oct 31, 2026", title: "Halloween Griffin Surprise", from: "Meowkus / Bran", dur: 14.6 },
-    { file: "Screen_Recording_20261113_095037_TikTok.mp4", date: "Nov 13, 2026", title: "Winter Hallasan", from: "Josie & Seungwoo", dur: 105.1 },
+    { file: "Screen_Recording_20261031_125018_TikTok.mp4", srcOverride: "trimmed-clips/trim-g14-flylove.mp4", subKey: "trim-g14-flylove.mp4", date: "Oct 31, 2026", title: "Fly Love (19,999)", from: "Josie & Meowkus", dur: 52.0 },
+    { file: "Screen_Recording_20261113_095037_TikTok.mp4", srcOverride: "trimmed-clips/trim-g16-hallasan.mp4", subKey: "trim-g16-hallasan.mp4", date: "Nov 13, 2026", title: "Winter Hallasan", from: "Josie & Seungwoo", dur: 80.0 },
     { file: "Screen_Recording_20261119_075457_TikTok.mp4", date: "Nov 19, 2026", title: "Gorgeous Galaxy", from: "Josie Amaretto", dur: 18.4 },
-    { file: "Screen_Recording_20261127_085053_TikTok.mp4", date: "Nov 27, 2026", title: "Valkyrie Unlocked · LIVE Fest '26", from: "Josie, Jose & Bluebird", dur: 495.8 },
+    { file: "Screen_Recording_20261127_085053_TikTok.mp4", srcOverride: "trimmed-clips/trim-g18-valkyrie.mp4", subKey: "trim-g18-valkyrie.mp4", date: "Nov 27, 2026", title: "Valkyrie Unlocked · LIVE Fest '26", from: "Josie, Jose & Bluebird", dur: 105.02 },
     { file: "2026_12_10_20_29_35.mp4", date: "Dec 10, 2026", title: "Wonton's Late Tarot Gift", from: "Won Moon", dur: 57.9 },
     { file: "2026_12_11 00_08 (5).mp4", date: "Dec 11, 2026", title: "TikTok Universe Drop (NEW GALLERY)", from: "Bluebird (철규)", dur: 13.0 },
     { file: "2026_12_11 00_08 (6).mp4", date: "Dec 11, 2026", title: "Lion Gift Gallery Unlock", from: "Bluebird (철규)", dur: 28.97 },
@@ -2300,18 +2296,12 @@
   ];
   const FUNNY_CLIPS = [
     { file: "2025_12_29_20_56_18.mp4", date: "Dec 29, 2025", title: "Small Puppy Look & Cuteness", from: "Late 2025 LIVE", dur: 18.7 },
-    { file: "2026_01_20_22_46_06.mp4", date: "Jan 20, 2026", title: "Late-Night Vibe Track", from: "January LIVE", dur: 22.5 },
     { file: "20260308_221501.mp4", date: "Mar 8, 2026", title: "Pull-Up Challenge Try", from: "March LIVE", dur: 14.9 },
-    { file: "2026_03_13_01_46_54.mp4", date: "Mar 13, 2026", title: "Silent Late-Night Clip", from: "March LIVE", dur: 21.0 },
     { file: "2026_04_06_10_51_47.mp4", date: "Apr 6, 2026", title: "Handsome Personal Trainer?", from: "Essoo & Chess", dur: 28.4 },
-    { file: "Screen_Recording_20260521_235412_TikTok.mp4", date: "May 21, 2026", title: "Dance Routine Take #1", from: "May LIVE", dur: 14.74 },
     { file: "Screen_Recording_20260522_000149_TikTok.mp4", date: "May 22, 2026", title: "Midnight Dance Freakout", from: "May LIVE", dur: 32.51 },
-    { file: "Screen_Recording_20260522_000242_TikTok.mp4", date: "May 22, 2026", title: "Dance Scream Cutoff", from: "May LIVE", dur: 12.93 },
     { file: "Screen_Recording_20260620_044208_TikTok.mp4", date: "Jun 20, 2026", title: "Male Streamer Excel Stream", from: "June LIVE", dur: 26.1 },
     { file: "2026_07_07_23_48_49.mp4", date: "Jul 7, 2026", title: "Not a Dancing Queen!", from: "July LIVE", dur: 29.18 },
-    { file: "2026_07_08_00_20_04_001.mp4", date: "Jul 8, 2026", title: "Weird Flex & Run Back to Yumi", from: "July LIVE", dur: 11.4 },
     { file: "2026_07_08_23_48_02.mp4", date: "Jul 8, 2026", title: "Guess That Dance w/ Roen", from: "July LIVE", dur: 22.16 },
-    { file: "2026_07_08_23_55_24.mp4", date: "Jul 8, 2026", title: "Body Not Built for Challenge", from: "July LIVE", dur: 14.7 },
     { file: "2026_07_12_22_52_27.mp4", date: "Jul 12, 2026", title: "Dancing Like That Though", from: "July LIVE", dur: 15.34 },
     { file: "2026_07_19_18_01_1.mp4", date: "Jul 19, 2026", title: "Ghost Photo Door Prank!", from: "TTS & Door Scare", dur: 109.7 },
     { file: "2026_07_30_04_32_05.mp4", date: "Jul 30, 2026", title: "Wonton Calling Us Old?!", from: "Wonton Banter", dur: 13.2 },
@@ -2321,11 +2311,9 @@
     { file: "2026_08_05_03_02_30.mp4", date: "Aug 5, 2026", title: "Galaxy Fold Spoiler & PPL", from: "Wonton Banter", dur: 23.1 },
     { file: "2026_08_06_14_54_12.mp4", date: "Aug 6, 2026", title: "Am I a Neighborhood Punching Bag?!", from: "Bluebird & Wonton", dur: 19.2 },
     { file: "2026_08_25 01_35.mp4", srcOverride: "sleep-cam-fast.mp4", date: "Aug 25, 2026", title: "Sleeping on Stream + Rock Alarm", from: "50× YJ Speed → Last 15s Wakeup", dur: 27.0, fastForwardBeforeLastSec: 15, preAccelerated: true, fastLabel: "⏩ 50× YJ SLEEP CAM (12s)", normalLabel: "🔊 LAST 15s NORMAL!!" },
-    { file: "22659-compressed.mp4", date: "Oct 19, 2026", title: "Music Dance Break", from: "October LIVE", dur: 26.9 },
     { file: "22850-compressed.mp4", date: "Oct 22, 2026", title: "Eat Mild & Moon Sun's Knee", from: "Carlos & Moon Sun", dur: 44.7 },
     { file: "23363-compressed.mp4", date: "Oct 28, 2026", title: "First-Ever Draw Match", from: "Yumi Battle", dur: 66.0 },
     { file: "2026_11_06_00_29_39.mp4", date: "Nov 6, 2026", title: "A Whole New World Booster Fail", from: "Ullim Singing Battle", dur: 105.99 },
-    { file: "2026_11_12_13_43_20.mp4", date: "Nov 12, 2026", title: "Quick LIVE Laugh", from: "November LIVE", dur: 4.2 },
     { file: "2026_11_27_22_06_59.mp4", date: "Nov 27, 2026", title: "Am I Handsome? Sneaky Match!", from: "November LIVE", dur: 27.6 },
     { file: "YJ Power Up (1).mp4", date: "Dec 10, 2026", title: "POWER UP! & Shy Confession", from: "Seungwoo-jjing", dur: 40.1 }
   ];
@@ -2333,43 +2321,58 @@
     { file: "2026_08_18_15_55_02.mp4", date: "Aug 18, 2026", title: "Prologue: 'Your Stream Is Boring?'", from: "Villain Origin Story · Wonton", dur: 46.19 },
     { file: "23361-compressed.mp4", date: "Oct 28, 2026", title: "Leon, Lion & MinJun", from: "Villain Won Moon", dur: 76.6 },
     { file: "23360-compressed.mp4", date: "Oct 28, 2026", title: "Lost by 1 Point w/ MinJun", from: "Villain Won Moon", dur: 56.2 },
-    { file: "23364-compressed.mp4", date: "Oct 28, 2026", title: "6-Win Streak Snipe w/ Yumi", from: "Villain Won Moon", dur: 110.1 },
+    { file: "23364-compressed.mp4", srcOverride: "trimmed-clips/trim-e04-6winstreak.mp4", subKey: "trim-e04-6winstreak.mp4", date: "Oct 28, 2026", title: "6-Win Streak Snipe w/ Yumi", from: "Villain Won Moon", dur: 53.02 },
     { file: "23417-compressed.mp4", date: "Oct 29, 2026", title: "Last Match Before Midnight", from: "Villain Won Moon", dur: 33.8 },
     { file: "24077-compressed.mp4", date: "Nov 5, 2026", title: "Best of 3 Clutch Snipe w/ MinJun", from: "Villain Won Moon", dur: 63.3 },
     { file: "2026_11_05_23_54_27.mp4", date: "Nov 5, 2026", title: "Do Not Let Wonton Snipe!", from: "Villain Arc", dur: 26.2 },
     { file: "2026_11_06_01_18_28.mp4", date: "Nov 6, 2026", title: "Sing to Activate the Glove!", from: "Villain Won Moon", dur: 27.6 },
-    { file: "2026_11_06_01_38_05.mp4", date: "Nov 6, 2026", title: "Betrayed by Wonton (Lost Meaning)", from: "Villain Won Moon", dur: 201.4 },
+    { file: "2026_11_06_01_38_05.mp4", srcOverride: "trimmed-clips/trim-e09-lostmeaning.mp4", subKey: "trim-e09-lostmeaning.mp4", date: "Nov 6, 2026", title: "Betrayed by Wonton (Lost Meaning)", from: "Villain Won Moon", dur: 97.02 },
     { file: "2026_11_09_21_01_07.mp4", date: "Nov 9, 2026", title: "Wonton, I Love You Singing", from: "Villain Arc", dur: 17.8 },
     { file: "2026_11_23_21_46_54.mp4", date: "Nov 23, 2026", title: "Evil Biatch Wonton Snipe", from: "Villain Won Moon", dur: 36.7 }
   ];
   const MATCH_CLIPS = [
     {
       file: "match-01-teletubbies.mp4",
+      srcOverride: "trimmed-clips/match-01-tele-4x.mp4",
+      subKey: "match-01-tele-4x.mp4",
       date: "Aug 21 · Match 1",
       title: "Teletubbies 341K Knockout",
-      from: "vs. Laa-Laa (WIN ×10 Streak Snapped)",
-      dur: 333.00
+      from: "vs. Laa-Laa · 4× Opening → 1× Final Clutch",
+      dur: 175.54,
+      fastRanges: [[0, 52.52]],
+      fastLabel: "⏩ 4× OPENING BUILDUP",
+      normalLabel: "🔥 1× FINAL CLUTCH!!"
     },
     {
       file: "match-02-ace.mp4",
+      srcOverride: "trimmed-clips/match-02-ace-4x.mp4",
+      subKey: "match-02-ace-4x.mp4",
       date: "May 17, 2026",
       title: "1-Round Swan Showdown vs. Ace",
-      from: "219,293 WIN · Popular No. 1",
-      dur: 318.00,
-      fitCover: true
+      from: "219,293 WIN · 4× Opening → 1× Final Clutch",
+      dur: 171.04,
+      fitCover: true,
+      fastRanges: [[0, 49.02]],
+      fastLabel: "⏩ 4× OPENING BUILDUP",
+      normalLabel: "🔥 1× FINAL CLUTCH!!"
     },
     {
       file: "match-03-po.mp4",
+      srcOverride: "trimmed-clips/match-03-po-4x.mp4",
+      subKey: "match-03-po-4x.mp4",
       date: "Aug 19, 2026",
       title: "3-Round Clash vs. P.O (WIN ×34)",
-      from: "377K Peak → R3 Streak Finale",
-      dur: 930.52
+      from: "377K Peak · 4× Opening → 1× Clutch (All 3 Rounds)",
+      dur: 464.90,
+      fastRanges: [[0, 52.00], [143.53, 195.18], [298.71, 350.35]],
+      fastLabel: "⏩ 4× ROUND BUILDUP",
+      normalLabel: "🔥 1× FINAL CLUTCH!!"
     }
   ];
   const FAM_CLIPS = [
     { file: "fam-12-expired-food.mp4",       date: "Oct 24, 2026", title: "Debate Court: 'YoungJay's Expired Food Specimens!'", from: "Flam Fam Jackbox Night #1", dur: 96.0 },
     { file: "fam-13-haircut-jam.mp4",        date: "Oct 24, 2026", title: "P.O.V. Face Jam: Hairstylist Gone Wrong",            from: "Flam Fam Jackbox Night #1", dur: 42.0 },
-    { file: "fam-14-bluebird-rich.mp4",      date: "Oct 25, 2026", title: "Match on This! Round 2: 'YJ's Room → Bluebird = RICH!!' (Full)", from: "Flam Fam Jackbox Night #2", dur: 569.5 },
+    { file: "fam-14-bluebird-rich.mp4",      srcOverride: "trimmed-clips/trim-f03-matchonthis.mp4", subKey: "trim-f03-matchonthis.mp4", date: "Oct 25, 2026", title: "Match on This! Round 2: 'YJ's Room → Bluebird = RICH!!'", from: "Flam Fam Jackbox Night #2", dur: 381.02 },
     { file: "fam-15-mr-clean-panic.mp4",     date: "Oct 25, 2026", title: "Word Sort Panic: 'SEND IT TO ME, JOSIE!!'",          from: "Flam Fam Jackbox Night #2", dur: 43.0 },
     { file: "fam-16-ghost-reject.mp4",       date: "Oct 25, 2026", title: "Monster Seeking Monster: Vengeful Ghost Rejection",  from: "Flam Fam Jackbox Night #2", dur: 34.0 },
     { file: "fam-01-bomb-record.mp4",        date: "Nov 1, 2026",  title: "Bomb Corp: 6-Bomb Record & 'Poor Trevor'",           from: "Flam Fam Jackbox Night #3", dur: 47.0 },
@@ -2381,10 +2384,10 @@
     { file: "fam-06-motivational-marry.mp4", date: "Nov 8, 2026",  title: "Split the Room: 'Hang In There!'",                   from: "Flam Fam Jackbox Night #4", dur: 44.0 },
     { file: "fam-07-trash-panda.mp4",        date: "Nov 8, 2026",  title: "Detective Interrogation: Panera Trash Panda",        from: "Flam Fam Jackbox Night #4", dur: 52.0 },
     { file: "fam-08-jd-amaretto.mp4",        date: "Dec 5, 2026",  title: "Just Dance: Josie's Amaretto Alias",                 from: "Flam Fam Just Dance Night", dur: 34.0 },
-    { file: "fam-09-jd-levelup.mp4",         date: "Dec 5, 2026",  title: "Just Dance: 'YoungJay's Level Up!' (Full)",          from: "Flam Fam Just Dance Night", dur: 330.0 },
+    { file: "fam-09-jd-levelup.mp4",         srcOverride: "trimmed-clips/trim-f15-levelup.mp4", subKey: "trim-f15-levelup.mp4", date: "Dec 5, 2026", title: "Just Dance: 'YoungJay's Level Up!' (Full Song)", from: "Flam Fam Just Dance Night", dur: 238.02 },
     { file: "fam-10-jd-gnarly.mp4",          date: "Dec 5, 2026",  title: "Just Dance: 'Gnarly' Trash-to-Gold",                 from: "Flam Fam Just Dance Night", dur: 50.0 },
     { file: "fam-18-jd-fancy-sing.mp4",      date: "Dec 5, 2026",  title: "Just Dance: 'Sorry In Advance For Singing FANCY!'",  from: "Flam Fam Just Dance Night", dur: 44.0 },
-    { file: "fam-11-jd-boys.mp4",            date: "Dec 5, 2026",  title: "Just Dance: 'Boys' — Lizzo (Full)",                  from: "Flam Fam Just Dance Night", dur: 236.0 }
+    { file: "fam-11-jd-boys.mp4",            srcOverride: "trimmed-clips/trim-f18-boys.mp4", subKey: "trim-f18-boys.mp4", date: "Dec 5, 2026", title: "Just Dance: 'Boys' — Lizzo (Full Song)", from: "Flam Fam Just Dance Night", dur: 195.0 }
   ];
   const LETTERS_CLIPS = [
     {
@@ -2891,6 +2894,53 @@
       { start: 252, end: 268, tag: "🎭 PENALTY TIME", text: "Gingerbread Filter + Dance!", tone: "match-drama" },
       { start: 546, end: 564, tag: "🔥 TRIPLE ×3", text: "José & Bluebird Surge to 1st!", tone: "match-boost" },
       { start: 1562, end: 1580, tag: "🤯 CAMEO ALERT", text: "\"YUMI UP!!\" Post-Match Shock!", tone: "match-drama" }
+    ],
+    // 2-Hour Director's Cut remapped callouts
+    "trim-g09-interstellar.mp4": [
+      { start: 1, end: 11, tag: "🚀 GIFT ALERT", text: "WONTON DROPS INTERSTELLAR!", tone: "gift" },
+      { start: 30, end: 48, tag: "😭 WISHLIST", text: "5-Year Dream Gift Unlocked", tone: "gift" }
+    ],
+    "trim-g10-lv36.mp4": [
+      { start: 120, end: 139, tag: "🔥 LAST SECOND", text: "ZERO-SECOND CLUTCH vs. ROEN!", tone: "gift" },
+      { start: 141, end: 168, tag: "🏆 MILESTONE", text: "LEVEL 36 UNLOCKED!", tone: "gift" }
+    ],
+    "trim-g18-valkyrie.mp4": [
+      { start: 5, end: 45, tag: "✨ LIVE FEST '26", text: "VALKYRIE DROP · DOUBLE POINTS!", tone: "gift" }
+    ],
+    "trim-f03-matchonthis.mp4": [
+      { start: 19.0, end: 29.0, tag: "💙 EXPOSED", text: "BLUEBIRD = 100% RICH!!", tone: "gift" }
+    ],
+    "trim-f15-levelup.mp4": [
+      { start: 0.5, end: 9.0, tag: "🕺 YJ ANTHEM", text: "YOUNGJAY'S LEVEL UP ON JUST DANCE!", tone: "gift" }
+    ],
+    "trim-f18-boys.mp4": [
+      { start: 168.0, end: 186.0, tag: "👑 VOGUING QUEEN", text: "JOSIE WINS 'BOYS' BY LIZZO!!", tone: "gift" }
+    ],
+    "trim-e04-6winstreak.mp4": [
+      { start: 0.5, end: 12.0, tag: "😈 STREAK SNIPED", text: "6-Win Streak Ended by Wonton!", tone: "evil" },
+      { start: 28.0, end: 41.0, tag: "🚫 GROUNDED", text: "\"SO EVIL! YOU ARE GROUNDED!\"", tone: "evil" }
+    ],
+    "trim-e09-lostmeaning.mp4": [
+      { start: 4, end: 12, tag: "😱 SNIPE DETECTED", text: "\"OH— WONTON!!\"", tone: "evil" },
+      { start: 45, end: 57, tag: "💀 DRAMATIC YJ", text: "\"Lost The Meaning Of Life...\"", tone: "evil" },
+      { start: 74, end: 84, tag: "🔪 BETRAYAL", text: "\"Betrayed By My Team Member!\"", tone: "evil" }
+    ],
+    "match-01-tele-4x.mp4": [
+      { start: 1, end: 11, tag: "⚔️ 4× MATCH START", text: "Teletubbies Bowl vs. ×10 Streak!", tone: "match-bell" },
+      { start: 52.5, end: 64, tag: "🔥 1× FINAL CLUTCH", text: "Real-Time Finale — Final 2 Minutes!", tone: "match-boost" },
+      { start: 72.5, end: 89.5, tag: "🥊 ×5 STORM", text: "Gucci Glove ×5 Chain → 330K!!", tone: "match-boost" },
+      { start: 166.5, end: 175.0, tag: "🏆 341K KO!", text: "WIN ×2 · +304K Sinkhole Victory!", tone: "match-win" }
+    ],
+    "match-02-ace-4x.mp4": [
+      { start: 1, end: 11, tag: "⚔️ 4× 1-ROUND WAR", text: "One Match Showdown vs. Ace!", tone: "match-bell" },
+      { start: 49.0, end: 61, tag: "🔥 1× FINAL CLUTCH", text: "Real-Time Finale — Ammo Unleashed!", tone: "match-boost" },
+      { start: 153.0, end: 170.5, tag: "🦢 SWAN CLUTCH", text: "Hoya 170K MVP · Popular No. 1!", tone: "match-win" }
+    ],
+    "match-03-po-4x.mp4": [
+      { start: 1, end: 11, tag: "⚔️ 4× WIN ×32", text: "Flamingo Entrance vs. P.O!", tone: "match-bell" },
+      { start: 135, end: 143, tag: "🥇 R1 WIN ×33", text: "190K R1 Victory!", tone: "match-win" },
+      { start: 229, end: 249, tag: "🚀 R2 377K!!", text: "WIN ×34 Nuclear War!", tone: "match-win" },
+      { start: 450, end: 464.5, tag: "😱 UPSET SCREAM", text: "169K vs 191K Ends Streak (Daily #1)", tone: "match-drama" }
     ]
   };
 
@@ -3366,6 +3416,24 @@
       ]
     }
   };
+
+  // Derive shifted Just Dance lyric tracks for the 2-Hour Director's Cut trimmed clips
+  const shiftCornerTrack = (srcKey, dstKey, deltaSec) => {
+    const src = CORNER_SONG_LYRICS[srcKey];
+    if (!src) return;
+    const r2 = (n) => Math.round((n + deltaSec) * 100) / 100;
+    CORNER_SONG_LYRICS[dstKey] = {
+      ...src,
+      cues: src.cues.map((c) => ({
+        ...c,
+        start: r2(c.start),
+        end: r2(c.end),
+        words: Array.isArray(c.words) ? c.words.map(([ws, we, w]) => [r2(ws), r2(we), w]) : undefined
+      }))
+    };
+  };
+  shiftCornerTrack("fam-09-jd-levelup.mp4", "trim-f15-levelup.mp4", -89.0);
+  shiftCornerTrack("fam-11-jd-boys.mp4", "trim-f18-boys.mp4", -28.0);
 
   // Pre-compute clean portal pre-entry lead (`appear`) on every track cue so IKUK+Flamingo lands on Word 0 AT exact cue.start
   Object.values(CORNER_SONG_LYRICS).forEach((track) => {
@@ -4532,7 +4600,8 @@
     state.giftsIdx = Math.max(0, clipIdx);
     const clip = clips[state.giftsIdx];
     const srcPath = clip.srcOverride || (part.base + clip.file);
-    const cues = getVideoSubtitles(clip.file);
+    const mediaKey = clip.subKey || clip.file;
+    const cues = getVideoSubtitles(mediaKey);
 
     score.stop();
     score.stopWiiMusic(true);
@@ -4545,7 +4614,7 @@
     els.videoBar.hidden = false;
     if (els.mvStage) {
       els.mvStage.classList.remove("is-full-height", "is-video-only", "is-fam-wide", "is-bottom-karaoke", "is-letters-stage");
-      const songTrack = CORNER_SONG_LYRICS[clip.file];
+      const songTrack = CORNER_SONG_LYRICS[mediaKey];
       if (clip.isLetter) {
         els.mvStage.classList.add("is-letters-stage");
       } else if (songTrack && songTrack.bottomStage) {
@@ -4611,8 +4680,8 @@
     } else {
       updateSubtitleDisplay(cues, initialSeekSec);
     }
-    updateCornerSongLyrics(clip.file, initialSeekSec);
-    triggerDirectorSfx(clip.file, initialSeekSec);
+    updateCornerSongLyrics(mediaKey, initialSeekSec);
+    triggerDirectorSfx(mediaKey, initialSeekSec);
     clearMatchOverlay();
     state.matchFrozenKeys.clear();
 
@@ -4627,7 +4696,7 @@
     v.muted = state.muted;
     v.autoplay = false;
     v.controls = false;
-    v.dataset.subFile = clip.file;
+    v.dataset.subFile = mediaKey;
     v._pendingSeekSec = initialSeekSec > 0 ? initialSeekSec : null;
 
     // For Part VIII Flying Letters: mount illuminated floating stationery card synced line-by-line to voice audio
@@ -4825,6 +4894,13 @@
         }
         return;
       }
+      if (Array.isArray(clip.fastRanges)) {
+        const inFast = clip.fastRanges.some(([fs, fe]) => tSec >= fs && tSec < fe);
+        if (els.giftsCounter) {
+          els.giftsCounter.textContent = `#${state.giftsIdx + 1} · ${inFast ? (clip.fastLabel || "⏩ 4× OPENING BUILDUP") : (clip.normalLabel || "🔥 1× FINAL CLUTCH!!")}`;
+        }
+        return;
+      }
       if (!clip.fastForwardBeforeLastSec) return;
       const dur = Number.isFinite(v.duration) && v.duration > 0 ? v.duration : clip.dur;
       const cutoff = Math.max(0, dur - clip.fastForwardBeforeLastSec);
@@ -4868,8 +4944,8 @@
       applyClipSpeedAndWii(tNow);
       if (clip.isLetter) { els.subtitles.hidden = true; syncLetterUi(tNow, !v.paused && !v.ended); }
       else updateSubtitleDisplay(cues, tNow);
-      updateCornerSongLyrics(clip.file, tNow, false);
-      triggerDirectorSfx(clip.file, tNow);
+      updateCornerSongLyrics(mediaKey, tNow, false);
+      triggerDirectorSfx(mediaKey, tNow);
       if (!state.scrubbingVid) els.vidSeek.value = tNow;
       els.vidTime.textContent = `${fmtTime(tNow)} / ${fmtTime(v.duration || clip.dur)}`;
       updateGlobalBar(tNow);
@@ -4906,17 +4982,17 @@
         if (!Number.isFinite(t)) return;
         score.playMatchScanSfx();
         clearMatchOverlay();
-        const annots = MATCH_ANNOTATIONS[clip.file] || [];
+        const annots = MATCH_ANNOTATIONS[mediaKey] || [];
         annots.forEach((a) => {
-          if (t >= a.start && t <= a.end) state.matchFrozenKeys.delete(`${clip.file}|${a.start}`);
+          if (t >= a.start && t <= a.end) state.matchFrozenKeys.delete(`${mediaKey}|${a.start}`);
         });
         v.currentTime = t;
         updateSubtitleDisplay(cues, t);
-        updateCornerSongLyrics(clip.file, t);
-        triggerDirectorSfx(clip.file, t);
+        updateCornerSongLyrics(mediaKey, t);
+        triggerDirectorSfx(mediaKey, t);
         updateGlobalBar(t);
         updateMatchMomentHighlight(t);
-        updateMatchOverlay(clip.file, t, v);
+        updateMatchOverlay(mediaKey, t, v);
         if (!v.paused) state.subRaf = requestAnimationFrame(syncGiftFrame);
       };
     }
@@ -4927,11 +5003,11 @@
       applyClipSpeedAndWii(tNow);
       if (clip.isLetter) { els.subtitles.hidden = true; syncLetterUi(tNow, !v.paused && !v.ended); }
       else updateSubtitleDisplay(cues, tNow);
-      updateCornerSongLyrics(clip.file, tNow, !v.paused && !v.ended && !v.seeking);
-      triggerDirectorSfx(clip.file, tNow);
+      updateCornerSongLyrics(mediaKey, tNow, !v.paused && !v.ended && !v.seeking);
+      triggerDirectorSfx(mediaKey, tNow);
       updateGlobalBar(tNow);
       updateMatchMomentHighlight(tNow);
-      updateMatchOverlay(clip.file, tNow, v);
+      updateMatchOverlay(mediaKey, tNow, v);
       const dur = Number.isFinite(v.duration) && v.duration > 0 ? v.duration : clip.dur;
       if (dur) {
         els.vidSeek.max = dur;
@@ -4978,11 +5054,11 @@
       applyClipSpeedAndWii(tNow);
       if (clip.isLetter) { els.subtitles.hidden = true; syncLetterUi(tNow, !v.paused && !v.ended); }
       else updateSubtitleDisplay(cues, tNow);
-      updateCornerSongLyrics(clip.file, tNow, false);
-      triggerDirectorSfx(clip.file, tNow);
+      updateCornerSongLyrics(mediaKey, tNow, false);
+      triggerDirectorSfx(mediaKey, tNow);
       updateGlobalBar(tNow);
       updateMatchMomentHighlight(tNow);
-      updateMatchOverlay(clip.file, tNow, v);
+      updateMatchOverlay(mediaKey, tNow, v);
       if (v.duration && !state.scrubbingVid) {
         els.vidSeek.value = tNow;
         els.vidTime.textContent = `${fmtTime(tNow)} / ${fmtTime(v.duration)}`;
@@ -4996,10 +5072,10 @@
       else updateSubtitleDisplay(cues, tNow);
       // Only update song lyrics from timeupdate when paused/ended so syncGiftFrame rAF is the sole smooth 60-144Hz driver
       if (v.paused || v.ended || v.seeking) {
-        updateCornerSongLyrics(clip.file, tNow, false);
+        updateCornerSongLyrics(mediaKey, tNow, false);
       }
-      triggerDirectorSfx(clip.file, tNow);
-      updateMatchOverlay(clip.file, tNow, v);
+      triggerDirectorSfx(mediaKey, tNow);
+      updateMatchOverlay(mediaKey, tNow, v);
     });
     v.addEventListener("ended", () => {
       if (!isAliveVid()) return;
@@ -6548,21 +6624,21 @@
         rank: 1,
         thumbSrc: chapterPosterSrc("sep", 2),
         title: "Interstellar & Lv. 34",
-        sub: "Sep 12 · 5:29",
+        sub: "Sep 12 · 2:07",
         onClick: () => launchMovieAtVideo("Interstellar for YJ ajjushi.mp4")
       },
       {
         rank: 2,
         thumbSrc: chapterPosterSrc("oct", 1),
         title: "Lv. 36 Midnight Win",
-        sub: "Oct 8 · 7:01",
+        sub: "Oct 8 · 2:55",
         onClick: () => launchMovieAtVideo("lv_36.mp4")
       },
       {
         rank: 3,
         thumbSrc: chapterPosterSrc("nov", 2),
         title: "LIVE Fest '26 Push",
-        sub: "Nov 27 · 8:15",
+        sub: "Nov 27 · 1:45",
         onClick: () => launchMovieAtVideo("Screen_Recording_20261127_085053_TikTok.mp4")
       },
       {

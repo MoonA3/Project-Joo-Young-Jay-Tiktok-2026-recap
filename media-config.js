@@ -111,7 +111,22 @@ window.VIDEO_RELEASE_MAP = {
   "wwtbam-intro-clean.mp4": "v096-wwtbam-intro-clean.mp4",
   "match-clips/match-01-teletubbies.mp4": "v097-match-01-teletubbies.mp4",
   "match-clips/match-02-ace.mp4": "v098-match-02-ace.mp4",
-  "match-clips/match-03-po.mp4": "v099-match-03-po.mp4"
+  "match-clips/match-03-po.mp4": "v099-match-03-po.mp4",
+  "trimmed-clips/match-01-tele-4x.mp4": "v100-match-01-tele-4x.mp4",
+  "trimmed-clips/match-02-ace-4x.mp4": "v101-match-02-ace-4x.mp4",
+  "trimmed-clips/match-03-po-4x.mp4": "v102-match-03-po-4x.mp4",
+  "trimmed-clips/trim-g18-valkyrie.mp4": "v103-trim-g18-valkyrie.mp4",
+  "trimmed-clips/trim-g10-lv36.mp4": "v104-trim-g10-lv36.mp4",
+  "trimmed-clips/trim-g09-interstellar.mp4": "v105-trim-g09-interstellar.mp4",
+  "trimmed-clips/trim-g14-flylove.mp4": "v106-trim-g14-flylove.mp4",
+  "trimmed-clips/trim-g08-queen.mp4": "v107-trim-g08-queen.mp4",
+  "trimmed-clips/trim-g12-munch.mp4": "v108-trim-g12-munch.mp4",
+  "trimmed-clips/trim-g16-hallasan.mp4": "v109-trim-g16-hallasan.mp4",
+  "trimmed-clips/trim-e09-lostmeaning.mp4": "v110-trim-e09-lostmeaning.mp4",
+  "trimmed-clips/trim-e04-6winstreak.mp4": "v111-trim-e04-6winstreak.mp4",
+  "trimmed-clips/trim-f03-matchonthis.mp4": "v112-trim-f03-matchonthis.mp4",
+  "trimmed-clips/trim-f15-levelup.mp4": "v113-trim-f15-levelup.mp4",
+  "trimmed-clips/trim-f18-boys.mp4": "v114-trim-f18-boys.mp4"
 };
 
 window.resolveMediaUrl = function resolveMediaUrl(rawPath) {
