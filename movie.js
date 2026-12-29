@@ -2263,13 +2263,12 @@
   const GIFTS_BASE = "Project JYJ Tiktok 2026 Recap-20261130T191419Z-1-001/videos/gifts/";
   const FUNNY_BASE = "Project JYJ Tiktok 2026 Recap-20261130T191419Z-1-001/videos/funny/";
   const EVIL_BASE = "Project JYJ Tiktok 2026 Recap-20261130T191419Z-1-001/videos/evil/";
-  const MATCH_BASE = "Project JYJ Tiktok 2026 Recap-20261130T191419Z-1-001/videos/match/";
+  const MATCH_BASE = "match-clips/";
   const FAM_BASE = "fam-clips/";
   const LETTERS_BASE = "Project JYJ Tiktok 2026 Recap-20261130T191419Z-1-001/videos/letters/";
   const SPECIAL_CLIPS = [
     { file: "special-200th-day.mp4", date: "Jan 10–11, 2026", title: "200th Day Celebration", from: "Milestone Live · 48× Timelapse & Cake", dur: 266.15, timelapseStart: 121.0, timelapseEnd: 151.13 },
     { file: "special-1st-anniversary.mp4", date: "Jun 20, 2026", title: "1st Anniversary Milestone", from: "One Year of LIVE · 27:06–30:07", dur: 181.0 },
-    { file: "special-livefest-unboxing.mp4", date: "Dec 8, 2026", title: "Opening LIVE Fest Gift", from: "Official Unboxing · 1:08:16–1:29:37", dur: 1281.0 },
     { file: "special-500th-day.mp4", date: "Oct 31 – Nov 1, 2026", title: "500th Day Celebration", from: "500 Days Cake & Gratitude", dur: 227.0 }
   ];
   const GIFTS_CLIPS = [
@@ -2345,26 +2344,26 @@
   ];
   const MATCH_CLIPS = [
     {
-      file: "YJ Teletubies match 21_8_2025.mp4",
+      file: "match-01-teletubbies.mp4",
       date: "Aug 21 · Match 1",
       title: "Teletubbies 341K Knockout",
       from: "vs. Laa-Laa (WIN ×10 Streak Snapped)",
-      dur: 636.13
+      dur: 333.00
     },
     {
-      file: "Big match with Ace (17_5_2026).mp4",
+      file: "match-02-ace.mp4",
       date: "May 17, 2026",
       title: "1-Round Swan Showdown vs. Ace",
       from: "219,293 WIN · Popular No. 1",
-      dur: 804.57,
+      dur: 318.00,
       fitCover: true
     },
     {
-      file: "YJ match with P.O (19_8_2026).mp4",
+      file: "match-03-po.mp4",
       date: "Aug 19, 2026",
       title: "3-Round Clash vs. P.O (WIN ×34)",
       from: "377K Peak → R3 Streak Finale",
-      dur: 1360.34
+      dur: 930.52
     }
   ];
   const FAM_CLIPS = [
@@ -2660,10 +2659,10 @@
       kicker: "PART II · SPECIAL DAYS",
       cardKicker: "CHAPTER II · MILESTONES",
       cardTitle: "SPECIAL DAYS & ANNIVERSARIES",
-      cardSub: "200th Day, 1st Anniversary, LIVE Fest Gift Unboxing & 500 Days together.",
+      cardSub: "200th Day, 1st Anniversary & 500 Days together.",
       counterLine: "Anniversary Vault 🎉",
       hookKo: "함께 걸어온 200일, 1주년, 그리고 500일의 기적...",
-      hookEn: "200 days, 1st anniversary, LIVE Fest gift unboxing, and 500 days together.",
+      hookEn: "200 days, 1st anniversary, and 500 days together.",
       fromPrefix: "",
       hudClass: "is-special",
       cardClass: "is-special",
@@ -2785,9 +2784,6 @@
     "special-1st-anniversary.mp4": [
       { start: 4, end: 24, tag: "🎉 1 YEAR", text: "365 Days on TikTok LIVE!", tone: "gift" }
     ],
-    "special-livefest-unboxing.mp4": [
-      { start: 4, end: 24, tag: "🎁 UNBOXING", text: "Opening LIVE Fest Gift Live!", tone: "gift" }
-    ],
     "special-500th-day.mp4": [
       { start: 4, end: 24, tag: "🎊 500 DAYS", text: "500-Day Cake & Team Flamingo!", tone: "gift" },
       { start: 222, end: 227, tag: "✨ FADE OUT", text: "Closing 500th Day Celebration...", tone: "gift" }
@@ -2873,22 +2869,22 @@
     "2026_11_23_21_46_54.mp4": [
       { start: 26, end: 34, tag: "😈 VILLAIN QUEEN", text: "\"Wonton Thank You — Evil Biatch!!\"", tone: "evil" }
     ],
-    "YJ Teletubies match 21_8_2025.mp4": [
-      { start: 3, end: 16, tag: "⚔️ MATCH START", text: "Teletubbies Bowl vs. ×10 Streak!", tone: "match-bell" },
-      { start: 140, end: 154, tag: "⚡ ×2 GLOVES", text: "First Gift ×2 Surge Ignites!", tone: "match-boost" },
-      { start: 343, end: 360, tag: "🥊 ×5 STORM", text: "Gucci Glove ×5 Chain → 330K!!", tone: "match-boost" },
-      { start: 454, end: 472, tag: "🏆 341K KO!", text: "WIN ×2 · +304K Sinkhole Victory!", tone: "match-win" }
+    "match-01-teletubbies.mp4": [
+      { start: 2, end: 14, tag: "⚔️ MATCH START", text: "Teletubbies Bowl vs. ×10 Streak!", tone: "match-bell" },
+      { start: 27, end: 41, tag: "⚡ ×2 GLOVES", text: "First Gift ×2 Surge Ignites!", tone: "match-boost" },
+      { start: 230, end: 247, tag: "🥊 ×5 STORM", text: "Gucci Glove ×5 Chain → 330K!!", tone: "match-boost" },
+      { start: 324, end: 332, tag: "🏆 341K KO!", text: "WIN ×2 · +304K Sinkhole Victory!", tone: "match-win" }
     ],
-    "Big match with Ace (17_5_2026).mp4": [
-      { start: 208, end: 222, tag: "⚔️ 1-ROUND WAR", text: "One Match Showdown vs. Ace!", tone: "match-bell" },
-      { start: 456, end: 472, tag: "⚡ ×2 UNLOCKED", text: "Ammo Unleashed — 17K → 161K!", tone: "match-boost" },
-      { start: 596, end: 614, tag: "🦢 SWAN CLUTCH", text: "Hoya 170K MVP · Popular No. 1!", tone: "match-win" }
+    "match-02-ace.mp4": [
+      { start: 2, end: 14, tag: "⚔️ 1-ROUND WAR", text: "One Match Showdown vs. Ace!", tone: "match-bell" },
+      { start: 160, end: 176, tag: "⚡ ×2 UNLOCKED", text: "Ammo Unleashed — 17K → 161K!", tone: "match-boost" },
+      { start: 300, end: 317, tag: "🦢 SWAN CLUTCH", text: "Hoya 170K MVP · Popular No. 1!", tone: "match-win" }
     ],
-    "YJ match with P.O (19_8_2026).mp4": [
-      { start: 106, end: 120, tag: "⚔️ WIN ×32", text: "Flamingo Entrance vs. P.O!", tone: "match-bell" },
-      { start: 598, end: 614, tag: "🥇 R1 WIN ×33", text: "190K R1 Victory!", tone: "match-win" },
-      { start: 856, end: 874, tag: "🚀 R2 377K!!", text: "WIN ×34 Nuclear War!", tone: "match-win" },
-      { start: 1306, end: 1324, tag: "😱 UPSET SCREAM", text: "169K vs 191K Ends Streak (Daily #1)", tone: "match-drama" }
+    "match-03-po.mp4": [
+      { start: 2, end: 15, tag: "⚔️ WIN ×32", text: "Flamingo Entrance vs. P.O!", tone: "match-bell" },
+      { start: 291, end: 299, tag: "🥇 R1 WIN ×33", text: "190K R1 Victory!", tone: "match-win" },
+      { start: 540, end: 560, tag: "🚀 R2 377K!!", text: "WIN ×34 Nuclear War!", tone: "match-win" },
+      { start: 916, end: 930, tag: "😱 UPSET SCREAM", text: "169K vs 191K Ends Streak (Daily #1)", tone: "match-drama" }
     ],
     "YJ penalty match (2R+3R) 19_10_2026.mp4": [
       { start: 8, end: 22, tag: "⚔️ PENALTY RULES", text: "4-Way: Last Place Wears Funny Filter!", tone: "match-bell" },
@@ -6426,9 +6422,9 @@
     "2026_11_23_21_46_54.mp4": "Evil Biatch Wonton Snipe",
     "22850-compressed.mp4": "Eat Mild & Moon Sun's Knee",
     "YJ Power Up (1).mp4": "POWER UP! & Shy Confession",
-    "YJ Teletubies match 21_8_2025.mp4": "Teletubbies 341K Knockout",
-    "Big match with Ace (17_5_2026).mp4": "1-Round Swan Showdown vs. Ace",
-    "YJ match with P.O (19_8_2026).mp4": "3-Round Clash vs. P.O (WIN ×34)"
+    "match-01-teletubbies.mp4": "Teletubbies 341K Knockout",
+    "match-02-ace.mp4": "1-Round Swan Showdown vs. Ace",
+    "match-03-po.mp4": "3-Round Clash vs. P.O (WIN ×34)"
   };
 
   let nfHomeBuilt = false;
@@ -6605,7 +6601,7 @@
 
     // Row 4: Saved LIVE Clips & Highlights (Special Days + Director's Cut + Match Arena)
     els.nfVideosRow.innerHTML = "";
-    const specialPosterMonths = ["jan", "jun", "dec", "oct"];
+    const specialPosterMonths = ["jan", "jun", "oct"];
     SPECIAL_CLIPS.forEach((sc, sIdx) => {
       els.nfVideosRow.appendChild(createHomeCard({
         thumbSrc: chapterPosterSrc(specialPosterMonths[sIdx % specialPosterMonths.length], sIdx + 1),

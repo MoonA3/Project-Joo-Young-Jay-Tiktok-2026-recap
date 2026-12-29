@@ -13208,5 +13208,1379 @@ window.VIDEO_SUBTITLES = {
       "en": "Always cheering for you, Wonton 🌙🦩",
       "ko": "언제나 응원할게, 완탄 🌙🦩"
     }
+  ],
+  "match-01-teletubbies.mp4": [
+    {
+      "start": 0.08,
+      "end": 1.85,
+      "en": "Not yet. Now we started!",
+      "ko": "아직 아니야. 자, 이제 시작했어!"
+    },
+    {
+      "start": 3.15,
+      "end": 3.7,
+      "en": "Okay!",
+      "ko": "오케이!"
+    },
+    {
+      "start": 5.2,
+      "end": 9,
+      "en": "Drop all the gloves you have, everyone!",
+      "ko": "있는 글러브 다 던져주세요! (Drop all the gloves you have!)"
+    },
+    {
+      "start": 9.74,
+      "end": 11.42,
+      "en": "Alright, let's get this started.",
+      "ko": "자, 이제 시작해볼게요."
+    },
+    {
+      "start": 13.51,
+      "end": 15.63,
+      "en": "Still double points! Let's go guys!",
+      "ko": "자 아직 2배! 가자 여러분!"
+    },
+    {
+      "start": 26.38,
+      "end": 27.22,
+      "en": "Let's go!",
+      "ko": "레츠고!"
+    },
+    {
+      "start": 30.72,
+      "end": 32.04,
+      "en": "Bluebird up! Bluebird up!",
+      "ko": "블루버드 업! 블루버드 업!"
+    },
+    {
+      "start": 35.17,
+      "end": 36.6,
+      "en": "What? What?!",
+      "ko": "뭐야? 뭐야?!"
+    },
+    {
+      "start": 52.5,
+      "end": 53.6,
+      "en": "TP thank you!",
+      "ko": "TP 땡큐!"
+    },
+    {
+      "start": 56.1,
+      "end": 59.5,
+      "en": "Redbird let's go! Oh wait, we didn't have any bonus?",
+      "ko": "레드버드 가자! 어, 잠깐 보너스 없었어?"
+    },
+    {
+      "start": 60.54,
+      "end": 65.67,
+      "en": "AJ thank you so much! Thank you AJ! I love pineapple!",
+      "ko": "AJ 땡큐 쏘 머치! 땡큐 AJ! 파인애플 좋아해~"
+    },
+    {
+      "start": 72.4,
+      "end": 75.6,
+      "en": "\"The purse is where he keeps his tubby custard.\" Really?!",
+      "ko": "\"터비 커스터드를 지갑에 넣어둔대\" 진짜로?!"
+    },
+    {
+      "start": 80.19,
+      "end": 81.55,
+      "en": "Bluebird double! Bluebird!",
+      "ko": "블루버드 2배! 블루버드!"
+    },
+    {
+      "start": 82.46,
+      "end": 84.76,
+      "en": "Wait what? What just happened for it to explode like this?",
+      "ko": "아 뭐야? 뭘 했는데 이게 이렇게 되는 거야?"
+    },
+    {
+      "start": 86.58,
+      "end": 90.98,
+      "en": "Huh?! Whoa, that hit the glove clean!",
+      "ko": "어?! 와 글러브 잘 먹었다!"
+    },
+    {
+      "start": 92.16,
+      "end": 96.53,
+      "en": "That hit the glove! Oh my goodness, it hit!",
+      "ko": "글러브 적중했어! 세상에, 글러브 터졌다!"
+    },
+    {
+      "start": 97.77,
+      "end": 102.98,
+      "en": "Whoa quintuple hit! AJ thank you, awesome AJ!",
+      "ko": "와 다섯 배 먹었어! AJ 땡큐, 어썸 AJ!"
+    },
+    {
+      "start": 103.26,
+      "end": 105.73,
+      "en": "Whoa insane, hit the glove again!",
+      "ko": "와 미쳤다, 글러브 또 먹었어!"
+    },
+    {
+      "start": 109.56,
+      "end": 114.78,
+      "en": "AJ thank you! Gotta wait until the bonus mission—oh, it's up!",
+      "ko": "AJ 땡큐! 보너스 미션까지 잠깐 기다려요! 오, 떴다!"
+    },
+    {
+      "start": 114.8,
+      "end": 116.1,
+      "en": "Bonus! Bonus is up!",
+      "ko": "보너스! 보너스 떴다!"
+    },
+    {
+      "start": 123.08,
+      "end": 125.68,
+      "en": "Okay not yet, guys wait, wait! Thank—",
+      "ko": "오케이 아직 아직, 잠깐 기다려요!"
+    },
+    {
+      "start": 136.13,
+      "end": 139.04,
+      "en": "...you! 200 points—starts...",
+      "ko": "땡큐! 200점... 시작!"
+    },
+    {
+      "start": 151.09,
+      "end": 153,
+      "en": "Now! It starts right now!",
+      "ko": "지금! 지금부터지!"
+    },
+    {
+      "start": 153.89,
+      "end": 158.26,
+      "en": "Starts now! Pink Cowboy thank you! Pink Cowboy thank you!",
+      "ko": "지금 시작! 핑크 카우보이 땡큐! 핑크 카우보이 땡큐!"
+    },
+    {
+      "start": 159.11,
+      "end": 162.99,
+      "en": "Hoya up! Whoa Hoya's hit the glove! It hit!",
+      "ko": "호야 업! 와 호야 거 먹었어! 호야 글러브 적중!"
+    },
+    {
+      "start": 163.62,
+      "end": 166.38,
+      "en": "How is Hoya's hitting every multiplier?! This is insane!",
+      "ko": "뭐야 호야님 거 왜 이렇게 잘 먹어? 미친 거 아니야?!"
+    },
+    {
+      "start": 166.94,
+      "end": 170.28,
+      "en": "It's hitting so hard! Pink Cowboy thank you so much!",
+      "ko": "너무 잘 먹어! 핑크 카우보이 땡큐 쏘 머치!"
+    },
+    {
+      "start": 171.16,
+      "end": 176.02,
+      "en": "Thank you Pink Cowboy! Hoya's glove luck is unreal!",
+      "ko": "땡큐 핑크 카우보이! 야 호야님 글러브 진짜 잘 먹는다!"
+    },
+    {
+      "start": 187.66,
+      "end": 190.32,
+      "en": "Bluebird, seriously love you!",
+      "ko": "블루버드 진짜 사랑해!"
+    },
+    {
+      "start": 191.46,
+      "end": 196.45,
+      "en": "Meowkus thank you! Beautiful Meowkus, Josie thank you so much!",
+      "ko": "뮤커스 땡큐! 뷰티풀 뮤커스, 조시 땡큐 쏘 머치!"
+    },
+    {
+      "start": 198.53,
+      "end": 200.45,
+      "en": "Thank you so much!",
+      "ko": "땡큐 쏘 머치! 고마워요!"
+    },
+    {
+      "start": 201.54,
+      "end": 205.68,
+      "en": "Thank you so much! Thank you everyone!",
+      "ko": "정말 고마워요! 여러분 감사합니다!"
+    },
+    {
+      "start": 211.05,
+      "end": 214.35,
+      "en": "Thank you everybody, thank you! Let's—",
+      "ko": "감사합니다! 땡큐 에브리바디! 렛츠—"
+    },
+    {
+      "start": 216.7,
+      "end": 218.54,
+      "en": "Let's go AJ!",
+      "ko": "렛츠고 AJ!"
+    },
+    {
+      "start": 229.73,
+      "end": 234.38,
+      "en": "Thank you Hoya! Let's go! Bro this glove is hitting nonstop, what is going on?!",
+      "ko": "호야 땡큐! 가자 가자! 와 글러브 개 잘 먹어, 무슨 일이야?!"
+    },
+    {
+      "start": 236.88,
+      "end": 241.6,
+      "en": "It hits the glove again! Haha glove! Wow awesome Gucci Glove!",
+      "ko": "글러브 개 잘 먹어! 아하 글러브! 와우 어썸 구찌 글러브!"
+    },
+    {
+      "start": 241.6,
+      "end": 245.58,
+      "en": "AJ, yours hit the glove too! Awesome! Let's go, let's go!",
+      "ko": "AJ 것도 글러브 터졌어! 어썸! 렛츠고 렛츠고!"
+    },
+    {
+      "start": 246.77,
+      "end": 249.9,
+      "en": "Let's go AJ! Let's go! Let's go!",
+      "ko": "렛츠고 AJ! 렛츠고! 렛츠고!"
+    },
+    {
+      "start": 255.32,
+      "end": 256.42,
+      "en": "50 seconds!",
+      "ko": "50초!"
+    },
+    {
+      "start": 260.86,
+      "end": 265.76,
+      "en": "Top 1, 2, 3 highest scores get prizes on this leaderboard!",
+      "ko": "이거 최고 점수 1·2·3위한테 선물 있대! 랭킹!"
+    },
+    {
+      "start": 280.76,
+      "end": 283.43,
+      "en": "Timer... awesome!",
+      "ko": "50초 타이머... 오 땡!"
+    },
+    {
+      "start": 287.26,
+      "end": 291.38,
+      "en": "Redbird glove! Wait a sec, do we have enough gloves?",
+      "ko": "레드버드 글러브! 아 잠깐만, 우리 글러브가 충분한가?"
+    },
+    {
+      "start": 294.2,
+      "end": 297.4,
+      "en": "Yep, Alexia! Juju, thank you!",
+      "ko": "알렉시아, 주주, 고마워요!"
+    },
+    {
+      "start": 305.8,
+      "end": 307.8,
+      "en": "30 seconds!",
+      "ko": "30초 남았습니다!"
+    },
+    {
+      "start": 310.2,
+      "end": 313.4,
+      "en": "AJ, let's go! AJ, let's go!!",
+      "ko": "AJ 가자! AJ 가자!!"
+    },
+    {
+      "start": 321,
+      "end": 324.4,
+      "en": "Josie, thank you! Josie, let's go! 10 seconds!",
+      "ko": "조시 고마워요! 조시 가자! 10초 남았어요!"
+    },
+    {
+      "start": 324.61,
+      "end": 327.55,
+      "en": "10 seconds—no?",
+      "ko": "10초... 아닌가?"
+    },
+    {
+      "start": 327.96,
+      "end": 331,
+      "en": "Oh my screen is lagging, is my PC lagging?",
+      "ko": "아 내 화면이 느리구나, 내 컴퓨터가 느린데?"
+    }
+  ],
+  "match-02-ace.mp4": [
+    {
+      "start": 1.25,
+      "end": 3.4,
+      "en": "Guys let's go! Guys!",
+      "ko": "여러분 가자! 가자!"
+    },
+    {
+      "start": 7.96,
+      "end": 8.6,
+      "en": "Double tap!",
+      "ko": "더블 탭!"
+    },
+    {
+      "start": 13.05,
+      "end": 15.63,
+      "en": "I don't have any more shells, AJ~",
+      "ko": "어우 저 코인 다 떨어졌어요 AJ~"
+    },
+    {
+      "start": 22.43,
+      "end": 23.1,
+      "en": "Guys!",
+      "ko": "여러분!"
+    },
+    {
+      "start": 26.15,
+      "end": 31.05,
+      "en": "Double tap! Thank you!",
+      "ko": "더블 탭 해주세요! 감사합니다!"
+    },
+    {
+      "start": 32.9,
+      "end": 35.99,
+      "en": "Thank you! Guys—",
+      "ko": "감사합니다! 여러분—"
+    },
+    {
+      "start": 36.94,
+      "end": 41.89,
+      "en": "Let's wait until the bonus! Wait until the bonus!",
+      "ko": "보너스 때까지 기다려요! 보너스까지 대기!"
+    },
+    {
+      "start": 45.38,
+      "end": 47,
+      "en": "Let's wait until the bonus!",
+      "ko": "보너스 때까지 아껴요!"
+    },
+    {
+      "start": 47.89,
+      "end": 49,
+      "en": "Wait until the—",
+      "ko": "보너스 때까지—"
+    },
+    {
+      "start": 50.1,
+      "end": 50.85,
+      "en": "bonus!",
+      "ko": "보너스 대기!"
+    },
+    {
+      "start": 66.54,
+      "end": 68.36,
+      "en": "Wait for the bonus guys, wait for the bonus!",
+      "ko": "보너스 때까지 참아요 여러분, 보너스 대기!"
+    },
+    {
+      "start": 74.87,
+      "end": 75.6,
+      "en": "Why is that?",
+      "ko": "왜 그러냐고요?"
+    },
+    {
+      "start": 80.92,
+      "end": 82.76,
+      "en": "Guys, you never know, you never know!",
+      "ko": "여러분, 끝날 때까지 모르는 거잖아요!"
+    },
+    {
+      "start": 92.29,
+      "end": 93.49,
+      "en": "\"What if there's no bonus?\"",
+      "ko": "\"보너스가 안 나오면 어떡하냐\"고요?"
+    },
+    {
+      "start": 95.15,
+      "end": 101.29,
+      "en": "We don't worry until there's no bonus—no plan B, only plan A!",
+      "ko": "그런 건 보너스가 진짜 안 나올 때 고민하자고요. 플랜 B는 없고 오직 플랜 A뿐!"
+    },
+    {
+      "start": 102.69,
+      "end": 103.9,
+      "en": "Okay, bonus mission here!",
+      "ko": "오케이, 보너스 미션 떴다!"
+    },
+    {
+      "start": 104.79,
+      "end": 107.5,
+      "en": "Double? Aw too bad, it's double!",
+      "ko": "2배다! 아쉽다, 2배다!"
+    },
+    {
+      "start": 110.84,
+      "end": 112.15,
+      "en": "Shame it's not higher, but double! Okay!",
+      "ko": "아쉽지만 2배다, 오케이!"
+    },
+    {
+      "start": 115.13,
+      "end": 116.3,
+      "en": "Alright guys,",
+      "ko": "자 여러분,"
+    },
+    {
+      "start": 118.4,
+      "end": 121.05,
+      "en": "double! Three roses, guys!",
+      "ko": "2배 미션! 장미 3개요!"
+    },
+    {
+      "start": 123.9,
+      "end": 124.8,
+      "en": "Emmanuel, thank you!",
+      "ko": "이매뉴얼 땡큐!"
+    },
+    {
+      "start": 127.05,
+      "end": 129.05,
+      "en": "Thank you Emmanuel, Juju, Hailey!",
+      "ko": "이매뉴얼·주주·헤일리 땡큐!"
+    },
+    {
+      "start": 130.42,
+      "end": 132.7,
+      "en": "Thank you AJ! Thank you Hoya! Thank you everyone!",
+      "ko": "AJ 땡큐! 호야 땡큐! 여러분 감사합니다!"
+    },
+    {
+      "start": 133.58,
+      "end": 136.61,
+      "en": "Okay guys, wait, wait, wait! Let's wait!",
+      "ko": "오케이 여러분 잠깐 대기! 기다려요!"
+    },
+    {
+      "start": 139.87,
+      "end": 141.25,
+      "en": "Thank you guys!",
+      "ko": "여러분 감사합니다!"
+    },
+    {
+      "start": 142.5,
+      "end": 144.85,
+      "en": "Hit him with the hammer, Josie!",
+      "ko": "조시, 망치 때려요, 망치!!"
+    },
+    {
+      "start": 147.42,
+      "end": 149.06,
+      "en": "Thank you! Why? Thank you!",
+      "ko": "감사합니다! 왜요? 고마워요!"
+    },
+    {
+      "start": 150.23,
+      "end": 154.99,
+      "en": "AJ thank you so much! Guys it's double, it's double!",
+      "ko": "AJ 땡큐 쏘 머치! 여러분 2배 터졌어요, 2배!!"
+    },
+    {
+      "start": 155.2,
+      "end": 158.5,
+      "en": "Carlos thank you! Hailey thank you so much!",
+      "ko": "카를로스 땡큐! 헤일리 땡큐 쏘 머치!"
+    },
+    {
+      "start": 158.55,
+      "end": 161.42,
+      "en": "Carlos thank you so much!",
+      "ko": "카를로스 땡큐 쏘 머치!"
+    },
+    {
+      "start": 161.42,
+      "end": 165.4,
+      "en": "AJ thank you so much! Carlos thank you so much!",
+      "ko": "AJ 땡큐 쏘 머치! 카를로스 땡큐 쏘 머치!"
+    },
+    {
+      "start": 166.1,
+      "end": 169.1,
+      "en": "What is he saying? Juju thank you!",
+      "ko": "응? 뭐라는 거야? 주주 땡큐!"
+    },
+    {
+      "start": 169.95,
+      "end": 170.55,
+      "en": "He said—",
+      "ko": "방금 뭐랬어?"
+    },
+    {
+      "start": 173.64,
+      "end": 174.98,
+      "en": "Carlos thank you!",
+      "ko": "카를로스 땡큐!"
+    },
+    {
+      "start": 177.98,
+      "end": 181.3,
+      "en": "Please Wonton! Hold on... ah, right!",
+      "ko": "제발 완탄!! 잠깐만... 어 맞네!"
+    },
+    {
+      "start": 183.35,
+      "end": 183.95,
+      "en": "Let's go, let's go!",
+      "ko": "레츠고 레츠고!"
+    },
+    {
+      "start": 185.76,
+      "end": 186.4,
+      "en": "What is this song?",
+      "ko": "어 이 노래 뭐지?"
+    },
+    {
+      "start": 201.43,
+      "end": 203.77,
+      "en": "Let's go! Thank you everyone! Oh my God!",
+      "ko": "레츠고! 여러분 감사합니다! 세상에!"
+    },
+    {
+      "start": 208.38,
+      "end": 210.08,
+      "en": "I hit the glove!! Oh yeah!",
+      "ko": "글러브 적중했어!! 오 예아!"
+    },
+    {
+      "start": 211.58,
+      "end": 215.85,
+      "en": "Oh let's go! Oh let's go!",
+      "ko": "오 레츠고!! 레츠고!!"
+    },
+    {
+      "start": 217.57,
+      "end": 219.63,
+      "en": "Let's go! We can do it, we can do it!",
+      "ko": "레츠고! 할 수 있어, 할 수 있어!"
+    },
+    {
+      "start": 221.47,
+      "end": 226.37,
+      "en": "Juju thank you! AJ thank you! Josie thank you! Wonton thank you!",
+      "ko": "주주 땡큐! AJ 땡큐! 조시 땡큐! 완탄 땡큐!"
+    },
+    {
+      "start": 228.15,
+      "end": 229.17,
+      "en": "Oh my, so pretty!",
+      "ko": "어머, 너무 예쁘다!"
+    },
+    {
+      "start": 233.68,
+      "end": 234.4,
+      "en": "Hello Derek!",
+      "ko": "데릭 헬로!"
+    },
+    {
+      "start": 235.48,
+      "end": 239.46,
+      "en": "Let's go! We can do it—maybe we can do it!",
+      "ko": "레츠고! 할 수 있어, 아마도 할 수 있어!"
+    },
+    {
+      "start": 241.4,
+      "end": 245.45,
+      "en": "What, what's going on?!",
+      "ko": "어? 뭐야, 무슨 일이야?!"
+    },
+    {
+      "start": 246.65,
+      "end": 247.25,
+      "en": "What?!",
+      "ko": "뭐야?!"
+    },
+    {
+      "start": 255.1,
+      "end": 257.9,
+      "en": "Okay...",
+      "ko": "오케이..."
+    },
+    {
+      "start": 258.9,
+      "end": 262.1,
+      "en": "Guys...",
+      "ko": "여러분..."
+    },
+    {
+      "start": 267.65,
+      "end": 271.25,
+      "en": "Wait, wait, wait, wait!!",
+      "ko": "기다려, 잠깐만, 잠깐만!!"
+    },
+    {
+      "start": 273.07,
+      "end": 274.5,
+      "en": "AJ thank you!",
+      "ko": "AJ 땡큐!"
+    },
+    {
+      "start": 275.5,
+      "end": 276.7,
+      "en": "Emmanuel thank you!",
+      "ko": "이매뉴얼 땡큐!"
+    },
+    {
+      "start": 286,
+      "end": 289.95,
+      "en": "We can do it! We can do it! We can do it!",
+      "ko": "할 수 있어! 할 수 있어! 할 수 있어!"
+    },
+    {
+      "start": 290.93,
+      "end": 295.85,
+      "en": "Okay ten seconds left guys! You never know guys, please!!",
+      "ko": "오케이 10초 남았습니다! 끝까지 모르는 거예요 제발!!"
+    },
+    {
+      "start": 295.95,
+      "end": 299,
+      "en": "Josie, let's go!! Let's go, guys!!",
+      "ko": "조시 가자!! 다들 가자!!"
+    },
+    {
+      "start": 299.1,
+      "end": 302.1,
+      "en": "Okay guys, guys, please, please, please!!",
+      "ko": "제발, 여러분 제발 제발 제발!!"
+    },
+    {
+      "start": 302.2,
+      "end": 305.5,
+      "en": "Nice! No— nice! Nice one, nice one!",
+      "ko": "나이스! 아니— 나이스! 나이스 원, 나이스 원!"
+    },
+    {
+      "start": 305.6,
+      "end": 308.6,
+      "en": "Guys, let's go! Let's go!!",
+      "ko": "다들 가자! 가자!!"
+    },
+    {
+      "start": 309.9,
+      "end": 312.95,
+      "en": "Whoaaa, hyung is the best! Hyung is the best!!",
+      "ko": "오오오 형 최고! 형 최고!!"
+    },
+    {
+      "start": 313.05,
+      "end": 316.3,
+      "en": "Carlos thank you! Wonton thank you! Haley thank you! TP thank you!",
+      "ko": "카를로스 고마워! 완탄 고마워! 헤일리 고마워! TP 고마워!"
+    },
+    {
+      "start": 316.4,
+      "end": 318,
+      "en": "Did we— please, please, please, please, please!!",
+      "ko": "제발, 제발, 제발, 제발, 제발!!"
+    }
+  ],
+  "match-03-po.mp4": [
+    {
+      "start": 4.1,
+      "end": 6.9,
+      "en": "Let's do it! Yes let's do it!",
+      "ko": "자 갑시다! 네 가보시죠!"
+    },
+    {
+      "start": 7.8,
+      "end": 9.25,
+      "en": "Guys let's go!",
+      "ko": "여러분 레츠고!"
+    },
+    {
+      "start": 11.78,
+      "end": 12.9,
+      "en": "Double tap, double tap!",
+      "ko": "더블 탭, 더블 탭!"
+    },
+    {
+      "start": 19.65,
+      "end": 20.35,
+      "en": "Round 1!",
+      "ko": "1라운드!"
+    },
+    {
+      "start": 31.33,
+      "end": 36.21,
+      "en": "Ah right! I totally forgot! Wait what did you give me 10 of?",
+      "ko": "아 맞다! 까먹었다 까먹었어! 뭘 10개나 줬어요?"
+    },
+    {
+      "start": 37.99,
+      "end": 38.65,
+      "en": "I...",
+      "ko": "아..."
+    },
+    {
+      "start": 41,
+      "end": 42.3,
+      "en": "forgot my gloves...",
+      "ko": "글러브 쓰는 걸 깜빡했네..."
+    },
+    {
+      "start": 57.3,
+      "end": 64.5,
+      "en": "What is that? ... What is it? ... What?!",
+      "ko": "뭐야? ... 뭐야? ... 뭐야?!"
+    },
+    {
+      "start": 67.81,
+      "end": 70.76,
+      "en": "Thank you! Thank you!",
+      "ko": "감사합니다! 고마워요!"
+    },
+    {
+      "start": 75.22,
+      "end": 76.5,
+      "en": "Let's go! Let's go!",
+      "ko": "레츠고! 레츠고!"
+    },
+    {
+      "start": 85,
+      "end": 89.5,
+      "en": "Let's go, let's do this! Let's go, let's go!",
+      "ko": "가보자, 가보자고! 가자, 가자!"
+    },
+    {
+      "start": 104.26,
+      "end": 110.15,
+      "en": "I didn't know! Thank you so much!!",
+      "ko": "몰랐어요! 너무 감사합니다!!"
+    },
+    {
+      "start": 119,
+      "end": 120,
+      "en": "Double, double, double!",
+      "ko": "더블 더블 더블!"
+    },
+    {
+      "start": 121.18,
+      "end": 125.2,
+      "en": "I didn't know, I really didn't know!",
+      "ko": "몰랐어요, 진짜 몰랐어!"
+    },
+    {
+      "start": 125.8,
+      "end": 130.01,
+      "en": "Was it triple earlier? Right now it's doubled!",
+      "ko": "아까 3배였어? 지금은 2배구나!"
+    },
+    {
+      "start": 137.98,
+      "end": 138.8,
+      "en": "Thank you!",
+      "ko": "감사합니다!"
+    },
+    {
+      "start": 150.34,
+      "end": 153.08,
+      "en": "Thank you! It was tripled?! Wow awesome!",
+      "ko": "땡큐! 아까 3배였다고? 와 대박!"
+    },
+    {
+      "start": 156.08,
+      "end": 159.65,
+      "en": "Awesome! Jemaya thank you so much!",
+      "ko": "어썸! 제마이아 땡큐 쏘 머치!"
+    },
+    {
+      "start": 163.32,
+      "end": 165.35,
+      "en": "Pink Cowboy!! Awesome!!",
+      "ko": "핑크 카우보이!! 어썸!!"
+    },
+    {
+      "start": 167.21,
+      "end": 172.08,
+      "en": "Pink Cowboy!! Oh my goodness, spamming! Teletubbies—awesome!",
+      "ko": "핑크 카우보이!! 세상에, 연속 선물 폭격! 텔레토비!"
+    },
+    {
+      "start": 175.53,
+      "end": 179.03,
+      "en": "Oh wait, Hoya did you get your fragments? Forgot what I just said.",
+      "ko": "어 잠깐만, 호야님 혹시 조각 만드셨나요? 내가 뭐라 했지 깜빡했네."
+    },
+    {
+      "start": 181.21,
+      "end": 181.95,
+      "en": "Pink Cowboy!",
+      "ko": "핑크 카우보이!"
+    },
+    {
+      "start": 182.7,
+      "end": 184.25,
+      "en": "Pink Cowboy! Okay!",
+      "ko": "핑크 카우보이! 오케이!"
+    },
+    {
+      "start": 197.25,
+      "end": 199.3,
+      "en": "Carlos thank you! Thank you!",
+      "ko": "카를로스 땡큐! 감사해요!"
+    },
+    {
+      "start": 200.36,
+      "end": 205.1,
+      "en": "Carlos thank you! Pink Cowboy thank you so much!",
+      "ko": "카를로스 땡큐! 핑크 카우보이 정말 감사해요!"
+    },
+    {
+      "start": 206.04,
+      "end": 210.47,
+      "en": "We need to get Laa-Laa the yellow one! Let's hope we get Laa-Laa!",
+      "ko": "노란색 라라(텔레토비) 모아야 돼요! 라라 뜨게 해보자!"
+    },
+    {
+      "start": 214.81,
+      "end": 219.75,
+      "en": "Thank you AJ! Total Teletubbies invasion lol!",
+      "ko": "AJ 땡큐! 텔레토비 대침공이네 ㅋㅋ"
+    },
+    {
+      "start": 229.34,
+      "end": 233.96,
+      "en": "Oh AJ awesome! Gucci glove for AJ, awesome!!",
+      "ko": "오 AJ 어썸! AJ 구찌 글러브 대박!!"
+    },
+    {
+      "start": 240.61,
+      "end": 243.31,
+      "en": "Guys one minute left! One minute left!",
+      "ko": "여러분 1분 남았어요! 1분 남았습니다!"
+    },
+    {
+      "start": 244.91,
+      "end": 249.62,
+      "en": "We got Laa-Laa!! Thank you Pink Cowboy & AJ so much!",
+      "ko": "라라 떴다!! 핑크 카우보이·AJ 너무 고마워요!"
+    },
+    {
+      "start": 251.78,
+      "end": 256.26,
+      "en": "Thank you AJ! Okay guys, 40 seconds left!",
+      "ko": "AJ 고마워요! 여러분 40초 남았습니다!"
+    },
+    {
+      "start": 262.07,
+      "end": 263.05,
+      "en": "What should I play?",
+      "ko": "무슨 노래 틀까?"
+    },
+    {
+      "start": 268.45,
+      "end": 270.93,
+      "en": "I'm gonna play this because I want to listen to it!",
+      "ko": "아 이 노래 틀게요, 내가 듣고 싶어서!"
+    },
+    {
+      "start": 272.64,
+      "end": 275.9,
+      "en": "Okay Josie thank you! Thank you!",
+      "ko": "오케이 조시 땡큐! 감사해요!"
+    },
+    {
+      "start": 277.95,
+      "end": 278.8,
+      "en": "Thank you!",
+      "ko": "감사합니다!"
+    },
+    {
+      "start": 293.44,
+      "end": 295.02,
+      "en": "They're out of boosters! Okay okay okay!",
+      "ko": "상대팀 부스터 다 떨어졌나 봐, 오케이!"
+    },
+    {
+      "start": 296.54,
+      "end": 299.02,
+      "en": "We won!!",
+      "ko": "우리가 이겼어!!"
+    },
+    {
+      "start": 304.13,
+      "end": 305.45,
+      "en": "Guys second round!",
+      "ko": "여러분 2라운드 갑니다!"
+    },
+    {
+      "start": 307,
+      "end": 307.9,
+      "en": "Round 2, let's roll!",
+      "ko": "2라운드 시작!"
+    },
+    {
+      "start": 311.79,
+      "end": 312.4,
+      "en": "Guys let's go!",
+      "ko": "여러분 레츠고!"
+    },
+    {
+      "start": 315,
+      "end": 317.6,
+      "en": "Redbird okay, glove let's go!",
+      "ko": "레드버드 오케이, 글러브 갑니다!"
+    },
+    {
+      "start": 323.18,
+      "end": 324.4,
+      "en": "What does 'Andiamo' mean?",
+      "ko": "'안디아모(Andiamo)'가 무슨 뜻이지?"
+    },
+    {
+      "start": 328.66,
+      "end": 330.4,
+      "en": "Thank you, thank you!",
+      "ko": "감사합니다!"
+    },
+    {
+      "start": 332.1,
+      "end": 333.7,
+      "en": "Thank you, thank you!",
+      "ko": "고마워요!"
+    },
+    {
+      "start": 339.32,
+      "end": 343.29,
+      "en": "Josie thank you! JW thank you!",
+      "ko": "조시 땡큐! JW 땡큐!"
+    },
+    {
+      "start": 344.76,
+      "end": 347.46,
+      "en": "Forest, thank you so much!",
+      "ko": "포레스트 너무 고마워요!"
+    },
+    {
+      "start": 352.7,
+      "end": 354.55,
+      "en": "Thank you! Wait why...",
+      "ko": "땡큐! 어 근데..."
+    },
+    {
+      "start": 357.7,
+      "end": 359.2,
+      "en": "...is this floating so high?",
+      "ko": "이거 왜 이렇게 높이 떠있지?"
+    },
+    {
+      "start": 360.39,
+      "end": 361.6,
+      "en": "Josie thank you!",
+      "ko": "조시 땡큐!"
+    },
+    {
+      "start": 362.48,
+      "end": 363.75,
+      "en": "AJ thank you!",
+      "ko": "AJ 땡큐!"
+    },
+    {
+      "start": 369.38,
+      "end": 372.51,
+      "en": "It means 'let's go'! Wait what was the word again?",
+      "ko": "'가자'라는 뜻이래! 잠깐 아까 단어가 뭐였지?"
+    },
+    {
+      "start": 375.48,
+      "end": 377.14,
+      "en": "Andiamo? Is it Spanish?",
+      "ko": "안디아모? 스페인어인가?"
+    },
+    {
+      "start": 389.9,
+      "end": 390.55,
+      "en": "Oh, Italian!",
+      "ko": "아 이탈리아어구나!"
+    },
+    {
+      "start": 397.82,
+      "end": 399.7,
+      "en": "Meowkus, nothing is too much Meowkus!",
+      "ko": "뮤커스, 과한 건 없어 뮤커스!"
+    },
+    {
+      "start": 401.1,
+      "end": 402.8,
+      "en": "Nothing is too much Meowkus!",
+      "ko": "아낌없이 쏴줘~"
+    },
+    {
+      "start": 425.75,
+      "end": 428.99,
+      "en": "Never know—they might try to snipe, I'm not sure.",
+      "ko": "끝까지 모르죠, 저쪽도 스나이프 노릴 수 있어요."
+    },
+    {
+      "start": 429.34,
+      "end": 432.74,
+      "en": "Gotta wait until the last 30 seconds or the bonus mission.",
+      "ko": "마지막 30초나 보너스 미션 때까지 기다려야 돼요."
+    },
+    {
+      "start": 440.91,
+      "end": 441.5,
+      "en": "Never know!",
+      "ko": "모르는 거니까!"
+    },
+    {
+      "start": 456.14,
+      "end": 458.34,
+      "en": "Josie they're expired—I need to eat these fast!",
+      "ko": "조시 이거 유통기한 지났어, 빨리 먹어야 돼!"
+    },
+    {
+      "start": 465.62,
+      "end": 468.02,
+      "en": "Ah I can't eat more. Forest, thank you so much!",
+      "ko": "아 배불러서 못 먹겠네. 포레스트 너무 고마워!"
+    },
+    {
+      "start": 475.49,
+      "end": 476.55,
+      "en": "Jemaya, thank you for the rose!",
+      "ko": "제마이아 장미 고마워요!"
+    },
+    {
+      "start": 479.49,
+      "end": 484.2,
+      "en": "Jemaya, when their glove is on...",
+      "ko": "근데 제마이아, 상대 글러브 켜졌을 땐..."
+    },
+    {
+      "start": 484.22,
+      "end": 488.8,
+      "en": "...save roses so they don't get quintupled!",
+      "ko": "5배 터질 수 있으니 장미 아끼는 게 좋아요!"
+    },
+    {
+      "start": 491,
+      "end": 494.7,
+      "en": "Whoa Shagalmangto as always!! Shagalmangto clutch!",
+      "ko": "와 샤갈망토 역시!! 역시 샤갈망토!"
+    },
+    {
+      "start": 496,
+      "end": 498.2,
+      "en": "Hoya up! Oh Fred thank you! Meowkus—",
+      "ko": "호야 업! 프레드 땡큐! 뮤커스..."
+    },
+    {
+      "start": 502.06,
+      "end": 505.45,
+      "en": "Meowkus told you!! Meowkus delivered!!",
+      "ko": "뮤커스 말했지!! 뮤커스 믿으라고 했잖아!!"
+    },
+    {
+      "start": 506.5,
+      "end": 507.7,
+      "en": "Meowkus told you, okay!",
+      "ko": "뮤커스 오케이!"
+    },
+    {
+      "start": 512.53,
+      "end": 513.8,
+      "en": "Thank you! Yes!",
+      "ko": "감사합니다! 예스!"
+    },
+    {
+      "start": 549.39,
+      "end": 552.4,
+      "en": "Ah Bluebird up, Cass up! Cass thank you!",
+      "ko": "아 블루버드 업, 카스 업! 카스 땡큐!"
+    },
+    {
+      "start": 552.7,
+      "end": 554.95,
+      "en": "Whoa Meowkus that was awesome, thank you!",
+      "ko": "와 뮤커스 미쳤다 고마워!"
+    },
+    {
+      "start": 555.96,
+      "end": 557.95,
+      "en": "Bluebird thank you!",
+      "ko": "블루버드 너무 고마워!"
+    },
+    {
+      "start": 564.7,
+      "end": 568.3,
+      "en": "AC thank you! Bluebird thank you!",
+      "ko": "AC 땡큐! 블루버드 땡큐!"
+    },
+    {
+      "start": 570.2,
+      "end": 571.1,
+      "en": "AC is awesome!!",
+      "ko": "AC 최고!!"
+    },
+    {
+      "start": 577.3,
+      "end": 579.15,
+      "en": "Guys does anybody see how...",
+      "ko": "여러분 혹시 그거 봤어요?"
+    },
+    {
+      "start": 589.6,
+      "end": 594.65,
+      "en": "...AC is spamming that gift?!",
+      "ko": "AC가 저 선물 도배하는 속도 좀 보세요!!"
+    },
+    {
+      "start": 595.72,
+      "end": 596.9,
+      "en": "Yeah Josie, I know lol!",
+      "ko": "응 조시, 나도 알아 ㅋㅋ"
+    },
+    {
+      "start": 602.99,
+      "end": 606.2,
+      "en": "Josie, that was so cute! That was so cute, Josie!",
+      "ko": "조시 너무 귀여웠어! 진짜 귀여웠어 조시!"
+    },
+    {
+      "start": 608.03,
+      "end": 609.5,
+      "en": "Thank you AJ! Thank you Josie!",
+      "ko": "AJ 땡큐! 조시 땡큐!"
+    },
+    {
+      "start": 612.5,
+      "end": 615.9,
+      "en": "Meowkus, Hoya, Bluebird thank you!",
+      "ko": "뮤커스·호야·블루버드 땡큐!"
+    },
+    {
+      "start": 617,
+      "end": 620.2,
+      "en": "Everybody, AC, Cass, AJ thank you so much!",
+      "ko": "AC·카스·AJ 모두 진짜 감사합니다!"
+    },
+    {
+      "start": 621.62,
+      "end": 625.41,
+      "en": "Jemaya, Forest, JW—thank you so much!",
+      "ko": "제마이아·포레스트·JW 너무 감사해요!"
+    },
+    {
+      "start": 627.44,
+      "end": 632.7,
+      "en": "Okay Josie, let's just enjoy the last round guys!",
+      "ko": "오케이 조시, 마지막 라운드는 편하게 즐기자 여러분!"
+    },
+    {
+      "start": 635.55,
+      "end": 637.65,
+      "en": "AJ thank you for dropping gloves!",
+      "ko": "AJ 글러브 고마워!"
+    },
+    {
+      "start": 640,
+      "end": 642.4,
+      "en": "Drop any gloves left if you guys want!",
+      "ko": "여러분 글러브 남은 거 있으면 다 쓰셔도 돼요!"
+    },
+    {
+      "start": 648.15,
+      "end": 653.7,
+      "en": "Dancing P.O is so cute, oh my goodness!",
+      "ko": "P.O 춤추는 거 너무 귀엽지 않아요?! 세상에 너무 귀엽다."
+    },
+    {
+      "start": 654.5,
+      "end": 655.45,
+      "en": "Thank you AJ!",
+      "ko": "AJ 땡큐!"
+    },
+    {
+      "start": 659.28,
+      "end": 663.7,
+      "en": "We still have another big match on Friday...",
+      "ko": "금요일에도 빅매치 또 있으니까..."
+    },
+    {
+      "start": 663.8,
+      "end": 666.6,
+      "en": "...so let's save up until then!",
+      "ko": "아낄 건 그때까지 아껴두시고!"
+    },
+    {
+      "start": 669.07,
+      "end": 673.62,
+      "en": "If you want to spam gifts or mists right now, go for it!",
+      "ko": "선물이나 미스트 막 쏘고 싶으신 분들은 지금 쏘셔도 됩니다!"
+    },
+    {
+      "start": 679.42,
+      "end": 681.86,
+      "en": "I knew it, my phone's lagging. What? Wonton, really?",
+      "ko": "그럴 줄 알았어 내 폰 렉 걸리네. 뭐? 완탄 진짜?"
+    },
+    {
+      "start": 686.89,
+      "end": 688.25,
+      "en": "This is the last round, right?",
+      "ko": "이번이 마지막 라운드 맞죠?"
+    },
+    {
+      "start": 693.4,
+      "end": 694.75,
+      "en": "Whoa, their team hit 14,000!",
+      "ko": "와 상대팀 14,000점!"
+    },
+    {
+      "start": 707.47,
+      "end": 709.73,
+      "en": "Guys got more gloves? Drop them if you do!",
+      "ko": "여러분 글러브 더 있나요? 있으면 지금 올려주세요!"
+    },
+    {
+      "start": 734.52,
+      "end": 736,
+      "en": "Guys, it's double bonus points!",
+      "ko": "여러분 2배 보너스 타임이에요!"
+    },
+    {
+      "start": 743.27,
+      "end": 745.91,
+      "en": "If anyone still has gloves, could you drop them all now?",
+      "ko": "글러브 있으신 분들 혹시 그냥 다 써주실 수 있나요?"
+    },
+    {
+      "start": 747.84,
+      "end": 748.85,
+      "en": "Thank you Josie!",
+      "ko": "조시 땡큐!"
+    },
+    {
+      "start": 750.55,
+      "end": 754.75,
+      "en": "It's called Deepsea right? AJ awesome glove!",
+      "ko": "'딥씨(Deepsea)' 맞죠? AJ 글러브 대박!"
+    },
+    {
+      "start": 760.55,
+      "end": 764,
+      "en": "Whoa Redbird!! Redbird up!",
+      "ko": "와 레드버드!! 레드버드 업!"
+    },
+    {
+      "start": 764.05,
+      "end": 766.95,
+      "en": "Redbird up!!",
+      "ko": "레드버드 업!!"
+    },
+    {
+      "start": 769.5,
+      "end": 774.25,
+      "en": "Redbird dancing for me, isn't that cute?!",
+      "ko": "레드버드 나 위해 춤추는 거 진짜 귀엽죠?!"
+    },
+    {
+      "start": 776.5,
+      "end": 777.8,
+      "en": "Oh my god thank you so much!!",
+      "ko": "세상에 너무 고마워요!!"
+    },
+    {
+      "start": 782.92,
+      "end": 784.95,
+      "en": "How many points? About 4,000?",
+      "ko": "몇 점이지? 4,000점 정도?"
+    },
+    {
+      "start": 794.98,
+      "end": 798.84,
+      "en": "Is the streak gonna break? Carlos thank you for Super Fan!",
+      "ko": "연승 깨지려나? 카를로스 슈퍼팬 고마워요!"
+    },
+    {
+      "start": 805.41,
+      "end": 808.3,
+      "en": "Wait Forest has a Time Maker—",
+      "ko": "잠깐 포레스트한테 타임메이커 있는데..."
+    },
+    {
+      "start": 809,
+      "end": 810.4,
+      "en": "...want to use it at the last second?",
+      "ko": "마지막 1초에 쓸까요?"
+    },
+    {
+      "start": 819.07,
+      "end": 819.6,
+      "en": "Sure!",
+      "ko": "좋아, 해보자!"
+    },
+    {
+      "start": 824.1,
+      "end": 830.28,
+      "en": "Let's only use it once—spamming it kind of bugs out.",
+      "ko": "한 번만 쓰자! 계속 쓰면 버그처럼 꼬일 수 있어서."
+    },
+    {
+      "start": 837.82,
+      "end": 840.7,
+      "en": "Thank you so much! Thank you for the popular vote!",
+      "ko": "너무 감사합니다! 인기 투표도 고마워요!"
+    },
+    {
+      "start": 849.62,
+      "end": 852.6,
+      "en": "Humming \"Gonna be, gonna be golden\"...",
+      "ko": "\"Gonna be, gonna be golden\" 흥얼거리다가..."
+    },
+    {
+      "start": 853.55,
+      "end": 856,
+      "en": "I really need to cut my hair, right?",
+      "ko": "나 머리 진짜 잘라야겠지?"
+    },
+    {
+      "start": 861.5,
+      "end": 862.35,
+      "en": "They sent a mist!",
+      "ko": "상대팀 미스트 썼다!"
+    },
+    {
+      "start": 863.46,
+      "end": 866.8,
+      "en": "Lexia let me use mine and save yours for Friday!",
+      "ko": "렉시아 내 거 지금 쓸게, 네 건 금요일에 쓰자!"
+    },
+    {
+      "start": 867.9,
+      "end": 871.9,
+      "en": "Anyone who wants can drop too! 30—",
+      "ko": "쓰고 싶은 분 쓰셔도 돼요~ 30—"
+    },
+    {
+      "start": 884.04,
+      "end": 886.6,
+      "en": "30 seconds left! Number two booster!",
+      "ko": "30초 남았습니다! 2번 부스터!"
+    },
+    {
+      "start": 889.6,
+      "end": 891.45,
+      "en": "Number two booster is Bluebird!",
+      "ko": "2번 부스터 블루버드!"
+    },
+    {
+      "start": 893.75,
+      "end": 896,
+      "en": "This glove could win it!!",
+      "ko": "글러브 터지면 이긴다!!"
+    },
+    {
+      "start": 899.4,
+      "end": 900.05,
+      "en": "190K?!",
+      "ko": "190K?!"
+    },
+    {
+      "start": 900.8,
+      "end": 902.1,
+      "en": "Whoa, that's 20,000 points!",
+      "ko": "와 20,000점 추가!"
+    },
+    {
+      "start": 922.9,
+      "end": 925.7,
+      "en": "I haven't eaten.",
+      "ko": "안 먹었어."
+    }
   ]
 };

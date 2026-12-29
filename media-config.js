@@ -108,7 +108,10 @@ window.VIDEO_RELEASE_MAP = {
   "special-500th-day.mp4": "v093-special-500th-day.mp4",
   "special-livefest-unboxing.mp4": "v094-special-livefest-unboxing.mp4",
   "The One That Got Away Extended Version - Katy Perry - Jaime Eduardo (480p, h264).mp4": "v095-The-One-That-Got-Away-Extended-Version-Katy-Perr.mp4",
-  "wwtbam-intro-clean.mp4": "v096-wwtbam-intro-clean.mp4"
+  "wwtbam-intro-clean.mp4": "v096-wwtbam-intro-clean.mp4",
+  "match-clips/match-01-teletubbies.mp4": "v097-match-01-teletubbies.mp4",
+  "match-clips/match-02-ace.mp4": "v098-match-02-ace.mp4",
+  "match-clips/match-03-po.mp4": "v099-match-03-po.mp4"
 };
 
 window.resolveMediaUrl = function resolveMediaUrl(rawPath) {
