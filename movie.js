@@ -1298,7 +1298,8 @@
     { src: "fam-rider-butterfly.png", cls: "is-rider-butterfly" },
     { src: "fam-rider-sparkle.png", cls: "is-rider-sparkle" },
     { src: "fam-rider-sloth.png", cls: "is-rider-sloth" },
-    { src: "fam-rider-redpanda.png", cls: "is-rider-redpanda" }
+    { src: "fam-rider-redpanda.png", cls: "is-rider-redpanda" },
+    { src: "fam-rider-hoya.png", cls: "is-rider-hoya" }
   ];
   PART1_RIDERS.forEach((r) => {
     const im = new Image();
@@ -2622,13 +2623,32 @@
       signOff: "언제나 너를 아끼는 구독자이자 친한 형이 — 호야 🐺",
       stamp: "AIR MAIL · 7 YEARS",
       seal: "🐺",
-      avatar: "hoya-avatar.png",
+      avatar: "fam-rider-hoya.png",
       accent: "#cbd5e1",
       accent2: "#38bdf8",
       glowA: "rgba(203, 213, 225, 0.26)",
       glowB: "rgba(56, 189, 248, 0.22)",
       primaryLang: "ko",
       dur: 64.88,
+      isLetter: true
+    },
+    {
+      file: "wonton-letter.mp3",
+      date: "Dec 29, 2026",
+      title: "Letter from Wonton (완탄)",
+      from: "Wonton · Your #1 Villain & 2026 Recap Director",
+      sender: "Wonton (완탄)",
+      senderTag: "2026 Recap Director · 102× #1 Tapper",
+      signOff: "Always cheering for you — Wonton (완탄) 🌙🦩",
+      stamp: "DIRECTOR'S LETTER · 2026",
+      seal: "🌙",
+      avatar: "fam-rider-moon.png?v=2",
+      accent: "#fde047",
+      accent2: "#c084fc",
+      glowA: "rgba(250, 204, 21, 0.28)",
+      glowB: "rgba(192, 132, 252, 0.24)",
+      primaryLang: "en",
+      dur: 293.82,
       isLetter: true
     }
   ];

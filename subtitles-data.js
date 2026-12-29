@@ -12966,5 +12966,247 @@ window.VIDEO_SUBTITLES = {
       "en": "From a subscriber and close hyung who always cares about you.",
       "ko": "언제나 너를 아끼는 구독자이자 친한 형이."
     }
+  ],
+  "wonton-letter.mp3": [
+    {
+      "start": 0.35,
+      "end": 4.95,
+      "en": "Hey YoungJay, happy end of 2026!",
+      "ko": "영제이야 안녕, 행복한 2026년의 마지막이야!"
+    },
+    {
+      "start": 5.10,
+      "end": 11.80,
+      "en": "I know I'm usually in your chat acting like your #1 villain—stealing your winning streaks, sniping your matches,",
+      "ko": "평소엔 채팅창에서 1호 빌런인 척 연승 뺏고 매치 스나이프하고,"
+    },
+    {
+      "start": 11.95,
+      "end": 16.30,
+      "en": "and joking that I only tap because I got bored of chatting.",
+      "ko": "심심해서 좋아요만 누른다고 장난쳤지만…"
+    },
+    {
+      "start": 16.50,
+      "end": 22.10,
+      "en": "But for once, I'm putting the villain act aside to be completely honest with you.",
+      "ko": "오늘만큼은 빌런 모드는 내려놓고 진심을 솔직하게 전하고 싶어."
+    },
+    {
+      "start": 22.60,
+      "end": 28.30,
+      "en": "To tell you the truth… my heart felt heavy a lot this year.",
+      "ko": "사실 솔직히 말하면… 올 한 해 마음이 무거운 날들이 꽤 많았어."
+    },
+    {
+      "start": 28.50,
+      "end": 31.10,
+      "en": "It wasn't always easy for me.",
+      "ko": "나한테 항상 쉽기만 했던 한 해는 아니었거든."
+    },
+    {
+      "start": 31.30,
+      "end": 37.60,
+      "en": "As a college student juggling classes, deadlines, and a student budget,",
+      "ko": "아직 대학생이라 수업이랑 과제, 학생 형편 사이에서 버티다 보니까,"
+    },
+    {
+      "start": 37.80,
+      "end": 43.60,
+      "en": "there were so many times I felt like I didn't contribute much compared to everyone else,",
+      "ko": "다른 사람들만큼 내가 기여하지 못하는 것 같다고 느낀 적이 정말 많았어."
+    },
+    {
+      "start": 43.80,
+      "end": 50.10,
+      "en": "especially during big battles when I wished I could do so much more to help you win.",
+      "ko": "특히 큰 매치 때마다 네가 이길 수 있게 더 크게 도와주고 싶은데 그러지 못할 때면."
+    },
+    {
+      "start": 50.40,
+      "end": 55.30,
+      "en": "And even when you and everyone else told me that it's okay—",
+      "ko": "너랑 팀원들이 매번 괜찮다고,"
+    },
+    {
+      "start": 55.50,
+      "end": 60.20,
+      "en": "that I didn't have to worry and just being there was enough—",
+      "ko": "걱정하지 않아도 되고 그냥 여기 있어 주는 것만으로 충분하다고 말해 줬지만…"
+    },
+    {
+      "start": 60.50,
+      "end": 65.20,
+      "en": "it was still really hard for me to let that feeling go.",
+      "ko": "마음 한구석의 그 기분을 쉽게 떨쳐내기가 정말 어렵더라."
+    },
+    {
+      "start": 65.60,
+      "end": 71.80,
+      "en": "Watching from the side, I sometimes felt small and kept wondering if I was truly making a difference,",
+      "ko": "옆에서 지켜보면서 괜히 작아지기도 하고, 내가 정말 도움이 되고 있는 걸까,"
+    },
+    {
+      "start": 72.00,
+      "end": 77.40,
+      "en": "or if what I could give even mattered.",
+      "ko": "내가 해줄 수 있는 게 과연 의미가 있을까 계속 고민했어."
+    },
+    {
+      "start": 77.70,
+      "end": 80.60,
+      "en": "That weight quietly wore me down,",
+      "ko": "그런 무거움이 조용히 나를 지치게 했고,"
+    },
+    {
+      "start": 80.80,
+      "end": 87.60,
+      "en": "and honestly, there were moments when I felt really sad, overwhelmed,",
+      "ko": "솔직히 정말 속상하고 버거워서,"
+    },
+    {
+      "start": 87.80,
+      "end": 92.60,
+      "en": "and even thought about stepping away and leaving the team.",
+      "ko": "조용히 한발 물러나 팀을 떠나고 싶다는 생각까지 했던 순간들도 있었어."
+    },
+    {
+      "start": 93.10,
+      "end": 101.60,
+      "en": "But going back through every single photo, clip, match, laugh, and late-night LIVE",
+      "ko": "그런데 올해의 사진이랑 영상, 매치, 웃음, 그리고 밤늦은 라이브들을 하나하나 다시 보면서"
+    },
+    {
+      "start": 101.80,
+      "end": 109.60,
+      "en": "while putting this 2026 recap together reminds me of all the reasons I stayed.",
+      "ko": "이번 2026 리캡을 만들다 보니까 내가 왜 여기 남았는지 그 이유들이 전부 떠오르더라."
+    },
+    {
+      "start": 109.90,
+      "end": 119.30,
+      "en": "From the beginning to your 100 days, 200 days, your 1st Anniversary, 500 days, LIVE Fest,",
+      "ko": "처음부터 100일, 200일, 1주년, 500일, 라이브 페스트,"
+    },
+    {
+      "start": 119.50,
+      "end": 129.40,
+      "en": "all the chaotic game nights, the funny dances, the silly jokes in chat, and all the quiet, random moments in between—",
+      "ko": "정신없던 게임 나이트, 웃긴 댄스들, 채팅창의 소소한 장난들, 그리고 평범하고 조용한 순간들까지…"
+    },
+    {
+      "start": 129.70,
+      "end": 135.10,
+      "en": "I found myself smiling at the screen over and over again.",
+      "ko": "나도 모르게 화면을 보면서 계속 웃고 있더라."
+    },
+    {
+      "start": 135.40,
+      "end": 145.60,
+      "en": "You turned a TikTok LIVE into a place where we didn't just watch a streamer—we genuinely felt welcome and seen.",
+      "ko": "넌 틱톡 라이브를 단순히 방송만 보는 곳이 아니라, 우리가 진심으로 환영받고 소중하게 여겨지는 공간으로 만들어 줬어."
+    },
+    {
+      "start": 146.00,
+      "end": 155.80,
+      "en": "Going through all of it made me realize that even when I couldn't always give big gifts as a student,",
+      "ko": "그 시간들을 되짚어 보며 깨달았어—학생이라 큰 선물을 늘 해주진 못하더라도,"
+    },
+    {
+      "start": 156.10,
+      "end": 162.80,
+      "en": "I still had my own way of loving and supporting you—by keeping our memories alive,",
+      "ko": "우리의 추억을 지키고,"
+    },
+    {
+      "start": 163.00,
+      "end": 172.10,
+      "en": "showing up night after night, and leaving something meaningful behind for you to look back on whenever you need a smile.",
+      "ko": "매일 밤 자리를 지키고, 네가 웃고 싶을 때 언제든 다시 꺼내 볼 수 있는 의미 있는 선물을 남기는 게 나만의 응원 방식이라는 걸."
+    },
+    {
+      "start": 172.40,
+      "end": 176.60,
+      "en": "This recap is my whole heart poured out for you.",
+      "ko": "이 리캡이 내가 너한테 온 마음을 담아 전하고 싶었던 진심이야."
+    },
+    {
+      "start": 177.00,
+      "end": 188.60,
+      "en": "Thank you for always giving your best energy, even on the days you were exhausted, stressed, or carrying things that we couldn't see.",
+      "ko": "너도 분명 많이 지치고 스트레스받고 우리가 모르는 고민을 안고 있던 날에도 늘 최고의 에너지를 전해 줘서 고마워."
+    },
+    {
+      "start": 188.90,
+      "end": 198.60,
+      "en": "On stressful college days when school felt like too much, your LIVEs were genuinely one of the biggest parts of my day.",
+      "ko": "학교생활이 너무 버겁고 스트레스받던 날에도, 네 라이브는 진심으로 내 하루에서 가장 큰 힘이 되는 순간이었어."
+    },
+    {
+      "start": 198.90,
+      "end": 210.40,
+      "en": "Thank you for laughing with us, putting up with our chaos, and creating a space warm enough to bring the whole Flamingo Family together from all around the world.",
+      "ko": "우리와 같이 웃어 주고, 정신없는 장난도 받아 주고, 전 세계의 플라밍고 패밀리를 하나로 모을 만큼 따뜻한 공간을 만들어 줘서 고마워."
+    },
+    {
+      "start": 210.70,
+      "end": 216.20,
+      "en": "Not everyone can build a community that actually feels like family,",
+      "ko": "아무나 진짜 가족 같은 커뮤니티를 만들 수 있는 게 아닌데,"
+    },
+    {
+      "start": 216.50,
+      "end": 224.20,
+      "en": "and that's all because of who you are—not just as a creator, but as a person.",
+      "ko": "그건 크리에이터여서가 아니라 사람 주영제이가 그만큼 따뜻하기 때문이야."
+    },
+    {
+      "start": 224.60,
+      "end": 240.00,
+      "en": "Building this project between classes, late-night study sessions, endless fixing, and staring at screens until sunrise from December 1st until now wasn't easy.",
+      "ko": "12월 1일부터 지금까지 수업이랑 밤샘 공부, 끝없는 수정, 해 뜰 때까지 화면을 붙잡고 이걸 만드는 게 쉽진 않았어."
+    },
+    {
+      "start": 240.30,
+      "end": 250.50,
+      "en": "Yet reliving all 365 days of memories with you and Flam Fam made every single hour completely worth it.",
+      "ko": "하지만 너랑 플램팸의 365일 추억을 다시 꺼내 본 모든 시간이 하나도 아깝지 않을 만큼 완전히 값졌어."
+    },
+    {
+      "start": 250.90,
+      "end": 260.40,
+      "en": "I hope 2027 brings you good health, big wins, endless laughs, and everything you've been dreaming of.",
+      "ko": "2027년에는 건강과 큰 승리, 끝없는 웃음, 그리고 네가 꿈꾸던 모든 게 찾아오길 바라."
+    },
+    {
+      "start": 260.70,
+      "end": 270.40,
+      "en": "Don't get too comfortable though—even on the tough days, your #1 menace will still be right here in your LIVE next year,",
+      "ko": "아, 그렇다고 방심하진 마—힘든 날이 와도 내년에도 네 1호 빌런은 여기 라이브에 딱 버티고 있을 거니까,"
+    },
+    {
+      "start": 270.60,
+      "end": 277.60,
+      "en": "ready to tap more and steal more win streaks whenever you least expect it! 😉🌙",
+      "ko": "방심한 틈에 좋아요 더 누르고 연승 또 뺏어갈 준비하고 있을게! 😉🌙"
+    },
+    {
+      "start": 278.50,
+      "end": 285.60,
+      "en": "Thank you for an unforgettable 2026, YoungJay ajjushi!",
+      "ko": "잊지 못할 2026년을 선물해 줘서 고마워, 영제이 아저씨!"
+    },
+    {
+      "start": 285.80,
+      "end": 289.80,
+      "en": "Let's walk into 2027 together!",
+      "ko": "2027년도 우리 같이 걸어가자!"
+    },
+    {
+      "start": 290.00,
+      "end": 293.30,
+      "en": "Always cheering for you, Wonton 🌙🦩",
+      "ko": "언제나 응원할게, 완탄 🌙🦩"
+    }
   ]
 };

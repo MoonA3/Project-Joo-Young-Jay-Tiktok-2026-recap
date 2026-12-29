@@ -16,13 +16,13 @@
   const bTime = (b) => +(T0 + b * BEAT_SEC).toFixed(3);
   const RHYTHM_END_T = bTime(160);     // Beat 160 ("generation") — exact end of Play-Along Rhythm Deck
   const PARADE_START_T = 103.55;       // Exact 3.00s after final lyric ("generation ♪" @ 100.55s) ends!
-  const PARADE_FORMED_T = 104.25;      // All 14 riders lined up cleanly in 14 horizontal lanes on left
+  const PARADE_FORMED_T = 104.25;      // All 15 riders lined up cleanly in 15 horizontal lanes on left
   const PARADE_LAUNCH_T = 104.30;      // One-by-one fly forward + unveil personal message begins!
-  const PARADE_LAUNCH_STEP = 0.24;     // Stagger between each character flying forward (14 riders -> done @ 107.78s)
+  const PARADE_LAUNCH_STEP = 0.22;     // Stagger between each character flying forward (15 riders -> done @ 107.74s)
   const PARADE_FLY_MSG_DUR = 0.36;     // Smooth forward glide duration to end of message
   const PARADE_CAFE_START_T = 108.70;  // One-by-one slow glide from message end into Flamingo Café!
-  const PARADE_CAFE_STEP = 0.22;       // Stagger between each character flying to the Café (14 riders)
-  const PARADE_CAFE_FLY_DUR = 1.65;    // Dreamy curved flight straight into Café doorway (all inside by 113.21s on final hit!)
+  const PARADE_CAFE_STEP = 0.205;      // Stagger between each character flying to the Café (15 riders)
+  const PARADE_CAFE_FLY_DUR = 1.65;    // Dreamy curved flight straight into Café doorway (all inside by 113.22s on final hit!)
   const CAFE_DOOR_T = +(PARADE_CAFE_START_T + PARADE_CAFE_FLY_DUR).toFixed(3); // 110.35s (YoungJay arrives!)
   const EPILOGUE_START_T = 114.60;     // Cut to black right as final boom decays into 114.6s-116.85s musical silence!
   const EPILOGUE_REVEAL_T = 116.85;    // Rainbow epilogue card pops in dead-on with the 1:57.0 (117.0s) fanfare!
@@ -36,7 +36,7 @@
     { fill: "#facc15", hi: "#fef08a", popT: 12.95 }
   ];
 
-  // All 14 Team Flamingo Pixel Riders — exact custom order (#1 YoungJay -> #3 Josie -> #4 Carlos -> #5 Norihobbit -> #6 Emmanuel -> #14 Moon Sun)!
+  // All 15 Team Flamingo Pixel Riders — exact custom order (#1 YoungJay -> #14 Moon Sun -> #15 Hoya)!
   const SQUAD_DEFS = [
     { src: "ikuk-flamingo-rider.png?v=4", joinT: T0,         lagSec: 0.00, name: "YoungJay",   fx: "flamingo",  accent: "#f472b6", accent2: "#67e8f9", glow: "rgba(255, 114, 182, 0.72)", scale: 1.04, msg: "Thank you Team Flamingo — let's make 2027 unforgettable! 🦩" },
     { src: "fam-rider-bluebird.png",     joinT: bTime(16),  lagSec: 0.33, name: "Bluebird",   fx: "bluebird",  accent: "#38bdf8", accent2: "#bae6fd", glow: "rgba(56, 189, 248, 0.72)",  scale: 0.96, msg: "영제이 Love You! 2027년도 플라밍고 패밀리 포에버! 💙" },
@@ -51,7 +51,8 @@
     { src: "fam-rider-butterfly.png",    joinT: bTime(114), lagSec: 3.30, name: "Forest",     fx: "butterfly", accent: "#e879f9", accent2: "#a855f7", glow: "rgba(217, 70, 239, 0.74)",  scale: 0.93, msg: "Overwhelmed with joy spending 2026 with Team Flamingo! 🌲🦋" },
     { src: "fam-rider-sparkle.png",      joinT: bTime(124), lagSec: 3.63, name: "TP",         fx: "sparkle",   accent: "#facc15", accent2: "#fb7185", glow: "rgba(250, 204, 21, 0.82)",  scale: 0.97, msg: "Thank you for creating a safe space & endless laughs! ✨🐶" },
     { src: "fam-rider-sloth.png",        joinT: bTime(132), lagSec: 3.96, name: "Lexia",      fx: "sloth",     accent: "#fb7185", accent2: "#7dd3fc", glow: "rgba(251, 113, 133, 0.80)", scale: 0.97, msg: "365 days in Flam Fam — cheering to Lv. 50! Love you! 🦥❄️" },
-    { src: "fam-rider-redpanda.png",     joinT: bTime(138), lagSec: 4.29, name: "Moon Sun",   fx: "redpanda",  accent: "#f97316", accent2: "#fef08a", glow: "rgba(249, 115, 22, 0.82)",  scale: 0.98, msg: "사랑스러운 막내 — Coming back even cooler in 2027! 빠잉! 🐼🎄" }
+    { src: "fam-rider-redpanda.png",     joinT: bTime(138), lagSec: 4.29, name: "Moon Sun",   fx: "redpanda",  accent: "#f97316", accent2: "#fef08a", glow: "rgba(249, 115, 22, 0.82)",  scale: 0.98, msg: "사랑스러운 막내 — Coming back even cooler in 2027! 빠잉! 🐼🎄" },
+    { src: "fam-rider-hoya.png",         joinT: bTime(144), lagSec: 4.62, name: "Hoya",       fx: "wolf",      accent: "#cbd5e1", accent2: "#38bdf8", glow: "rgba(148, 163, 184, 0.84)", scale: 0.98, msg: "7년 구독자이자 친한 형 — 변함없이 네 편에서 응원할게! 🐺✨" }
   ];
 
   // Exact ear-verified Korean translation phrase windows (100% locked to LYRIC_PHRASES below!)
@@ -646,13 +647,13 @@
     },
     {
       start: 79.5, end: 84.4, align: "right",
-      heading: "PIXEL RIDERS SQUAD (ALL 14)",
-      lines: ["YoungJay · Bluebird · Josie · Carlos · Norihobbit", "Emmanuel · Wonton · Kendall · Bran · Haley", "Forest · TP · Lexia · Moon Sun — Team Flamingo! 🦩✨"]
+      heading: "PIXEL RIDERS SQUAD (ALL 15)",
+      lines: ["YoungJay · Bluebird · Josie · Carlos · Norihobbit", "Emmanuel · Wonton · Kendall · Bran · Haley", "Forest · TP · Lexia · Moon Sun · Hoya 🦩✨"]
     },
     {
       start: 86.2, end: 90.8, align: "right",
       heading: "VOICE LETTERS & QUIZ CREATORS",
-      lines: ["Bran · Josie · Kendall · Bluebird · Emmanuel · Norihobbit", "TP · Forest · Haley · Moon Sun · Lexia · Carlos 💌"]
+      lines: ["Bran · Josie · Kendall · Bluebird · Emmanuel · Norihobbit", "TP · Forest · Haley · Moon Sun · Lexia · Carlos · Hoya · Wonton 💌"]
     },
     {
       start: 91.2, end: 95.8, align: "right", twoCol: true,
@@ -837,7 +838,7 @@
     { name: "The real me", taps: "564,189", raw: 564189, streams: 41, wins: 1, peak: "42,301 (Nov 1)", share: 5.89 },
     { name: "josie_amaretto", taps: "432,268+", raw: 432268, streams: 72, wins: 2, peak: "28,130 (Jun 20)", share: 4.51, sprite: "fam-rider-princess.png?v=2" },
     { name: "ajguz15 삼촌 (AJ)", taps: "419,779", raw: 419779, streams: 71, wins: 0, peak: "14,691 (Sep 11)", share: 4.38 },
-    { name: "호야 (Hoya)", taps: "185,149", raw: 185149, streams: 25, wins: 0, peak: "23,906 (Jul 3)", share: 1.93 },
+    { name: "호야 (Hoya)", taps: "185,149", raw: 185149, streams: 25, wins: 0, peak: "23,906 (Jul 3)", share: 1.93, sprite: "fam-rider-hoya.png" },
     { name: "Foresttheartist", taps: "149,542", raw: 149542, streams: 19, wins: 1, peak: "23,833 (Jun 2)", share: 1.56, sprite: "fam-rider-butterfly.png" },
     { name: "Kendall", taps: "135,080", raw: 135080, streams: 15, wins: 3, peak: "57,126 (Jun 20)", share: 1.41, sprite: "fam-rider-dog.png" },
     { name: "YWM", taps: "99,298", raw: 99298, streams: 3, wins: 1, peak: "71,457 (Aug 1)", share: 1.04 },
@@ -4169,7 +4170,7 @@
       c.textAlign = "center"; c.textBaseline = "middle";
       const arrived = cafeEnteredSet.size;
       const label = arrived >= sprites.length
-        ? "👑 ALL 14 FLAMINGO RIDERS HOME! 🦩✨"
+        ? `👑 ALL ${sprites.length} FLAMINGO RIDERS HOME! 🦩✨`
         : (arrived > 0
           ? `✨ FLAMINGO CAFÉ FINALE · ${arrived} / ${sprites.length} HOME 🦩`
           : "✨ TEAM FLAMINGO · 2026 STARLIGHT FINALE 🦩");
@@ -4553,7 +4554,7 @@
     const kMap = {
       flamingo: "miniheart", bluebird: "note", cat: "paw", dog: "star4",
       butterfly: "minibutterfly", princess: "crown", shepherd: "umbrella",
-      hobbit: "leaf", moon: "crescent", sparkle: "diamond", tiger: "paw", redpanda: "paw", sloth: "diamond", dragon: "star4"
+      hobbit: "leaf", moon: "crescent", sparkle: "diamond", tiger: "paw", redpanda: "paw", sloth: "diamond", dragon: "star4", wolf: "paw"
     };
 
     const drawRidersLater = [];
@@ -5131,7 +5132,8 @@
               tiger: Math.random() < 0.45 ? "paw" : "star4",
               redpanda: Math.random() < 0.5 ? "paw" : "leaf",
               sloth: Math.random() < 0.5 ? "diamond" : "star4",
-              dragon: Math.random() < 0.55 ? "star4" : "diamond"
+              dragon: Math.random() < 0.55 ? "star4" : "diamond",
+              wolf: Math.random() < 0.5 ? "paw" : "star4"
             };
             charFx.push({
               kind: kMap[sp.fx] || "star4",
