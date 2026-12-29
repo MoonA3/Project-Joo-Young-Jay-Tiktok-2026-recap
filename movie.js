@@ -2372,7 +2372,7 @@
   const FAM_CLIPS = [
     { file: "fam-12-expired-food.mp4",       date: "Oct 24, 2026", title: "Debate Court: 'YoungJay's Expired Food Specimens!'", from: "Flam Fam Jackbox Night #1", dur: 96.0 },
     { file: "fam-13-haircut-jam.mp4",        date: "Oct 24, 2026", title: "P.O.V. Face Jam: Hairstylist Gone Wrong",            from: "Flam Fam Jackbox Night #1", dur: 42.0 },
-    { file: "fam-14-bluebird-rich.mp4",      srcOverride: "trimmed-clips/trim-f03-matchonthis.mp4", subKey: "trim-f03-matchonthis.mp4", date: "Oct 25, 2026", title: "Match on This! Round 2: 'YJ's Room → Bluebird = RICH!!'", from: "Flam Fam Jackbox Night #2", dur: 381.02 },
+    { file: "fam-14-bluebird-rich.mp4",      date: "Oct 25, 2026", title: "Match on This! Round 2: 'YJ's Room → Bluebird = RICH!!' (Full)", from: "Flam Fam Jackbox Night #2", dur: 569.5 },
     { file: "fam-15-mr-clean-panic.mp4",     date: "Oct 25, 2026", title: "Word Sort Panic: 'SEND IT TO ME, JOSIE!!'",          from: "Flam Fam Jackbox Night #2", dur: 43.0 },
     { file: "fam-16-ghost-reject.mp4",       date: "Oct 25, 2026", title: "Monster Seeking Monster: Vengeful Ghost Rejection",  from: "Flam Fam Jackbox Night #2", dur: 34.0 },
     { file: "fam-01-bomb-record.mp4",        date: "Nov 1, 2026",  title: "Bomb Corp: 6-Bomb Record & 'Poor Trevor'",           from: "Flam Fam Jackbox Night #3", dur: 47.0 },
