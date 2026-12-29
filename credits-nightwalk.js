@@ -52,7 +52,7 @@
     { src: "fam-rider-sparkle.png",      joinT: bTime(124), lagSec: 3.63, name: "TP",         fx: "sparkle",   accent: "#facc15", accent2: "#fb7185", glow: "rgba(250, 204, 21, 0.82)",  scale: 0.97, msg: "Thank you for creating a safe space & endless laughs! ✨🐶" },
     { src: "fam-rider-sloth.png",        joinT: bTime(132), lagSec: 3.96, name: "Lexia",      fx: "sloth",     accent: "#fb7185", accent2: "#7dd3fc", glow: "rgba(251, 113, 133, 0.80)", scale: 0.97, msg: "365 days in Flam Fam — cheering to Lv. 50! Love you! 🦥❄️" },
     { src: "fam-rider-redpanda.png",     joinT: bTime(138), lagSec: 4.29, name: "Moon Sun",   fx: "redpanda",  accent: "#f97316", accent2: "#fef08a", glow: "rgba(249, 115, 22, 0.82)",  scale: 0.98, msg: "사랑스러운 막내 — Coming back even cooler in 2027! 빠잉! 🐼🎄" },
-    { src: "fam-rider-hoya.png",         joinT: bTime(144), lagSec: 4.62, name: "Hoya",       fx: "wolf",      accent: "#cbd5e1", accent2: "#38bdf8", glow: "rgba(148, 163, 184, 0.84)", scale: 0.98, msg: "7년 구독자이자 친한 형 — 변함없이 네 편에서 응원할게! 🐺✨" }
+    { src: "fam-rider-hoya.png?v=2",         joinT: bTime(144), lagSec: 4.62, name: "Hoya",       fx: "wolf",      accent: "#cbd5e1", accent2: "#38bdf8", glow: "rgba(148, 163, 184, 0.84)", scale: 0.98, msg: "7년 구독자이자 친한 형 — 변함없이 네 편에서 응원할게! 🐺✨" }
   ];
 
   // Exact ear-verified Korean translation phrase windows (100% locked to LYRIC_PHRASES below!)
@@ -838,7 +838,7 @@
     { name: "The real me", taps: "564,189", raw: 564189, streams: 41, wins: 1, peak: "42,301 (Nov 1)", share: 5.89 },
     { name: "josie_amaretto", taps: "432,268+", raw: 432268, streams: 72, wins: 2, peak: "28,130 (Jun 20)", share: 4.51, sprite: "fam-rider-princess.png?v=2" },
     { name: "ajguz15 삼촌 (AJ)", taps: "419,779", raw: 419779, streams: 71, wins: 0, peak: "14,691 (Sep 11)", share: 4.38 },
-    { name: "호야 (Hoya)", taps: "185,149", raw: 185149, streams: 25, wins: 0, peak: "23,906 (Jul 3)", share: 1.93, sprite: "fam-rider-hoya.png" },
+    { name: "호야 (Hoya)", taps: "185,149", raw: 185149, streams: 25, wins: 0, peak: "23,906 (Jul 3)", share: 1.93, sprite: "fam-rider-hoya.png?v=2" },
     { name: "Foresttheartist", taps: "149,542", raw: 149542, streams: 19, wins: 1, peak: "23,833 (Jun 2)", share: 1.56, sprite: "fam-rider-butterfly.png" },
     { name: "Kendall", taps: "135,080", raw: 135080, streams: 15, wins: 3, peak: "57,126 (Jun 20)", share: 1.41, sprite: "fam-rider-dog.png" },
     { name: "YWM", taps: "99,298", raw: 99298, streams: 3, wins: 1, peak: "71,457 (Aug 1)", share: 1.04 },

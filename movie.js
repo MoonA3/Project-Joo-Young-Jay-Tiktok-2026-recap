@@ -1299,7 +1299,7 @@
     { src: "fam-rider-sparkle.png", cls: "is-rider-sparkle" },
     { src: "fam-rider-sloth.png", cls: "is-rider-sloth" },
     { src: "fam-rider-redpanda.png", cls: "is-rider-redpanda" },
-    { src: "fam-rider-hoya.png", cls: "is-rider-hoya" }
+    { src: "fam-rider-hoya.png?v=2", cls: "is-rider-hoya" }
   ];
   PART1_RIDERS.forEach((r) => {
     const im = new Image();
@@ -2623,7 +2623,7 @@
       signOff: "언제나 너를 아끼는 구독자이자 친한 형이 — 호야 🐺",
       stamp: "AIR MAIL · 7 YEARS",
       seal: "🐺",
-      avatar: "fam-rider-hoya.png",
+      avatar: "fam-rider-hoya.png?v=2",
       accent: "#cbd5e1",
       accent2: "#38bdf8",
       glowA: "rgba(203, 213, 225, 0.26)",
