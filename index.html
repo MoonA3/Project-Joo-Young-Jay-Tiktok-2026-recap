@@ -5,6 +5,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>2026 Recap</title>
+  <link rel="preload" as="audio" href="start-bgm.mp3" fetchpriority="high" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Fredoka:wght@600;700&family=Nanum+Pen+Script&family=Noto+Sans+KR:wght@300;400;500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
@@ -6960,6 +6961,18 @@
     <div class="start-hint">🎧 Sound On Recommended · Tap Start to Begin</div>
   </div>
   <audio id="startBgm" src="start-bgm.mp3" autoplay loop preload="auto"></audio>
+  <script>
+    (function () {
+      var a = document.getElementById("startBgm");
+      if (!a) return;
+      a.volume = 0.42;
+      a.muted = false;
+      try {
+        var p = a.play();
+        if (p && typeof p.catch === "function") p.catch(function () {});
+      } catch (_) {}
+    })();
+  </script>
 
   <!-- Netflix-Style Profile Picker & Show Hub -->
   <div class="nf-screen" id="nfScreen" hidden>
@@ -7454,6 +7467,8 @@
 
     function detachBgmUnlockListeners() {
       document.removeEventListener("pointerdown", onFirstGestureUnlock, true);
+      document.removeEventListener("pointerup", onFirstGestureUnlock, true);
+      document.removeEventListener("mouseup", onFirstGestureUnlock, true);
       document.removeEventListener("click", onFirstGestureUnlock, true);
       document.removeEventListener("touchstart", onFirstGestureUnlock, true);
       document.removeEventListener("keydown", onFirstGestureUnlock, true);
@@ -7478,7 +7493,12 @@
     let bgmPlayingUnmuted = false;
     function tryPlayStartBgm(fromUserGesture = false) {
       if (startPressed || startBgmMuted || !startBgm) return;
-      if (bgmPlayingUnmuted && !startBgm.paused && !startBgm.muted) return;
+      if (!startBgm.paused && !startBgm.muted) {
+        bgmPlayingUnmuted = true;
+        detachBgmUnlockListeners();
+        updateStartBgmUI("playing");
+        return;
+      }
       startBgm.muted = false;
       startBgm.volume = 0.42;
       const p = startBgm.play();
@@ -7544,6 +7564,8 @@
     function attachBgmUnlockListeners() {
       if (startPressed) return;
       document.addEventListener("pointerdown", onFirstGestureUnlock, true);
+      document.addEventListener("pointerup", onFirstGestureUnlock, true);
+      document.addEventListener("mouseup", onFirstGestureUnlock, true);
       document.addEventListener("click", onFirstGestureUnlock, true);
       document.addEventListener("touchstart", onFirstGestureUnlock, true);
       document.addEventListener("keydown", onFirstGestureUnlock, true);

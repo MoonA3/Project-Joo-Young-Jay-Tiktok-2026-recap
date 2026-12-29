@@ -12519,7 +12519,7 @@ window.VIDEO_SUBTITLES = {
     { "start": 249.8, "end": 256.8, "en": "Bro, who wrote 'used condoms'?! That's wild!! / Ew!!", "ko": "야, 누가 'used condoms' 썼어?! 진짜 미쳤다!! / 으악!!" },
     { "start": 261.2, "end": 264.5, "en": "Look at Ryan... / You guys are wild!", "ko": "라이언 봐... / 너희 진짜 대단하다!" },
     { "start": 269.8, "end": 273.5, "en": "Carlos is gonna win, I'm just saying!", "ko": "카를로스가 이길 것 같은데, 그냥 내 생각이야!" },
-    { "start": 290.8, "end": 297.5, "en": "Next Chain Word (3/4): 'DAMNIT GUYS WAIT'!! / On your mark, get brilliant, WRITE!", "ko": "다음 체인 단어 (3/4): '얘들아 잠깐만(damnit guys wait)'!! / 준비, 시작!" },
+    { "start": 290.8, "end": 297.5, "en": "Next Chain Word (3/4): 'DAEMUL GUYS VISIT'!! / On your mark, get brilliant, WRITE!", "ko": "다음 체인 단어 (3/4): '대물 남자들 방문(daemul guys visit)'!! / 준비, 시작!" },
     { "start": 302.8, "end": 307.2, "en": "I'm just gonna say this because I thought someone else was gonna say this, haha!", "ko": "누군가 분명 이걸 쓸 것 같아서 나도 그냥 이걸로 적을래, ㅋㅋㅋ!" },
     { "start": 325.8, "end": 328.5, "en": "This is difficult...", "ko": "이거 좀 어려운데..." },
     { "start": 340.0, "end": 346.5, "en": "Three, two, one! / This is difficult — I didn't know which ones to type down!", "ko": "3, 2, 1! / 이거 너무 어려워 — 뭘 적어야 할지 모르겠어!" },
