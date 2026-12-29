@@ -808,7 +808,7 @@
     }
   };
 
-  // Real full-year chronological cumulative tap milestones (132 LIVE Leaderboards, May 31 – Dec 24, 2026)
+  // Real full-year chronological cumulative tap milestones (134 LIVE Leaderboards, May 31 – Dec 28, 2026)
   const COOKIE_RACE_RACERS = [
     { id: "wonton",   name: "Wonton (Won Moon)", colA: "#fde047", colB: "#f59e0b", glow: "rgba(250, 204, 21, 0.85)", spriteIdx: 6 },
     { id: "tp",       name: "TP AUJ",            colA: "#f472b6", colB: "#ec4899", glow: "rgba(244, 114, 182, 0.85)", spriteIdx: 11 },
@@ -825,47 +825,47 @@
     { u: 0.65, label: "SEP 30 · 2.3M+ MILESTONE!",     total: 6244391, vals: [2318333, 1405527, 782314, 162011, 371292, 290544] },
     { u: 0.78, label: "OCT 30 · FALL FINALE",          total: 7243107, vals: [2727112, 1604570, 793531, 380311, 414584, 330705] },
     { u: 0.90, label: "NOV 29 · ⚡ 161K NIGHT!",       total: 8888293, vals: [3600007, 2058476, 793531, 564189, 414584, 399439] },
-    { u: 1.00, label: "DEC 24 · FINAL TALLY 🏆",       total: 9481331, vals: [3971561, 2203420, 793531, 564189, 419779, 412278] }
+    { u: 1.00, label: "DEC 28 · 4M+ FINAL TALLY 🏆",   total: 9579302, vals: [4016360, 2216208, 793531, 564189, 419779, 432268] }
   ];
-  const COOKIE_GRAND_BASE = 9481331;
+  const COOKIE_GRAND_BASE = 9579302;
 
-  // Secret Post-Credits Cookie Dataset: Full-Year Audit across all 818 photos (132 LIVE Tap Leaderboards, May 31 – Dec 24, 2026)
+  // Secret Post-Credits Cookie Dataset: Full-Year Audit across all 820 photos (134 LIVE Tap Leaderboards, May 31 – Dec 28, 2026)
   const COOKIE_TAP_STATS = [
-    { name: "Wonton (Won Moon)", taps: "3,971,561+", raw: 3971561, streams: 113, wins: 100, peak: "101,452 (Jun 21)", share: 41.89, sprite: "fam-rider-moon.png?v=2" },
-    { name: "TP AUJ", taps: "2,203,420", raw: 2203420, streams: 126, wins: 10, peak: "62,757 (Nov 29)", share: 23.24, sprite: "fam-rider-sparkle.png" },
-    { name: "Bluebird (블루버드)", taps: "793,531", raw: 793531, streams: 47, wins: 9, peak: "43,477 (Jul 20)", share: 8.37, sprite: "fam-rider-bluebird.png" },
-    { name: "The real me", taps: "564,189", raw: 564189, streams: 41, wins: 1, peak: "42,301 (Nov 1)", share: 5.95 },
-    { name: "ajguz15 삼촌 (AJ)", taps: "419,779", raw: 419779, streams: 71, wins: 0, peak: "14,691 (Sep 11)", share: 4.43 },
-    { name: "josie_amaretto", taps: "412,278+", raw: 412278, streams: 70, wins: 2, peak: "28,130 (Jun 20)", share: 4.35, sprite: "fam-rider-princess.png?v=2" },
-    { name: "호야 (Hoya)", taps: "185,149", raw: 185149, streams: 25, wins: 0, peak: "23,906 (Jul 3)", share: 1.95 },
-    { name: "Foresttheartist", taps: "149,542", raw: 149542, streams: 19, wins: 1, peak: "23,833 (Jun 2)", share: 1.58, sprite: "fam-rider-butterfly.png" },
-    { name: "Kendall", taps: "125,956", raw: 125956, streams: 14, wins: 3, peak: "57,126 (Jun 20)", share: 1.33, sprite: "fam-rider-dog.png" },
-    { name: "YWM", taps: "99,298", raw: 99298, streams: 3, wins: 1, peak: "71,457 (Aug 1)", share: 1.05 },
-    { name: "storm", taps: "82,076", raw: 82076, streams: 5, wins: 0, peak: "47,030 (Jul 31)", share: 0.87 },
-    { name: "forma", taps: "54,532", raw: 54532, streams: 6, wins: 0, peak: "19,026 (Jun 30)", share: 0.58 },
-    { name: "MDlilyCA", taps: "49,916", raw: 49916, streams: 5, wins: 0, peak: "23,052 (Jun 2)", share: 0.53 },
-    { name: "Carlos", taps: "43,288", raw: 43288, streams: 8, wins: 0, peak: "11,461 (Jun 11)", share: 0.46, sprite: "fam-rider-dragon.png" },
-    { name: "Nadin", taps: "40,387", raw: 40387, streams: 2, wins: 0, peak: "22,588 (Jun 5)", share: 0.43 },
+    { name: "Wonton (Won Moon)", taps: "4,016,360+", raw: 4016360, streams: 115, wins: 102, peak: "101,452 (Jun 21)", share: 41.93, sprite: "fam-rider-moon.png?v=2" },
+    { name: "TP AUJ", taps: "2,216,208", raw: 2216208, streams: 127, wins: 10, peak: "62,757 (Nov 29)", share: 23.14, sprite: "fam-rider-sparkle.png" },
+    { name: "Bluebird (블루버드)", taps: "793,531", raw: 793531, streams: 47, wins: 9, peak: "43,477 (Jul 20)", share: 8.28, sprite: "fam-rider-bluebird.png" },
+    { name: "The real me", taps: "564,189", raw: 564189, streams: 41, wins: 1, peak: "42,301 (Nov 1)", share: 5.89 },
+    { name: "josie_amaretto", taps: "432,268+", raw: 432268, streams: 72, wins: 2, peak: "28,130 (Jun 20)", share: 4.51, sprite: "fam-rider-princess.png?v=2" },
+    { name: "ajguz15 삼촌 (AJ)", taps: "419,779", raw: 419779, streams: 71, wins: 0, peak: "14,691 (Sep 11)", share: 4.38 },
+    { name: "호야 (Hoya)", taps: "185,149", raw: 185149, streams: 25, wins: 0, peak: "23,906 (Jul 3)", share: 1.93 },
+    { name: "Foresttheartist", taps: "149,542", raw: 149542, streams: 19, wins: 1, peak: "23,833 (Jun 2)", share: 1.56, sprite: "fam-rider-butterfly.png" },
+    { name: "Kendall", taps: "135,080", raw: 135080, streams: 15, wins: 3, peak: "57,126 (Jun 20)", share: 1.41, sprite: "fam-rider-dog.png" },
+    { name: "YWM", taps: "99,298", raw: 99298, streams: 3, wins: 1, peak: "71,457 (Aug 1)", share: 1.04 },
+    { name: "storm", taps: "82,076", raw: 82076, streams: 5, wins: 0, peak: "47,030 (Jul 31)", share: 0.86 },
+    { name: "forma", taps: "54,532", raw: 54532, streams: 6, wins: 0, peak: "19,026 (Jun 30)", share: 0.57 },
+    { name: "MDlilyCA", taps: "49,916", raw: 49916, streams: 5, wins: 0, peak: "23,052 (Jun 2)", share: 0.52 },
+    { name: "Carlos", taps: "43,288", raw: 43288, streams: 8, wins: 0, peak: "11,461 (Jun 11)", share: 0.45, sprite: "fam-rider-dragon.png" },
+    { name: "Nadin", taps: "40,387", raw: 40387, streams: 2, wins: 0, peak: "22,588 (Jun 5)", share: 0.42 },
     { name: "Pedro Gm", taps: "27,552", raw: 27552, streams: 1, wins: 1, peak: "27,552 (Jun 27)", share: 0.29 },
+    { name: "TR 💜💜💜", taps: "~24,684", raw: 24684, streams: 8, wins: 0, peak: "8,607 (Dec 28)", share: 0.26 },
     { name: "kat", taps: "24,676", raw: 24676, streams: 2, wins: 0, peak: "18,104 (Jun 8)", share: 0.26 },
     { name: "Norihobbit", taps: "23,183", raw: 23183, streams: 5, wins: 0, peak: "11,246 (Jul 13)", share: 0.24, sprite: "fam-rider-hobbit.png" },
-    { name: "Moon 🌙", taps: "~21,xxx", raw: 21500, streams: 1, wins: 0, peak: "21,xxx (Jun 21)", share: 0.23 },
+    { name: "Moon 🌙", taps: "~21,xxx", raw: 21500, streams: 1, wins: 0, peak: "21,xxx (Jun 21)", share: 0.22 },
     { name: "ales", taps: "20,757", raw: 20757, streams: 3, wins: 0, peak: "12,103 (Jul 3)", share: 0.22 },
     { name: "Bran (Meowkus)", taps: "17,221+", raw: 17221, streams: 5, wins: 0, peak: "6,459 (Jun 18)", share: 0.18, sprite: "fam-rider-cat.png" },
-    { name: "TR 💜💜💜", taps: "~16,077", raw: 16077, streams: 7, wins: 0, peak: "5,05x (Dec 16)", share: 0.17 },
     { name: "snack", taps: "16,039", raw: 16039, streams: 2, wins: 0, peak: "9,098 (Jul 21)", share: 0.17 },
     { name: "Queenie", taps: "14,208", raw: 14208, streams: 1, wins: 0, peak: "14,208 (Jun 5)", share: 0.15 },
     { name: "Haley Anastasia", taps: "10,598", raw: 10598, streams: 5, wins: 0, peak: "5,218 (Jun 11)", share: 0.11, sprite: "fam-rider-tiger.png" },
     { name: "Anel02", taps: "10,105", raw: 10105, streams: 1, wins: 0, peak: "10,105 (Jun 4)", share: 0.11 },
     { name: "Emmanuel", taps: "8,896", raw: 8896, streams: 6, wins: 1, peak: "2,738 (Jun 30)", share: 0.09, sprite: "fam-rider-shepherd.png" },
     { name: "Berthe a", taps: "8,160", raw: 8160, streams: 1, wins: 0, peak: "8,160 (Jun 4)", share: 0.09 },
-    { name: "TWISTED", taps: "8,118", raw: 8118, streams: 1, wins: 1, peak: "8,118 (Oct 19)", share: 0.09 },
+    { name: "TWISTED", taps: "8,118", raw: 8118, streams: 1, wins: 1, peak: "8,118 (Oct 19)", share: 0.08 },
     { name: "Vợ đy", taps: "7,704", raw: 7704, streams: 2, wins: 0, peak: "5,550 (Aug 4)", share: 0.08 },
     { name: "슬픈울림", taps: "7,454", raw: 7454, streams: 2, wins: 0, peak: "6,042 (Aug 26)", share: 0.08 },
     { name: "현이", taps: "6,820", raw: 6820, streams: 1, wins: 0, peak: "6,820 (Nov 4)", share: 0.07 },
     { name: "Andrés Bernal", taps: "6,511", raw: 6511, streams: 2, wins: 0, peak: "4,146 (Dec 24)", share: 0.07 },
     { name: "MAIMA", taps: "5,675", raw: 5675, streams: 1, wins: 0, peak: "5,675 (Aug 1)", share: 0.06 },
-    { name: "parr00", taps: "5,257", raw: 5257, streams: 1, wins: 0, peak: "5,257 (Dec 24)", share: 0.06 },
+    { name: "parr00", taps: "5,257", raw: 5257, streams: 1, wins: 0, peak: "5,257 (Dec 24)", share: 0.05 },
     { name: "Cas", taps: "4,534", raw: 4534, streams: 3, wins: 0, peak: "2,434 (Dec 9)", share: 0.05 },
     { name: "유비 유리", taps: "~4,065", raw: 4065, streams: 3, wins: 0, peak: "1,60x (Nov 16)", share: 0.04 },
     { name: "JW.", taps: "4,027", raw: 4027, streams: 1, wins: 0, peak: "4,027 (Aug 13)", share: 0.04 },
@@ -873,11 +873,12 @@
     { name: "DavidSortones", taps: "3,274", raw: 3274, streams: 1, wins: 0, peak: "3,274 (Dec 19)", share: 0.03 },
     { name: "juju아줌마", taps: "2,988", raw: 2988, streams: 1, wins: 0, peak: "2,988 (Aug 7)", share: 0.03 },
     { name: "Luna", taps: "2,835", raw: 2835, streams: 2, wins: 0, peak: "1,506 (Nov 11)", share: 0.03 },
+    { name: "Riri", taps: "2,663", raw: 2663, streams: 1, wins: 0, peak: "2,663 (Dec 28)", share: 0.03 },
     { name: "Jashua Castillo", taps: "2,484", raw: 2484, streams: 1, wins: 0, peak: "2,484 (Nov 11)", share: 0.03 },
     { name: "LadyRow", taps: "2,311", raw: 2311, streams: 1, wins: 0, peak: "2,311 (Nov 23)", share: 0.02 },
     { name: "zantyxu", taps: "2,222", raw: 2222, streams: 1, wins: 1, peak: "2,222 (Aug 6)", share: 0.02 },
     { name: "Pink Cowboy (José)", taps: "1,932", raw: 1932, streams: 2, wins: 0, peak: "1,065 (Oct 21)", share: 0.02 },
-    { name: "Gold… (Golden Boy)", taps: "~1,425", raw: 1425, streams: 1, wins: 0, peak: "1,42x (Dec 23)", share: 0.02 },
+    { name: "Gold… (Golden Boy)", taps: "~1,425", raw: 1425, streams: 1, wins: 0, peak: "1,42x (Dec 23)", share: 0.01 },
     { name: "shadin", taps: "1,282", raw: 1282, streams: 1, wins: 0, peak: "1,282 (Jun 4)", share: 0.01 },
     { name: "JJ", taps: "1,214", raw: 1214, streams: 1, wins: 0, peak: "1,214 (Oct 30)", share: 0.01 },
     { name: "Blackprincess", taps: "~1,025", raw: 1025, streams: 1, wins: 0, peak: "1,02x (Dec 9)", share: 0.01 },
@@ -5822,7 +5823,7 @@
           c.textAlign = "center"; c.textBaseline = "middle";
           c.fillStyle = "#fde68a";
           c.font = `800 ${Math.round(Math.min(15, W * 0.013))}px 'Plus Jakarta Sans', sans-serif`;
-          c.fillText("🔍 818 PHOTOS AUDITED · 132 LIVE LEADERBOARDS · 9,481,331+ TOTAL TAPS!", W * 0.5, Math.max(118, H * 0.175));
+          c.fillText("🔍 820 PHOTOS AUDITED · 134 LIVE LEADERBOARDS · 9,579,302+ TOTAL TAPS!", W * 0.5, Math.max(118, H * 0.175));
           c.restore();
         }
 
@@ -5897,11 +5898,11 @@
         // 3rd Place pops on 3.55s brass hit! (Bluebird with his pixel bird sprite!)
         drawStagePedestal(W * 0.775, pw, Math.min(168, H * 0.25), (ct - 3.55) / 0.45,
           "rgba(56, 189, 248, 0.42)", "rgba(30, 58, 138, 0.94)", "#7dd3fc",
-          "🥉 3RD PLACE", "Bluebird (블루버드)", "793,531", "8.37% · 47 streams · 9× #1", 1, false);
+          "🥉 3RD PLACE", "Bluebird (블루버드)", "793,531", "8.28% · 47 streams · 9× #1", 1, false);
         // 2nd Place pops on 5.15s brass hit!
         drawStagePedestal(W * 0.225, pw, Math.min(212, H * 0.31), (ct - 5.15) / 0.45,
           "rgba(244, 114, 182, 0.44)", "rgba(80, 7, 68, 0.94)", "#fbcfe8",
-          "🥈 2ND PLACE", "TP AUJ", "2,203,420", "23.24% · 126 streams · 10× #1", 11, false);
+          "🥈 2ND PLACE", "TP AUJ", "2,216,208", "23.14% · 127 streams · 10× #1", 11, false);
 
         // Giant Spinning Mystery Superstar Star during 6.55s .. 7.55s crescendo!
         if (ct >= 6.55 && ct < 7.55) {
@@ -5928,7 +5929,7 @@
         // #1 SUPERSTAR launches on 7.55s MASSIVE GRAND CHORD!
         drawStagePedestal(W * 0.5, Math.min(315, W * 0.295), Math.min(278, H * 0.40), (ct - 7.55) / 0.48,
           "rgba(250, 204, 21, 0.52)", "rgba(88, 28, 135, 0.96)", "#fef08a",
-          "👑 #1 TAP SUPERSTAR", "Wonton (Won Moon)", "3,971,561+", "41.89% · 100× #1!! · Peak 101,452", 6, true);
+          "👑 #1 TAP SUPERSTAR", "Wonton (Won Moon)", "4,016,360+", "41.93% · 102× #1!! · Peak 101,452", 6, true);
 
         // Secondary brass hit (8.55s): Cheeky Wonton quote speech bubble + red/gold Steel Finger seal!
         if (ct >= 8.55) {
@@ -5950,7 +5951,7 @@
           c.restore();
 
           // Red/Gold Steel Finger comic seal at bottom of #1 pedestal!
-          const stampTxt = "🏆 강철 손가락 인증 · 100× #1 · PEAK 101,452 (JUN 21)!";
+          const stampTxt = "🏆 강철 손가락 인증 · 102× #1 · 4M+ TAPS · PEAK 101,452!";
           c.save();
           c.translate(W * 0.5, floorY - 30);
           c.rotate(-0.032);
@@ -6147,8 +6148,8 @@
         c.fillText(tk.lbl, gx - 14, y);
       });
 
-      // X-axis 7-month date markers (Jun 3 -> Dec 24)
-      const dateLabels = ["Jun 3", "Jun 21 👑", "Jul 31", "Aug 26", "Sep 30", "Oct 30", "Nov 29", "Dec 24"];
+      // X-axis 7-month date markers (Jun 3 -> Dec 28)
+      const dateLabels = ["Jun 3", "Jun 21 👑", "Jul 31", "Aug 26", "Sep 30", "Oct 30", "Nov 29", "Dec 28"];
       c.textAlign = "center"; c.textBaseline = "top";
       COOKIE_RACE_KEYS.forEach((k, i) => {
         const x = uToX(k.u);
@@ -6298,8 +6299,8 @@
       const bonusY = gy2 + 40;
       const bonusCards = [
         { u: 0.16, title: "⭐ 100K RECORD STAR",     val: "Wonton · 101,452 (Jun 21!)",  col: "#fde047" },
-        { u: 0.45, title: "⭐ IRON ATTENDANCE STAR", val: "TP AUJ · 126/132 Streams!",   col: "#f472b6" },
-        { u: 0.82, title: "⭐ 100× #1 CROWN STAR",   val: "Wonton · 100× #1 (3.97M+!)",  col: "#7dd3fc" }
+        { u: 0.45, title: "⭐ IRON ATTENDANCE STAR", val: "TP AUJ · 127/134 Streams!",   col: "#f472b6" },
+        { u: 0.82, title: "⭐ 102× #1 CROWN STAR",   val: "Wonton · 102× #1 (4.01M+!)",  col: "#7dd3fc" }
       ];
       const totalSpanW = (W * 0.945) - (gx - 8);
       const cardGap = 14;
@@ -6641,7 +6642,7 @@
               <div class="nw-ck-title-group">
                 <div class="nw-cookie-pill">★ SECRET BONUS · 2026 SUPERSTAR RESULTS ★</div>
                 <h2>🏆 Team Flamingo Tap Results · 좋아요 총결산</h2>
-                <p>132 LIVE Leaderboards (May 31 – Dec 24, 2026) · 818 Photos Audited · 53 Ranked Tappers</p>
+                <p>134 LIVE Leaderboards (May 31 – Dec 28, 2026) · 820 Photos Audited · 54 Ranked Tappers</p>
               </div>
               <div class="nw-ck-head-right">
                 <button class="nw-ck-tap-btn" id="nwCkTapBtn" type="button" title="Tap for Bonus Stars!">
@@ -6649,7 +6650,7 @@
                   <span class="nw-ck-tap-btn-sub" id="nwCkTapSub">JOIN THE PARTY</span>
                 </button>
                 <div class="nw-ck-grand">
-                  <div class="nw-ck-grand-num" id="nwCkGrandNum">9,481,331+</div>
+                  <div class="nw-ck-grand-num" id="nwCkGrandNum">9,579,302+</div>
                   <div class="nw-ck-grand-lbl">⭐ Full-Year Audited Taps</div>
                 </div>
               </div>
@@ -6664,8 +6665,8 @@
                     <div class="nw-ck-pod-name">TP AUJ</div>
                   </div>
                 </div>
-                <div class="nw-ck-pod-taps">2,203,420</div>
-                <div class="nw-ck-pod-meta">23.24% · 126 streams · 10× #1 · Peak 62,757</div>
+                <div class="nw-ck-pod-taps">2,216,208</div>
+                <div class="nw-ck-pod-meta">23.14% · 127 streams · 10× #1 · Peak 62,757</div>
               </div>
 
               <div class="nw-ck-pod is-1" style="--d:0.00s">
@@ -6676,8 +6677,8 @@
                     <div class="nw-ck-pod-name">Wonton (Won Moon)</div>
                   </div>
                 </div>
-                <div class="nw-ck-pod-taps">3,971,561+</div>
-                <div class="nw-ck-pod-meta">41.89% · 113 streams · <strong>100× #1!!</strong> · Peak 101,452 (Jun 21)</div>
+                <div class="nw-ck-pod-taps">4,016,360+</div>
+                <div class="nw-ck-pod-meta">41.93% · 115 streams · <strong>102× #1!!</strong> · Peak 101,452 (Jun 21)</div>
               </div>
 
               <div class="nw-ck-pod is-3" style="--d:0.16s">
@@ -6689,13 +6690,13 @@
                   </div>
                 </div>
                 <div class="nw-ck-pod-taps">793,531</div>
-                <div class="nw-ck-pod-meta">8.37% · 47 streams · 9× #1 · Peak 43,477 (Jul 20)</div>
+                <div class="nw-ck-pod-meta">8.28% · 47 streams · 9× #1 · Peak 43,477 (Jul 20)</div>
               </div>
             </div>
 
             <div class="nw-ck-facts">
               <span class="nw-ck-fact" style="--d:0.16s">👑 Best Single Night: <strong>Wonton — 101,452</strong> (Jun 21 1st Anniv · 299.1K stream!)</span>
-              <span class="nw-ck-fact" style="--d:0.22s">⭐ Iron Duo: <strong>Wonton + TP = 65.13%</strong> (6,174,981+ taps!)</span>
+              <span class="nw-ck-fact" style="--d:0.22s">⭐ Iron Duo: <strong>Wonton + TP = 65.06%</strong> (6,232,568+ taps!)</span>
               <span class="nw-ck-fact" style="--d:0.28s">🔥 Biggest Group Night: <strong>Aug 1 (186K)</strong> &amp; <strong>Jun 20 (181.5K)</strong></span>
             </div>
 
@@ -6718,7 +6719,7 @@
             </div>
 
             <div class="nw-ck-foot">
-              <span class="nw-ck-note">Audited all 132 LIVE Tap Leaderboards (May–Oct Top-5/10 + Nov–Dec Top-4) · + marks banner/brace-covered nights not guessed</span>
+              <span class="nw-ck-note">Audited all 134 LIVE Tap Leaderboards (May–Oct Top-5/10 + Nov–Dec Top-4) · + marks banner/brace-covered nights not guessed</span>
               <div class="nw-ck-actions">
                 <button class="nf-btn-secondary" id="nwCkReplayCookieBtn" type="button">⭐&nbsp; Replay Awards</button>
                 <button class="nf-btn-play" id="nwCkReplayCreditsBtn" type="button">↺&nbsp; Replay Credits</button>
