@@ -363,21 +363,21 @@
         { k: "A", text: "1,500 코인", sub: "1,500 Coins" },
         { k: "B", text: "1,088 코인", sub: "1,088 Coins" },
         { k: "C", text: "1,000 코인", sub: "1,000 Coins" },
-        { k: "D", text: "1,200 코인", sub: "1,200 Coins" }
+        { k: "D", text: "2,999 코인", sub: "2,999 Coins" }
       ],
-      answer: 1,
-      factEn: "Submitted by Moon Sun (문썬) 🐼🎄 — Answer: B. 1,088 Coins! Not 1,500 or 1,000 — exact 1,088!",
-      factKo: "문썬(Moon Sun) 🐼🎄 출제 문제 — 정답은 B. 1,088 코인!! 1500도 1000도 아닌 딱 1,088 코인!",
+      answer: 3,
+      factEn: "Submitted by Moon Sun (문썬) 🐼🎄 — Answer: D. 2,999 Coins! (Updated record — 2,999 coins!!)",
+      factKo: "문썬(Moon Sun) 🐼🎄 출제 문제 — 정답은 D. 2,999 코인!! (기록 경신! 무려 2,999 코인!!)",
       friendHint: {
         caller: "Moon Sun (문썬)",
         avatar: "🐼",
-        line: "영제이 형!! 딱 떨어지는 1000이나 1500 같죠? 함정이에요~ 8이 두 번 들어간 B번, 1,088 코인!! 🐼🎄"
+        line: "영제이 형!! 1,088 코인 같죠? 기록이 업데이트됐어요~ 정답은 D번, 2,999 코인!! 🐼🎄"
       },
-      chatVotes: [14, 68, 12, 6],
+      chatVotes: [12, 16, 8, 64],
       chatLines: [
-        "Moon Sun: 🐼 1500? 1000? 헷갈리지 마세요ㅋㅋ",
-        "Bluebird: B번!! 딱 1,088 코인!! 🐼🎄",
-        "Josie: Suspiciously specific number = always right! Pick B!!"
+        "Moon Sun: 🐼 1,088? 아니죠~ 기록 경신!! D번 2,999 코인ㅋㅋ",
+        "Bluebird: D번!! 무려 2,999 코인!! 🐼🎄",
+        "Josie: Updated record!! Go with D — 2,999 Coins!!"
       ]
     },
     {
