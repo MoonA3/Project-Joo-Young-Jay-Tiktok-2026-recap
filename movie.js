@@ -2372,22 +2372,12 @@
   ];
   const FAM_CLIPS = [
     { file: "fam-12-expired-food.mp4",       date: "Oct 24, 2026", title: "Debate Court: 'YoungJay's Expired Food Specimens!'", from: "Flam Fam Jackbox Night #1", dur: 96.0 },
-    { file: "fam-13-haircut-jam.mp4",        date: "Oct 24, 2026", title: "P.O.V. Face Jam: Hairstylist Gone Wrong",            from: "Flam Fam Jackbox Night #1", dur: 42.0 },
     { file: "fam-14-bluebird-rich.mp4",      date: "Oct 25, 2026", title: "Match on This! Round 2: 'YJ's Room → Bluebird = RICH!!' (Full)", from: "Flam Fam Jackbox Night #2", dur: 569.5 },
     { file: "fam-15-mr-clean-panic.mp4",     date: "Oct 25, 2026", title: "Word Sort Panic: 'SEND IT TO ME, JOSIE!!'",          from: "Flam Fam Jackbox Night #2", dur: 43.0 },
     { file: "fam-16-ghost-reject.mp4",       date: "Oct 25, 2026", title: "Monster Seeking Monster: Vengeful Ghost Rejection",  from: "Flam Fam Jackbox Night #2", dur: 34.0 },
-    { file: "fam-01-bomb-record.mp4",        date: "Nov 1, 2026",  title: "Bomb Corp: 6-Bomb Record & 'Poor Trevor'",           from: "Flam Fam Jackbox Night #3", dur: 47.0 },
     { file: "fam-02-grammar-panic.mp4",      date: "Nov 1, 2026",  title: "Grammar Panic: 'Response Is a Verb?!'",              from: "Flam Fam Jackbox Night #3", dur: 46.0 },
-    { file: "fam-03-nuclear-face.mp4",       date: "Nov 1, 2026",  title: "P.O.V. Face Jam: Nuclear Apartment",                 from: "Flam Fam Jackbox Night #3", dur: 49.0 },
     { file: "fam-04-bomb-boom.mp4",          date: "Nov 8, 2026",  title: "Bomb Corp Panic: 'Just Cut 5-3-1!'",                 from: "Flam Fam Jackbox Night #4", dur: 44.0 },
-    { file: "fam-17-alien-button.mp4",       date: "Nov 8, 2026",  title: "Push the Button: 'Who Pushed NO?!'",                 from: "Flam Fam Jackbox Night #4", dur: 41.0 },
-    { file: "fam-05-tied-up.mp4",            date: "Nov 8, 2026",  title: "Split the Room: 'Not That Kind of Tied Up!'",        from: "Flam Fam Jackbox Night #4", dur: 42.0 },
-    { file: "fam-06-motivational-marry.mp4", date: "Nov 8, 2026",  title: "Split the Room: 'Hang In There!'",                   from: "Flam Fam Jackbox Night #4", dur: 44.0 },
-    { file: "fam-07-trash-panda.mp4",        date: "Nov 8, 2026",  title: "Detective Interrogation: Panera Trash Panda",        from: "Flam Fam Jackbox Night #4", dur: 52.0 },
-    { file: "fam-08-jd-amaretto.mp4",        date: "Dec 5, 2026",  title: "Just Dance: Josie's Amaretto Alias",                 from: "Flam Fam Just Dance Night", dur: 34.0 },
     { file: "fam-09-jd-levelup.mp4",         srcOverride: "trimmed-clips/trim-f15-levelup.mp4", subKey: "trim-f15-levelup.mp4", date: "Dec 5, 2026", title: "Just Dance: 'YoungJay's Level Up!' (Full Song)", from: "Flam Fam Just Dance Night", dur: 238.02 },
-    { file: "fam-10-jd-gnarly.mp4",          date: "Dec 5, 2026",  title: "Just Dance: 'Gnarly' Trash-to-Gold",                 from: "Flam Fam Just Dance Night", dur: 50.0 },
-    { file: "fam-18-jd-fancy-sing.mp4",      date: "Dec 5, 2026",  title: "Just Dance: 'Sorry In Advance For Singing FANCY!'",  from: "Flam Fam Just Dance Night", dur: 44.0 },
     { file: "fam-11-jd-boys.mp4",            srcOverride: "trimmed-clips/trim-f18-boys.mp4", subKey: "trim-f18-boys.mp4", date: "Dec 5, 2026", title: "Just Dance: 'Boys' — Lizzo (Full Song)", from: "Flam Fam Just Dance Night", dur: 195.0 }
   ];
   const LETTERS_CLIPS = [

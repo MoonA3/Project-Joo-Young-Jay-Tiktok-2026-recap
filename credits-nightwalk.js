@@ -625,7 +625,7 @@
     {
       start: 57.1, end: 62.2, align: "right",
       heading: "PART VII · FLAM FAM GAME NIGHTS",
-      lines: ["Bomb Corp 6-Bomb Record", "Debate Court: Expired Food Specimens", "Just Dance Zumba · Megastar Wonton"]
+      lines: ["Match on This! · Bluebird = RICH!!", "Debate Court: Expired Food Specimens", "Just Dance Zumba · Level Up & Boys"]
     },
     {
       start: 62.7, end: 67.2, align: "right",
