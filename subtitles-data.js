@@ -12967,6 +12967,56 @@ window.VIDEO_SUBTITLES = {
       "ko": "언제나 너를 아끼는 구독자이자 친한 형이."
     }
   ],
+  "cas-letter-ai.mp3": [
+    {
+      "start": 0.45,
+      "end": 5.36,
+      "en": "YoungJay hyung! A whole year of 2026 has already passed!",
+      "ko": "영재형! 벌써 2026년 한 해가 지났어요!"
+    },
+    {
+      "start": 5.72,
+      "end": 12.84,
+      "en": "You worked so hard this year, and I hope 2027 is a year with zero burnout, zero trolls, and zero accidents.",
+      "ko": "올해 고생 많으셨고, 2027년은 번아웃, 트롤, 사고 하나도 없는 해가 됐으면 좋겠네요."
+    },
+    {
+      "start": 13.08,
+      "end": 20.87,
+      "en": "Thanks to you, hyung, I've gotten to have amazing people like Chae-ssaem, Beomgyu, and Hoseok-hyung in my life too — I'm always grateful.",
+      "ko": "형 덕분에 채쌤, 범규, 호석이형 같은 멋진 사람들도 인생에 함께할 수 있게 되어 매번 감사해요."
+    },
+    {
+      "start": 21.18,
+      "end": 26.25,
+      "en": "Some people might think a connection fades if time or money isn't constantly exchanged,",
+      "ko": "누군가는 시간이나 돈이 오고가지 않으면 끊길 관계라고 생각하겠지만,"
+    },
+    {
+      "start": 26.42,
+      "end": 33.41,
+      "en": "but I think we've become the kind of bond that can never be strangers — always genuinely happy to see each other even after a long while.",
+      "ko": "전 이제 아예 모르는 사람이 될 순 없는, 한참 안 보이다 보이면 반가운 그런 사이가 아닐까 생각해요."
+    },
+    {
+      "start": 33.75,
+      "end": 40.84,
+      "en": "I'll hurry up and lose weight, earn my PhD, and become an awesome person like you in every way — so please keep watching over me!",
+      "ko": "얼른 살도 빼고, 박사도 되고, 여러모로 형처럼 멋진 사람이 될 테니 앞으로도 지켜봐 주세요!"
+    },
+    {
+      "start": 41.07,
+      "end": 43.77,
+      "en": "I'll always be cheering for you too!",
+      "ko": "저도 항상 응원하고 있을게요!"
+    },
+    {
+      "start": 44.15,
+      "end": 45.15,
+      "en": "From Cas.",
+      "ko": "카스가."
+    }
+  ],
   "wonton-letter.mp3": [
     {
       "start": 0.35,
