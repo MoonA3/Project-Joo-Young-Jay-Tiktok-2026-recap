@@ -4191,10 +4191,11 @@
     /* Part VIII: Enchanted Floating Flying Letters Stage */
     .mv-media-wrap.is-letters {
       aspect-ratio: auto;
-      width: min(calc(100vw - 440px), 840px);
-      max-width: min(calc(100vw - 440px), 840px);
-      height: min(calc(100dvh - 118px), 660px);
-      max-height: calc(100dvh - 118px);
+      width: min(calc(100vw - 492px), 960px);
+      max-width: min(calc(100vw - 492px), 960px);
+      height: min(calc(100dvh - 134px), 730px);
+      max-height: calc(100dvh - 134px);
+      margin-top: 10px;
       background: transparent;
       box-shadow: none;
       border-radius: 0;
@@ -4203,8 +4204,8 @@
 
     @media (max-width: 1180px) {
       .mv-media-wrap.is-letters {
-        width: min(calc(100vw - 400px), 780px);
-        max-width: min(calc(100vw - 400px), 780px);
+        width: min(calc(100vw - 430px), 840px);
+        max-width: min(calc(100vw - 430px), 840px);
       }
     }
 
@@ -4236,7 +4237,7 @@
     }
 
     .mv-letter-tabs {
-      display: flex;
+      display: none !important;
       align-items: center;
       justify-content: center;
       flex-wrap: wrap;
@@ -4516,9 +4517,9 @@
     }
 
     .mv-letter-primary {
-      font-size: clamp(1.06rem, 1.48vw, 1.28rem);
+      font-size: clamp(1.14rem, 1.58vw, 1.40rem);
       font-weight: 700;
-      line-height: 1.44;
+      line-height: 1.46;
       color: #fffdf5;
       letter-spacing: -0.005em;
     }
@@ -4528,10 +4529,10 @@
     }
 
     .mv-letter-secondary {
-      margin-top: 3px;
-      font-size: clamp(0.86rem, 1.12vw, 0.99rem);
+      margin-top: 4px;
+      font-size: clamp(0.92rem, 1.18vw, 1.06rem);
       font-weight: 500;
-      line-height: 1.42;
+      line-height: 1.44;
       color: rgba(254, 226, 184, 0.82);
     }
 

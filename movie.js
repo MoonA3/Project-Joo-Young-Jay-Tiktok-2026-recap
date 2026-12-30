@@ -106,11 +106,47 @@
     setMuted(muted) {
       this.muted = muted;
       if (muted) this.stopWiiMusic();
+      if (this.lettersAudio) {
+        this.lettersAudio.muted = !!muted;
+      }
       if (!this.ctx || !this.master) return;
       const now = this.ctx.currentTime;
       this.master.gain.cancelScheduledValues(now);
       this.master.gain.setValueAtTime(this.master.gain.value, now);
       this.master.gain.linearRampToValueAtTime(muted ? 0.0001 : 0.42, now + 0.25);
+    }
+
+    // Cozy looping background music across all of Part VIII (Christmas Letters)
+    startLettersBgm() {
+      this.lettersRunning = true;
+      if (!this.lettersAudio) {
+        this.lettersAudio = new Audio("letters-bgm.mp3");
+        this.lettersAudio.loop = true;
+        this.lettersAudio.preload = "auto";
+      }
+      this.lettersAudio.muted = !!this.muted;
+      this.lettersAudio.volume = 0.16;
+      if (this.lettersAudio.paused) {
+        const p = this.lettersAudio.play();
+        if (p && typeof p.catch === "function") p.catch(() => {});
+      }
+    }
+
+    pauseLettersBgm() {
+      if (this.lettersAudio && !this.lettersAudio.paused) {
+        try { this.lettersAudio.pause(); } catch {}
+      }
+    }
+
+    stopLettersBgm(reset = false) {
+      this.lettersRunning = false;
+      if (this.lettersAudio) {
+        try {
+          this.lettersAudio.pause();
+          if (reset) this.lettersAudio.currentTime = 0;
+          this.lettersAudio.volume = 0.16;
+        } catch {}
+      }
     }
 
     // Playful Wii Mii Channel BGM (real YouTube track wii-music.mp3) for fast-forward sleep cam
@@ -4097,6 +4133,7 @@
     hideCornerSongLyrics();
     if (els.beatVignette) els.beatVignette.hidden = true;
     score.stopWiiMusic();
+    score.stopLettersBgm(true);
     clearMatchOverlay();
     state.lastCalloutKey = "";
     if (els.vidPrev) els.vidPrev.hidden = true;
@@ -4618,6 +4655,11 @@
 
     score.stop();
     score.stopWiiMusic(true);
+    if (clip.isLetter) {
+      if (state.playing) score.startLettersBgm();
+    } else {
+      score.stopLettersBgm(true);
+    }
     els.titleCard.hidden = true;
     els.creditsCard.hidden = true;
     els.storyIntro.hidden = true;
@@ -5043,7 +5085,10 @@
       els.vidPlay.textContent = "⏸";
       resetVidSmoothClock(effectiveVidTime());
       applyClipSpeedAndWii(effectiveVidTime());
-      if (clip.isLetter) syncLetterUi(effectiveVidTime(), true);
+      if (clip.isLetter) {
+        syncLetterUi(effectiveVidTime(), true);
+        score.startLettersBgm();
+      }
       if (state.subRaf) cancelAnimationFrame(state.subRaf);
       state.subRaf = requestAnimationFrame(syncGiftFrame);
     });
@@ -5052,7 +5097,10 @@
       els.vidPlay.textContent = "▶";
       score.stopWiiMusic();
       resetVidSmoothClock(effectiveVidTime());
-      if (clip.isLetter) syncLetterUi(effectiveVidTime(), false);
+      if (clip.isLetter) {
+        syncLetterUi(effectiveVidTime(), false);
+        if (!v.ended) score.pauseLettersBgm();
+      }
       if (state.subRaf) { cancelAnimationFrame(state.subRaf); state.subRaf = null; }
     });
     v.addEventListener("seeked", () => {
@@ -5143,23 +5191,29 @@
 
   function fadeOutLettersToWwtbam() {
     cancelFadeCurtain();
-    // Gently fade out active letter audio while the stage dissolves into black (5s total transition)
+    // Gently fade out active letter audio & Part VIII BGM while the stage dissolves into black (5s total transition)
     const activeMedia = els.mediaWrap ? els.mediaWrap.querySelector("video, audio") : null;
-    if (activeMedia && !activeMedia.paused) {
-      const startVol = typeof activeMedia.volume === "number" ? activeMedia.volume : 1;
+    const bgmEl = score.lettersAudio && !score.lettersAudio.paused ? score.lettersAudio : null;
+    if ((activeMedia && !activeMedia.paused) || bgmEl) {
+      const startVol = activeMedia && typeof activeMedia.volume === "number" ? activeMedia.volume : 1;
+      const bgmStartVol = bgmEl && typeof bgmEl.volume === "number" ? bgmEl.volume : 0.16;
       const t0 = performance.now();
       const fadeDur = 2600;
       const stepFade = (now) => {
         const p = Math.min(1, (now - t0) / fadeDur);
-        try { activeMedia.volume = Math.max(0, startVol * (1 - p)); } catch {}
+        if (activeMedia) { try { activeMedia.volume = Math.max(0, startVol * (1 - p)); } catch {} }
+        if (bgmEl) { try { bgmEl.volume = Math.max(0, bgmStartVol * (1 - p)); } catch {} }
         if (p < 1) {
           fadeCurtainAudioRaf = requestAnimationFrame(stepFade);
         } else {
           fadeCurtainAudioRaf = null;
-          try { activeMedia.pause(); } catch {}
+          if (activeMedia) { try { activeMedia.pause(); } catch {} }
+          score.stopLettersBgm(true);
         }
       };
       fadeCurtainAudioRaf = requestAnimationFrame(stepFade);
+    } else {
+      score.stopLettersBgm(true);
     }
 
     if (els.fadeCurtain) {
@@ -5265,6 +5319,8 @@
     if (showIntroCard) {
       startGiftsFx();
       score.playPartSting(state.seqPartKey);
+      if (state.seqPartKey === "letters") score.startLettersBgm();
+      else score.stopLettersBgm(true);
       showTitleCard(
         part.cardKicker,
         part.cardTitle,
