@@ -2358,7 +2358,7 @@
     { file: "2026_08_18_15_55_02.mp4", date: "Aug 18, 2026", title: "Prologue: 'Your Stream Is Boring?'", from: "Villain Origin Story · Wonton", dur: 46.19 },
     { file: "23361-compressed.mp4", date: "Oct 28, 2026", title: "Leon, Lion & MinJun", from: "Villain Won Moon", dur: 76.6 },
     { file: "23360-compressed.mp4", date: "Oct 28, 2026", title: "Lost by 1 Point w/ MinJun", from: "Villain Won Moon", dur: 56.2 },
-    { file: "23364-compressed.mp4", srcOverride: "trimmed-clips/trim-e04-6winstreak.mp4", subKey: "trim-e04-6winstreak.mp4", date: "Oct 28, 2026", title: "6-Win Streak Snipe w/ Yumi", from: "Villain Won Moon", dur: 53.02 },
+    { file: "23364-compressed.mp4", date: "Oct 28, 2026", title: "6-Win Streak Snipe w/ Yumi", from: "Villain Won Moon", dur: 110.1 },
     { file: "23417-compressed.mp4", date: "Oct 29, 2026", title: "Last Match Before Midnight", from: "Villain Won Moon", dur: 33.8 },
     { file: "24077-compressed.mp4", date: "Nov 5, 2026", title: "Best of 3 Clutch Snipe w/ MinJun", from: "Villain Won Moon", dur: 63.3 },
     { file: "2026_11_05_23_54_27.mp4", date: "Nov 5, 2026", title: "Do Not Let Wonton Snipe!", from: "Villain Arc", dur: 26.2 },
