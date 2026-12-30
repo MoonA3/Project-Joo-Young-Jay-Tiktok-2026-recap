@@ -2322,7 +2322,7 @@
     { file: "Screen_Recording_20261031_125018_TikTok.mp4", srcOverride: "trimmed-clips/trim-g14-flylove.mp4", subKey: "trim-g14-flylove.mp4", date: "Oct 31, 2026", title: "Fly Love (19,999)", from: "Josie & Meowkus", dur: 52.0 },
     { file: "Screen_Recording_20261113_095037_TikTok.mp4", srcOverride: "trimmed-clips/trim-g16-hallasan.mp4", subKey: "trim-g16-hallasan.mp4", date: "Nov 13, 2026", title: "Winter Hallasan", from: "Josie & Seungwoo", dur: 80.0 },
     { file: "Screen_Recording_20261119_075457_TikTok.mp4", date: "Nov 19, 2026", title: "Gorgeous Galaxy", from: "Josie Amaretto", dur: 18.4 },
-    { file: "Screen_Recording_20261127_085053_TikTok.mp4", srcOverride: "trimmed-clips/trim-g18-valkyrie.mp4", subKey: "trim-g18-valkyrie.mp4", date: "Nov 27, 2026", title: "Valkyrie Unlocked · LIVE Fest '26", from: "Josie, Jose & Bluebird", dur: 105.02 },
+    { file: "Screen_Recording_20261127_085053_TikTok.mp4", date: "Nov 27, 2026", title: "Winter Lion & Valkyrie · LIVE Fest '26", from: "Josie, Jose & Bluebird", dur: 495.8 },
     { file: "2026_12_10_20_29_35.mp4", date: "Dec 10, 2026", title: "Wonton's Late Tarot Gift", from: "Won Moon", dur: 57.9 },
     { file: "2026_12_11 00_08 (5).mp4", date: "Dec 11, 2026", title: "TikTok Universe Drop (NEW GALLERY)", from: "Bluebird (철규)", dur: 13.0 },
     { file: "2026_12_11 00_08 (6).mp4", date: "Dec 11, 2026", title: "Lion Gift Gallery Unlock", from: "Bluebird (철규)", dur: 28.97 },
@@ -2849,7 +2849,8 @@
       { start: 360, end: 396, tag: "🏆 MILESTONE", text: "LEVEL 36 UNLOCKED!", tone: "gift" }
     ],
     "Screen_Recording_20261127_085053_TikTok.mp4": [
-      { start: 100, end: 145, tag: "✨ LIVE FEST '26", text: "VALKYRIE DROP · DOUBLE POINTS!", tone: "gift" }
+      { start: 28, end: 45, tag: "🦁 WINTER LION", text: "PINK COWBOY DROPS WINTER KING (29,999)!!", tone: "gift" },
+      { start: 100, end: 145, tag: "✨ LIVE FEST '26", text: "VALKYRIE REACTION · DOUBLE POINTS!", tone: "gift" }
     ],
     "2026_07_19_18_01_1.mp4": [
       { start: 2, end: 15, tag: "👻 PRANK ALERT", text: "GHOST DOOR JUMP-SCARE!!", tone: "lol" },
@@ -6706,8 +6707,8 @@
       {
         rank: 3,
         thumbSrc: chapterPosterSrc("nov", 2),
-        title: "LIVE Fest '26 Push",
-        sub: "Nov 27 · 1:45",
+        title: "Winter Lion & Valkyrie",
+        sub: "Nov 27 · 8:15",
         onClick: () => launchMovieAtVideo("Screen_Recording_20261127_085053_TikTok.mp4")
       },
       {
