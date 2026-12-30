@@ -3655,12 +3655,57 @@
       background: rgba(16, 185, 129, 0.12);
     }
 
+    .wwt-tier.is-locked-haven {
+      color: #fef08a;
+      background: linear-gradient(90deg, rgba(250, 204, 21, 0.28), rgba(245, 158, 11, 0.22));
+      border: 1px solid rgba(253, 224, 71, 0.72);
+      font-weight: 900;
+      box-shadow: 0 0 12px rgba(250, 204, 21, 0.3);
+    }
+
+    .wwt-tier.is-missed {
+      color: #fca5a5;
+      background: rgba(239, 68, 68, 0.18);
+      text-decoration: line-through;
+      opacity: 0.88;
+    }
+
+    .wwt-tier.is-bonus-done {
+      color: #7dd3fc;
+      background: rgba(56, 189, 248, 0.14);
+    }
+
     .wwt-tier.is-current {
       background: linear-gradient(90deg, #f59e0b, #fbbf24);
       color: #0b0f1c;
       font-weight: 900;
       transform: scale(1.03);
       box-shadow: 0 0 18px rgba(251, 191, 36, 0.6);
+      text-decoration: none;
+    }
+
+    .wwt-tier.is-current.is-bonus-cur {
+      background: linear-gradient(90deg, #38bdf8, #818cf8);
+      color: #061028;
+      box-shadow: 0 0 18px rgba(56, 189, 248, 0.55);
+    }
+
+    .wwt-q-pill.is-bonus {
+      background: rgba(56, 189, 248, 0.16);
+      border-color: rgba(125, 211, 252, 0.65);
+      color: #e0f2fe;
+    }
+
+    .wwt-bonus-note {
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: #fde68a;
+      background: rgba(245, 158, 11, 0.15);
+      border: 1px solid rgba(251, 191, 36, 0.42);
+      border-radius: 10px;
+      padding: 6px 11px;
+      margin: 4px 0 2px;
+      text-align: center;
     }
 
     .wwt-tier-num { width: 20px; text-align: right; font-variant-numeric: tabular-nums; opacity: 0.85; }
@@ -3671,9 +3716,20 @@
       text-align: center;
       padding-top: 8px;
       border-top: 1px solid rgba(147, 197, 253, 0.2);
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       font-weight: 800;
       color: #bfdbfe;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .wwt-ladder-prize-pill {
+      font-size: 0.78rem;
+      font-weight: 900;
+      color: #fde047;
+    }
+    .wwt-ladder-prize-pill.is-locked {
+      color: #fca5a5;
     }
 
     /* Lifeline & Original Submission Overlay Card */

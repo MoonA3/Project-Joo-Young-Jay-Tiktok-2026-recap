@@ -1292,6 +1292,11 @@
       usedPhone: false,
       lastWrong: false,
       wonPrize: "₩0",
+      safePrize: "₩0",      // Classic WWTBAM Safe Havens: ₩0 (Q1-Q5), ₩1,000,000 (after Q5), ₩32,000,000 (after Q10)
+      safeTier: 0,          // 0 | 5 | 10
+      prizeLocked: false,   // Flips true on first wrong answer -> official prize drops & locks to safePrize, player still answers remaining questions!
+      firstWrongTier: 0,    // Tier number (1..15) of first wrong answer
+      tierResults: [],      // Per-question outcome: "correct" | "wrong" | "bonus-correct" | "bonus-wrong"
       modal: null, // null | audience | phone | submission
       audiencePhase: "idle", // idle | intro | voting | revealed
       audienceRevealed: false,
@@ -1303,9 +1308,9 @@
     studioMood = "normal";
   }
 
-  function autoAdvanceDelayMs(tier, isWrong) {
-    if (isWrong) return 6500;
-    if (tier >= 15) return 21200; // Q15 correct -> play ENTIRE win-million.mp3 (20.89s) before moving to Closing Screen + Credits!
+  function autoAdvanceDelayMs(tier, isWrong, isBonusRun = false) {
+    if (isWrong) return 6800;
+    if (tier >= 15) return isBonusRun ? 7500 : 21200; // True Billionaire Q15 plays entire win-million.mp3 (20.89s); Bonus Run Q15 advances smoothly in 7.5s
     if (tier >= 11) return 9000;
     if (tier === 5 || tier === 10) return 8500;
     if (tier >= 6) return 7200;
@@ -1644,10 +1649,10 @@
 
   function loadQuestion(idx, isFreshStart = false) {
     if (!game) return;
-    const prevWasQ15Correct = (idx >= QUESTIONS.length) && game.revealed && !game.lastWrong;
+    const prevWasTrueBillionaire = (idx >= QUESTIONS.length) && game.revealed && !game.lastWrong && !game.prizeLocked;
     clearGameTimers();
     if (idx >= QUESTIONS.length) {
-      showVictory(true, false, prevWasQ15Correct);
+      showVictory(true, false, prevWasTrueBillionaire);
       return;
     }
     const q = QUESTIONS[idx];
@@ -1725,26 +1730,49 @@
       if (!game || game.phase !== "play" || game.qIdx !== myQIdx) return;
       game.revealed = true;
       const isRight = game.selected === q.answer;
+      const wasAlreadyLocked = !!game.prizeLocked;
       if (isRight) {
         game.correctCount++;
-        game.wonPrize = q.prize;
         game.lastWrong = false;
-        studioMood = q.tier === QUESTIONS.length ? "win" : "correct";
-        sfx.playCorrect(q.tier);
-        spawnStudioBurst("#fde047", "#34d399", q.tier === QUESTIONS.length ? 75 : 42);
+        if (!wasAlreadyLocked) {
+          game.wonPrize = q.prize;
+          if (q.safe && q.tier < QUESTIONS.length) {
+            game.safePrize = q.prize;
+            game.safeTier = q.tier;
+          }
+          game.tierResults[myQIdx] = "correct";
+          studioMood = q.tier === QUESTIONS.length ? "win" : "correct";
+          sfx.playCorrect(q.tier);
+          spawnStudioBurst("#fde047", "#34d399", q.tier === QUESTIONS.length ? 75 : 42);
+        } else {
+          // Bonus Run (remaining questions after a wrong answer): official prize stays locked at safePrize!
+          game.tierResults[myQIdx] = "bonus-correct";
+          studioMood = "correct";
+          sfx.playCorrect(q.tier >= QUESTIONS.length ? 14 : q.tier);
+          spawnStudioBurst("#7dd3fc", "#34d399", 40);
+        }
       } else {
         game.lastWrong = true;
         studioMood = "wrong";
         sfx.playWrong(q.tier);
+        if (!wasAlreadyLocked) {
+          // Official TV show Safe Haven drop: Q1-Q5 -> ₩0, Q6-Q10 -> Q5 (₩1,000,000), Q11-Q15 -> Q10 (₩32,000,000)
+          game.prizeLocked = true;
+          game.firstWrongTier = q.tier;
+          game.wonPrize = game.safePrize;
+          game.tierResults[myQIdx] = "wrong";
+        } else {
+          game.tierResults[myQIdx] = "bonus-wrong";
+        }
       }
-      const holdMs = autoAdvanceDelayMs(q.tier, !isRight);
+      const holdMs = autoAdvanceDelayMs(q.tier, !isRight, wasAlreadyLocked);
       game.autoNextTotalMs = holdMs;
       game.autoNextRemMs = holdMs;
       renderArena();
       startAutoAdvance(holdMs);
 
-      // Q15 Millionaire win: keep fireworks popping while full win-million.mp3 (20.89s) finishes, then smoothly enter Closing Screen!
-      if (isRight && q.tier === QUESTIONS.length) {
+      // True Q15 Billionaire win (zero misses): keep fireworks popping while full win-million.mp3 (20.89s) finishes!
+      if (isRight && !wasAlreadyLocked && q.tier === QUESTIONS.length) {
         [4500, 9500, 14500, 18500].forEach((ms, bi) => {
           victoryTimers.push(setTimeout(() => {
             if (game && game.phase === "play" && game.qIdx === myQIdx && game.revealed && !game.lastWrong) {
@@ -1771,18 +1799,29 @@
     const ladderHtml = [...QUESTIONS].reverse().map((item, revIdx) => {
       const idx = QUESTIONS.length - 1 - revIdx;
       const isCur = idx === game.qIdx;
-      const isDone = idx < game.qIdx || (isCur && game.revealed && !game.lastWrong);
+      const res = game.tierResults[idx];
+      const isLockedHaven = game.prizeLocked && game.safeTier > 0 && item.tier === game.safeTier;
+      const isDone = res === "correct";
+      const isBonusDone = res === "bonus-correct";
+      const isMissed = res === "wrong" || res === "bonus-wrong";
       const cls = [
         "wwt-tier",
         isCur ? "is-current" : "",
+        isCur && game.prizeLocked ? "is-bonus-cur" : "",
+        isLockedHaven ? "is-locked-haven" : "",
         isDone ? "is-done" : "",
+        isBonusDone ? "is-bonus-done" : "",
+        isMissed ? "is-missed" : "",
         item.safe ? "is-safe" : "",
         item.submittedBy ? "is-fam-sub" : ""
       ].filter(Boolean).join(" ");
+      const dotIcon = isLockedHaven
+        ? "🔒"
+        : (isMissed ? "✕" : (isBonusDone ? "✓" : (item.safe ? "★" : (item.submittedBy ? "🦩" : "◆"))));
       return `
         <div class="${cls}">
           <span class="wwt-tier-num">${item.tier}</span>
-          <span class="wwt-tier-dot">${item.submittedBy ? "🦩" : (item.safe ? "★" : "◆")}</span>
+          <span class="wwt-tier-dot">${dotIcon}</span>
           <span class="wwt-tier-prize">${item.prize}</span>
         </div>
       `;
@@ -1827,23 +1866,49 @@
         actionBarHtml = `<div class="wwt-status-pill">👆 Pick an answer (A–D) or use a Lifeline above!</div>`;
       }
     } else {
-      const resultBadge = game.lastWrong
-        ? `<span class="wwt-res-tag is-wrong">❌ OOF! Correct Answer: ${q.options[q.answer].k}. ${q.options[q.answer].text}</span>`
-        : `<span class="wwt-res-tag is-correct">✅ CORRECT!! +${q.prize}</span>`;
+      const isFirstDrop = game.lastWrong && game.firstWrongTier === q.tier;
+      const safeLabel = game.safeTier > 0 ? `Q${game.safeTier} Safe Haven (${game.wonPrize})` : "₩0 (Before Q5 Safe Haven)";
+      let resultBadge = "";
+      let bonusNoteHtml = "";
+      if (game.lastWrong) {
+        if (isFirstDrop) {
+          resultBadge = `<span class="wwt-res-tag is-wrong">❌ WRONG! Prize Drops to ${game.wonPrize} · Answer: ${q.options[q.answer].k}. ${q.options[q.answer].text}</span>`;
+          if (game.qIdx < QUESTIONS.length - 1) {
+            bonusNoteHtml = `<div class="wwt-bonus-note">🔒 Official Prize Locked at <strong>${safeLabel}</strong> — You can still answer the remaining ${QUESTIONS.length - 1 - game.qIdx} questions for fun!</div>`;
+          }
+        } else {
+          resultBadge = `<span class="wwt-res-tag is-wrong">❌ WRONG (Bonus Run) · Answer: ${q.options[q.answer].k}. ${q.options[q.answer].text}</span>`;
+        }
+      } else if (game.prizeLocked) {
+        resultBadge = `<span class="wwt-res-tag is-correct">✅ CORRECT! (Bonus Run · Official Prize Locked: ${game.wonPrize})</span>`;
+      } else {
+        const havenTag = (q.safe && q.tier < QUESTIONS.length) ? " · ★ SAFE HAVEN LOCKED!" : "";
+        resultBadge = `<span class="wwt-res-tag is-correct">✅ CORRECT!! +${q.prize}${havenTag}</span>`;
+      }
       const viewSubBtn = q.submissionImg
         ? `<button class="wwt-cta-ghost" id="wwtViewSubBtn" type="button">📸 View Original Flam Fam Message</button>`
         : "";
-      const remSec = Math.max(1, Math.ceil((game.autoNextRemMs || autoAdvanceDelayMs(q.tier, game.lastWrong)) / 1000));
+      const remSec = Math.max(1, Math.ceil((game.autoNextRemMs || autoAdvanceDelayMs(q.tier, game.lastWrong, game.prizeLocked)) / 1000));
       const remPct = game.autoNextTotalMs > 0 ? Math.max(0, Math.min(100, (game.autoNextRemMs / game.autoNextTotalMs) * 100)) : 100;
-      const nextBtn = game.qIdx === QUESTIONS.length - 1
-        ? `<button class="wwt-cta-gold" id="wwtNextBtn" type="button">🏆 Claim Millionaire Check (<span id="wwtAutoSec">${remSec}s</span>) ▶</button>`
-        : (game.lastWrong
-          ? `<button class="wwt-cta-gold" id="wwtNextBtn" type="button">🔄 Free Pass → Next Question (<span id="wwtAutoSec">${remSec}s</span>) ▶</button>
-             <button class="wwt-cta-ghost" id="wwtCashOutBtn" type="button">💰 Cash Out Now</button>`
-          : `<button class="wwt-cta-gold" id="wwtNextBtn" type="button">Next Question Q${game.qIdx + 2} (<span id="wwtAutoSec">${remSec}s</span>) ▶</button>`);
+      let nextBtn = "";
+      if (game.qIdx === QUESTIONS.length - 1) {
+        const finalLabel = (!game.prizeLocked && !game.lastWrong)
+          ? `🏆 Claim ₩1,000,000,000 Check (<span id="wwtAutoSec">${remSec}s</span>) ▶`
+          : `🏆 See Final Check: ${game.wonPrize} (<span id="wwtAutoSec">${remSec}s</span>) ▶`;
+        nextBtn = `<button class="wwt-cta-gold" id="wwtNextBtn" type="button">${finalLabel}</button>`;
+      } else if (game.lastWrong) {
+        nextBtn = `<button class="wwt-cta-gold" id="wwtNextBtn" type="button">▶ Keep Playing Q${game.qIdx + 2} (For Fun · <span id="wwtAutoSec">${remSec}s</span>)</button>
+             <button class="wwt-cta-ghost" id="wwtCashOutBtn" type="button">💰 End Show &amp; Claim ${game.wonPrize}</button>`;
+      } else if (game.prizeLocked) {
+        nextBtn = `<button class="wwt-cta-gold" id="wwtNextBtn" type="button">▶ Next Bonus Question Q${game.qIdx + 2} (<span id="wwtAutoSec">${remSec}s</span>)</button>
+             <button class="wwt-cta-ghost" id="wwtCashOutBtn" type="button">💰 End Show (${game.wonPrize})</button>`;
+      } else {
+        nextBtn = `<button class="wwt-cta-gold" id="wwtNextBtn" type="button">Next Question Q${game.qIdx + 2} (<span id="wwtAutoSec">${remSec}s</span>) ▶</button>`;
+      }
       actionBarHtml = `
         <div class="wwt-reveal-box">
           <div class="wwt-reveal-top">${resultBadge}</div>
+          ${bonusNoteHtml}
           <div class="wwt-fact-en">${q.factEn}</div>
           <div class="wwt-fact-ko">${q.factKo}</div>
           <div class="wwt-confirm-row">${nextBtn}${viewSubBtn}</div>
@@ -1933,7 +1998,9 @@
           <div class="wwt-top-bar">
             <div class="wwt-brand">
               <span class="wwt-brand-logo">🎄 MILLIONAIRE · FLAMINGO SPECIAL</span>
-              <span class="wwt-q-pill">QUESTION ${q.tier} / ${QUESTIONS.length} · ${q.prize}</span>
+              <span class="wwt-q-pill ${game.prizeLocked ? "is-bonus" : ""}">${game.prizeLocked
+                ? `QUESTION ${q.tier} / ${QUESTIONS.length} · 🎮 BONUS RUN · LOCKED: ${game.wonPrize}`
+                : `QUESTION ${q.tier} / ${QUESTIONS.length} · ${q.prize}${game.safeTier > 0 ? ` · ★ SAFE: ${game.safePrize}` : ""}`}</span>
             </div>
             <div class="wwt-lifelines">
               <button class="wwt-life-btn ${game.used5050 ? "is-used" : ""}" id="wwtLife5050" type="button" ${game.used5050 || game.locked || game.revealed ? "disabled" : ""} title="Eliminate 2 wrong answers">50:50</button>
@@ -1966,7 +2033,10 @@
         <aside class="wwt-ladder">
           <div class="wwt-ladder-title">💎 PRIZE LADDER</div>
           <div class="wwt-ladder-list">${ladderHtml}</div>
-          <div class="wwt-ladder-score">Score: ${game.correctCount} / ${QUESTIONS.length}</div>
+          <div class="wwt-ladder-score">
+            <span class="wwt-ladder-prize-pill ${game.prizeLocked ? "is-locked" : ""}">${game.prizeLocked ? `🔒 Locked: ${game.wonPrize}` : `💰 Bank: ${game.wonPrize}`}</span>
+            <span>Score: ${game.correctCount} / ${QUESTIONS.length}</span>
+          </div>
         </aside>
       </div>
     `;
@@ -2188,7 +2258,7 @@
 
     // Always play the full 33.02s Millionaire Closing Theme (ending-bgm.mp3) while show credits roll,
     // then smoothly fade to black and advance automatically to the next part (Grand Finale Credits)!
-    const isBillionaireWin = completedAll && (autoFinale || game.wonPrize === "₩1,000,000,000");
+    const isBillionaireWin = completedAll && !game.prizeLocked && (autoFinale || game.wonPrize === "₩1,000,000,000");
     sfx.stopBed(120);
     sfx.stopSuspense(120);
     sfx.stopSting(160);
@@ -2198,11 +2268,27 @@
     spawnStudioBurst("#fde047", "#f472b6", 90);
     victoryTimers.push(setTimeout(() => spawnStudioBurst("#38bdf8", "#34d399", 70), 420));
 
-    const isPerfect = game.correctCount === QUESTIONS.length;
-    const rankLabel = isPerfect
-      ? "👑 ULTIMATE FLAMINGO BILLIONAIRE"
-      : (game.correctCount >= 11 ? "🌟 CERTIFIED TEAM FLAMINGO LEGEND" : "🦩 HONORARY HOT SEAT CHAMPION");
-    const displayAmount = game.wonPrize === "₩0" ? "₩1,000,000 (Participation Bonus!)" : game.wonPrize;
+    const displayAmount = game.wonPrize;
+    let rankLabel = "🦩 HOT SEAT CONTESTANT";
+    let statusDetail = "";
+    if (isBillionaireWin) {
+      rankLabel = "👑 ULTIMATE FLAMINGO BILLIONAIRE";
+      statusDetail = `Perfect ${QUESTIONS.length}/${QUESTIONS.length} Sweep!`;
+    } else if (game.prizeLocked) {
+      if (game.safeTier === 10) {
+        rankLabel = "🌟 Q10 SAFE HAVEN WINNER · FLAMINGO LEGEND";
+        statusDetail = `Missed Q${game.firstWrongTier} → Locked Q10 Safe Haven (₩32,000,000)${completedAll ? " · Played All 15!" : ""}`;
+      } else if (game.safeTier === 5) {
+        rankLabel = "🦩 Q5 SAFE HAVEN WINNER · HOT SEAT CHAMPION";
+        statusDetail = `Missed Q${game.firstWrongTier} → Locked Q5 Safe Haven (₩1,000,000)${completedAll ? " · Played All 15!" : ""}`;
+      } else {
+        rankLabel = "💀 DROPPED TO ₩0 (BEFORE Q5) · STILL OUR FAVORITE!";
+        statusDetail = `Missed Q${game.firstWrongTier} (Before Q5 Safe Haven) → ₩0${completedAll ? " · Played All 15!" : ""}`;
+      }
+    } else {
+      rankLabel = game.correctCount >= 11 ? "🌟 CERTIFIED TEAM FLAMINGO LEGEND" : "🦩 HONORARY HOT SEAT CHAMPION";
+      statusDetail = completedAll ? `Completed All ${QUESTIONS.length} Rounds!` : "Walked Away Safely!";
+    }
 
     mountEl.innerHTML = `
       <div class="wwt-victory-shell">
@@ -2220,7 +2306,7 @@
           <div class="wwt-check-stats">
             <span>✅ ${game.correctCount} / ${QUESTIONS.length} Correct</span>
             <span>·</span>
-            <span>${completedAll ? `Completed All ${QUESTIONS.length} Rounds!` : "Cashed Out Safely!"}</span>
+            <span>${statusDetail}</span>
           </div>
           <div class="wwt-check-memo">MEMO: 365 Days of Streams, Laughs &amp; Flamingo Family Love 🦩💜</div>
           <div class="wwt-victory-auto-note" id="wwtVictoryAutoNote">🎵 Closing Theme &amp; Show Credits Rolling — Next Part Up Soon...</div>
